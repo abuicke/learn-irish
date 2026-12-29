@@ -1,0 +1,187 @@
+Build a complete, production-quality Irish language learning web application using **Astro**, **Vue 3** (`@astrojs/vue` with Composition API and `<script setup lang="ts">`), **Tailwind CSS**, and **strict TypeScript**.
+
+## 1. Architecture Split (Astro + Vue Islands + Pure TypeScript)
+Keep responsibilities cleanly separated so business logic is easy to test and UI state stays reactive:
+- **Astro (`src/layouts/`, `src/pages/`):** Handles the HTML document shell, metadata, Tailwind setup, dark/light theme bootstrapping, and build-time discovery of starter JSON decks. Pass the validated built-in decks from `src/pages/index.astro` into the root Vue workspace component (`<IrishTrainerApp :built-in-decks="builtInDecks" client:load />`).
+- **Vue 3 (`src/components/*.vue`):** Handles all interactive UI state using `<script setup lang="ts">`, `ref`, `computed`, and focused child components. Keep all `localStorage` reads inside `onMounted` (or guarded with `typeof window !== 'undefined'`) so Astro static builds and hydration never throw SSR errors or hydration mismatches.
+- **Pure TypeScript (`src/lib/`, `src/types/`):** Keep grading, scoring, SRS scheduling, deck validation, fada input helpers, and storage completely framework-agnostic so they are cleanly testable with Vitest.
+- Configure `@astrojs/vue` in `astro.config.mjs` alongside Tailwind CSS.
+
+## 2. Core Concept & Practice Modes
+The app centers on a two-way sentence translation game with a **word-by-word reveal mechanic** where your score depends on how many untranslated words remain when you submit a correct answer.
+
+Implement three selectable practice modes:
+1. **Mode A — Irish → English (Reading & Decoding):**
+   - Render the full Irish sentence as interactive, clickable word tokens (display trailing punctuation naturally without breaking token clicks).
+   - The user can reveal one word at a time either by **clicking a specific Irish word** or clicking **"Reveal Random Word"** (also bound to a keyboard shortcut like `Ctrl+H` or `Alt+H`).
+   - Revealing a token displays its contextual English `gloss` cleanly above or below that word (e.g., `orm` → `"on me"`).
+   - The user types the full English translation into the answer box and submits.
+2. **Mode B — English → Irish (Active Recall & Word Order):**
+   - Display the full English sentence alongside blank word slots matching the exact number of Irish tokens (e.g., `_____  _____  _____  _____`), giving structural scaffolding for Irish VSO word order.
+   - Clicking **"Reveal Random Word"** picks one random unrevealed token and fills that Irish word into its exact slot in the sentence.
+   - The user types the full Irish translation into the answer box and submits.
+3. **Mixed Mode:** Alternates randomly between Mode A and Mode B.
+
+## 3. Scoring System
+Make the risk/reward of taking hints visible before submission using reactive Vue computed properties:
+- **Live Potential Score:** Display how many points the current sentence is worth, updating immediately each time a word is revealed.
+- **Formula (on correct answer):**
+  - `10 points × (number of unrevealed tokens)`
+  - **`+5` Zero-Hint Bonus** if 0 words were revealed.
+  - If all words were revealed, award `0` points (still mark the sentence completed so the user can advance).
+  - In Mode B, if the answer matches *except* for missing or misplaced *fadas* (see Grading below), mark it correct with a fada warning and award **80% of the earned points** (rounded down).
+- Persist **Session Score**, **Current Streak**, **Best Streak**, and **Total Points** in `localStorage`.
+
+## 4. Modular Deck System, Naming Convention & Dynamic Topic/Difficulty Selection
+Design the data layer so new JSON deck files of varying CEFR levels and topics can be continuously generated and fed into the app with **zero code changes**.
+
+### A. Strict Filename & JSON Metadata Contract
+Every deck file must define its **difficulty** and **topic** in **both the filename and the JSON `metadata` block**:
+- **Filename convention:** `<difficulty>-<topicSlug>.json` (all lowercase, kebab-case), e.g.:
+  - `a1-everyday-essentials.json`
+  - `a2-daily-life-and-verbs.json`
+  - `b1-idioms-and-mutations.json`
+- **Parity rule:** The filename prefix (`<difficulty>`) must equal `metadata.difficulty.toLowerCase()`, and `<topicSlug>` must equal `metadata.topicSlug`.
+
+### B. TypeScript Data Model (`src/types/irish.ts`)
+Use one unified token structure for both Mode A and Mode B:
+
+```ts
+export type Dialect = 'standard' | 'munster' | 'connacht' | 'ulster';
+export type Difficulty = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
+export type GrammarTag =
+  | 'irregular-verbs'
+  | 'prepositional-pronouns'
+  | 'copula'
+  | 'mutations'
+  | 'everyday';
+
+export interface IrishToken {
+  ga: string;           // Surface Irish word or multi-word unit (e.g., "ag rith")
+  gloss: string;        // Contextual English meaning for this sentence
+  lemma: string;        // Base dictionary form for Teanglann links & struggle tracking
+  note?: string;        // Optional grammar/mutation explanation
+  punctuation?: string; // Trailing punctuation rendered after the token (e.g., ".", "?", ",")
+}
+
+export interface Sentence {
+  id: string;                 // Globally unique ID, e.g. "a1-everyday-essentials-01"
+  irish: string;
+  english: string;
+  acceptedEnglish: string[];
+  acceptedIrish: string[];
+  dialect: Dialect;
+  difficulty: Difficulty;
+  tags: GrammarTag[];
+  tokens: IrishToken[];
+}
+
+export interface DeckMetadata {
+  id: string;                 // Must match "<difficulty>-<topicSlug>" (e.g., "a1-everyday-essentials")
+  title: string;              // Human-readable title (e.g., "Everyday Essentials")
+  description: string;
+  difficulty: Difficulty;     // "A1" | "A2" | "B1" | "B2" | "C1"
+  topic: string;              // Human-readable topic label (e.g., "Everyday Essentials", "Food & Drink")
+  topicSlug: string;          // Kebab-case slug matching filename (e.g., "everyday-essentials")
+  dialect: Dialect;
+}
+
+export interface DeckFile {
+  version: number;            // Schema version (1)
+  metadata: DeckMetadata;
+  sentences: Sentence[];
+}
+```
+
+### C. Runtime Validation (`src/lib/deckSchema.ts`)
+Implement a strict validator (using `zod` or thorough TypeScript guards) that validates:
+1. Required `version`, `metadata`, and non-empty `sentences` array.
+2. Valid `difficulty`, `dialect`, kebab-case `topicSlug`, and `metadata.id === `${metadata.difficulty.toLowerCase()}-${metadata.topicSlug}``.
+3. Filename parity helper (`validateFilenameMatchesMetadata(filename, deck)`): verifies the filename matches `${deck.metadata.difficulty.toLowerCase()}-${deck.metadata.topicSlug}.json` and returns a clear, human-readable error/warning if mismatched.
+4. Non-empty `tokens` on every sentence and no duplicate sentence IDs within or across decks.
+
+### D. Two Ways to Load Deck Files
+1. **Drop-In Repo Folder (`src/data/decks/*.json`):**
+   - Automatically discover and load all built-in decks in `src/lib/decks.ts` using Vite's `import.meta.glob('../data/decks/*.json', { eager: true })`.
+   - Extract each file's basename from the glob key, validate it against `metadata.difficulty` and `metadata.topicSlug`, and surface any mismatch during build/test.
+   - Adding a new deck later must require **only** dropping a new `<difficulty>-<topicSlug>.json` file into `src/data/decks/`—no edits to any `.ts`, `.vue`, or `.astro` file.
+2. **In-Browser Deck Importer (`DeckImporterModal.vue`, No Rebuild Required):**
+   - Support drag-and-drop file upload (single or multiple `.json` files) and raw JSON paste.
+   - Validate uploaded decks via `deckSchema.ts` (including filename-to-metadata check when uploaded as a file), preview the deck's Difficulty, Topic, Dialect, and sentence count, and save imported decks to `localStorage` alongside built-in decks.
+   - Allow toggling individual imported or built-in decks on/off, and deleting imported decks.
+   - Include a **"Copy Deck Schema"** button that copies the exact `DeckFile` JSON template and `<difficulty>-<topicSlug>.json` filename rule to the clipboard.
+
+### E. Dynamic Difficulty & Topic Selector (`SessionScopeBar.vue`)
+Never hardcode topics in the UI—derive all filter options reactively from the merged built-in and imported decks:
+- Place a clean, always-accessible **Session Scope Bar** at the top of the workspace allowing the user to select:
+  - **Difficulty:** `"All Levels"` or any CEFR level present in the loaded decks (`A1`, `A2`, `B1`, etc.), showing available sentence and due counts.
+  - **Topic:** `"All Topics"` or any `metadata.topic` available for the currently selected Difficulty (automatically updates when Difficulty changes, showing sentence and due counts per topic).
+  - **Secondary Filters (inline or collapsible):** Practice Mode (`Irish → English`, `English → Irish`, `Mixed`), **Dialect**, and **Grammar Tag**.
+- Changing Difficulty or Topic immediately rebuilds the active practice queue from matching decks without losing current session score or SRS history.
+
+## 5. Irish-Specific Learning & Input Features
+- **Fada Input Ergonomics (`FadaInput.vue` + `src/lib/fadaInput.ts`, used in Mode B):**
+  - Display a clickable quick-insert fada bar (`á é í ó ú Á É Í Ó Ú`) directly below the input that inserts the character at the current cursor selection and preserves input focus.
+  - Include a toggleable **"Apostrophe Fada Shorthand"** setting (enabled by default): typing a vowel followed by `'` (`a'`, `e'`, `i'`, `o'`, `u'`, and uppercase equivalents) converts it in place to `á`, `é`, `í`, `ó`, `ú`.
+- **Tiered Answer Grading (`src/lib/grading.ts`):**
+  - Normalize case, extra whitespace, and leading/trailing punctuation before comparing.
+  - Support multiple accepted translations (`acceptedEnglish`, `acceptedIrish`) and common English contractions (`I'm` / `I am`, `don't` / `do not`, `it's` / `it is`, `can't` / `cannot`).
+  - **Fada-aware check (Mode B):** Compare exact normalized strings first. If that fails, strip diacritics (`á→a`, etc.) and compare again. If it matches without fadas, return `"fada_warning"`, award 80% points, and visually highlight the exact words where fadas were missing or misplaced.
+- **Post-Answer Grammar & Mutation Inspector (`TokenInspector.vue`):**
+  - After submitting an answer (or clicking **"Show Answer"**), make every Irish token clickable.
+  - Clicking a token displays a clean detail card showing:
+    - Surface form & contextual gloss
+    - Dictionary base form (`lemma`)
+    - Grammar/mutation note (e.g., *"Past tense of bí"*, *"Séimhiú (lenition) after 'sa'"*, *"Prepositional pronoun: ar + mé"*)
+    - Direct external link to Teanglann: `https://www.teanglann.ie/en/fgb/<encodeURIComponent(lemma)>` (opens in a new tab).
+
+## 6. Smart Retention, Progress & Backup
+Persist all user state in `localStorage` behind a clean repository module (`src/lib/storage.ts`) so a backend can be swapped in later.
+- **Hint-Driven Spaced Repetition (`src/lib/srs.ts`):**
+  - Automatically schedule the next review per sentence ID based on performance (no manual Easy/Hard buttons):
+    - Correct + 0 hints → advance interval (`1d → 3d → 7d → 14d → 30d`).
+    - Correct + 1–2 hints (or fada warning) → modest progression (`1d → 2d`).
+    - Correct with >50% words revealed, incorrect answer, or skipped → reset interval and re-queue soon (e.g., due in 10 minutes or re-inserted later in the session).
+  - Queue priority within the selected Difficulty/Topic: due sentences first → unseen sentences → already-mastered review sentences.
+- **Word-Level Struggle Tracking (`ProgressDrawer.vue`):**
+  - Increment a struggle counter for a token's `lemma` whenever the user reveals that token's hint in Mode A or misses a sentence.
+  - Provide a **"Progress & Tricky Words"** slide-over drawer showing overall stats, mastery breakdown per Difficulty/Topic, due count, and the user's top struggled lemmas (with one-click Teanglann links).
+- **Backup & Restore:**
+  - Include **Export / Import Progress JSON** buttons inside the drawer/settings to back up and restore SRS history, scores, struggle counts, and imported decks.
+
+## 7. Starter Deck Files (`src/data/decks/`)
+Author **30 accurate, natural, linguistically verified Irish sentences** split across **3 separate starter JSON files** following the exact `<difficulty>-<topicSlug>.json` convention:
+1. `src/data/decks/a1-everyday-essentials.json` (12 sentences — `difficulty: "A1"`, `topic: "Everyday Essentials"`, `topicSlug: "everyday-essentials"`)
+2. `src/data/decks/a2-daily-life-and-verbs.json` (10 sentences — `difficulty: "A2"`, `topic: "Daily Life & Verbs"`, `topicSlug: "daily-life-and-verbs"`)
+3. `src/data/decks/b1-idioms-and-mutations.json` (8 sentences — `difficulty: "B1"`, `topic: "Idioms & Mutations"`, `topicSlug: "idioms-and-mutations"`)
+
+Linguistic requirements for the starter decks:
+- Default primarily to *An Caighdeán Oifigiúil* (`standard`), with a few clearly tagged `munster`, `connacht`, and `ulster` examples where appropriate.
+- Cover VSO word order, prepositional pronouns (*orm, agam, leis, uirthi, dúinn*), copula (*Is*) vs. *Tá*, initial mutations (*séimhiú* and *urú*), and common irregular verbs (*bí, déan, téigh, tar, feic, faigh, tabhair, abair*).
+- Double-check every *fada*, mutation, `lemma`, `gloss`, and `acceptedEnglish` / `acceptedIrish` variant for accuracy.
+
+## 8. UI/UX, Project Structure & Automated Verification
+- **Aesthetic:** Clean, calm, high-contrast study interface built with Tailwind CSS. Use a slate/off-white palette with deep emerald/forest green primary accents, amber for fada warnings, and crisp typography that renders Irish diacritics clearly. Support light and dark mode with a toggle in the header.
+- **Responsive & Keyboard-First:** Works smoothly on desktop and mobile. Support `Enter` to submit (and `Enter` again to advance to the next sentence after feedback), plus a keyboard shortcut for revealing a hint.
+- **Suggested File Structure:**
+  - `src/types/irish.ts` — shared TypeScript interfaces
+  - `src/data/decks/*.json` — 3 starter deck files following `<difficulty>-<topicSlug>.json`
+  - `src/lib/deckSchema.ts` — runtime deck & filename-to-metadata validation
+  - `src/lib/decks.ts` — `import.meta.glob` loader + merging with `localStorage` imported decks + Difficulty/Topic index helpers
+  - `src/lib/grading.ts` — normalization, contraction matching, fada diffing, and scoring
+  - `src/lib/srs.ts` — hint-driven spaced repetition & queue builder
+  - `src/lib/storage.ts` — `localStorage` persistence + JSON export/import
+  - `src/lib/fadaInput.ts` — cursor-safe fada insertion & apostrophe shorthand
+  - `src/layouts/Layout.astro` — base HTML shell and Tailwind theme setup
+  - `src/pages/index.astro` — loads built-in decks and mounts `<IrishTrainerApp client:load />`
+  - `src/components/IrishTrainerApp.vue` — root stateful workspace coordinating queue, score, active filters, modals, and persistence
+  - `src/components/SessionScopeBar.vue` — dynamic Difficulty, Topic, Mode, Dialect, and Grammar Tag filters
+  - `src/components/SentenceCard.vue` — Mode A clickable tokens, Mode B blank slots, live potential score, and feedback banner
+  - `src/components/FadaInput.vue` — answer input box, quick-insert fada bar, and apostrophe shorthand toggle
+  - `src/components/TokenInspector.vue` — post-answer grammar/mutation breakdown card with Teanglann link
+  - `src/components/DeckImporterModal.vue` — drag-and-drop/paste JSON deck uploader, deck manager, and Copy Schema button
+  - `src/components/ProgressDrawer.vue` — mastery stats by Difficulty/Topic, tricky lemmas list, and Export/Import backup
+- **Automated Verification (Vitest + Astro Check + Build):**
+  - Write unit tests for `grading.ts` (exact matches, contractions, punctuation normalization, fada warnings, scoring math) and `srs.ts`.
+  - Write `src/lib/decks.test.ts` that automatically loads every `.json` file in `src/data/decks/` and asserts: valid schema, filename strictly matches `<difficulty>-<topicSlug>.json`, non-empty tokens, and zero duplicate sentence IDs across all files.
+  - Run the full Vitest suite, type-checking (`astro check`), and `npm run build`, ensuring zero errors before finishing.
