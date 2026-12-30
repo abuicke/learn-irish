@@ -192,7 +192,12 @@
         {
           "ga": "isteach",
           "gloss": "in ('cuir isteach' = submit)",
-          "lemma": "isteach",
+          "lemma": "isteach"
+        },
+        {
+          "ga": "inniu",
+          "gloss": "today",
+          "lemma": "inniu",
           "punctuation": ","
         },
         {
@@ -697,7 +702,7 @@
     },
     {
       "id": "b1-work-and-study-11",
-      "irish": " Tá an cúrsa oiliúna seo dírithe ar chéimithe óga.",
+      "irish": "Tá an cúrsa oiliúna seo dírithe ar chéimithe óga.",
       "english": "This training course is aimed at young graduates.",
       "acceptedEnglish": [
         "This training course is directed at young graduates."
@@ -1282,7 +1287,7 @@
       "sentences": [
         {
           "id": "s1",
-          "irish": "Beidh leabharlann na hollscoile oscailte go dtí meán oíche ar feadh an mhí seo.",
+          "irish": "Beidh leabharlann na hollscoile oscailte go dtí meán oíche ar feadh na míosa seo.",
           "english": "The university library will be open until midnight throughout this month.",
           "tokens": [
             {
@@ -1324,17 +1329,19 @@
             {
               "ga": "ar feadh",
               "gloss": "throughout",
-              "lemma": "feadh"
+              "lemma": "feadh",
+              "note": "Governs the genitive case"
             },
             {
-              "ga": "an",
-              "gloss": "the",
+              "ga": "na",
+              "gloss": "of the",
               "lemma": "an"
             },
             {
-              "ga": "mhí",
+              "ga": "míosa",
               "gloss": "month",
-              "lemma": "mí"
+              "lemma": "mí",
+              "note": "Genitive singular of feminine noun 'mí'"
             },
             {
               "ga": "seo",
@@ -1667,7 +1674,7 @@
         {
           "id": "q2",
           "type": "tfnm",
-          "prompt": "Gearrtar fíneáil deich n-euro ar dhuine ar bith a labhraíonn ar an dara hurlár.",
+          "prompt": "Gearrtar fíneáil deich euro ar dhuine ar bith a labhraíonn ar an dara hurlár.",
           "promptLanguage": "ga",
           "correctAnswer": "not-mentioned",
           "explanation": "Deir an fógra go bhfuil cosc iomlán ar chomhrá ar an dara hurlár, ach ní luaitear aon fhíneáil airgid."

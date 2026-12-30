@@ -1383,7 +1383,7 @@
         {
           "id": "s2",
           "speaker": "Laoise",
-          "irish": "Chonaic, bhí mé ar an ardán le mo dheirfiúr cé go raibh an fhéar sleamhain tar éis na báistí.",
+          "irish": "Chonaic, bhí mé ar an ardán le mo dheirfiúr cé go raibh an féar sleamhain tar éis na báistí.",
           "english": "Yes I did, I was in the stand with my sister even though the grass was slippery after the rain.",
           "tokens": [
             {
@@ -1562,7 +1562,7 @@
             {
               "ga": "go seoigh",
               "gloss": "brilliantly / wonderfully",
-              "lemma": "seoidh"
+              "lemma": "seoigh"
             },
             {
               "ga": "nuair",

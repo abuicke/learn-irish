@@ -1304,7 +1304,7 @@
         {
           "id": "q2",
           "type": "tfnm",
-          "prompt": "Chaith Odhrán agus Méabh dhá uair an chloig iomlána ar mhullach an tsléibhe.",
+          "prompt": "Chaith Odhrán agus Méabh dhá uair an chloig ar mhullach an tsléibhe.",
           "promptLanguage": "ga",
           "correctAnswer": "false",
           "explanation": "Deir abairt 5 gur chaith siad 'fiche nóiméad' thuas ansin.",
@@ -1478,7 +1478,7 @@
         {
           "id": "s3",
           "speaker": "Aisling",
-          "irish": "Fáilte abhaile! An bhfuil tú anseo don seoladh leabhair sa Chultúrlann anocht?",
+          "irish": "Fáilte abhaile! An bhfuil tú anseo don tseoladh leabhair sa Chultúrlann anocht?",
           "english": "Welcome home! Are you here for the book launch in the Cultúrlann tonight?",
           "tokens": [
             {
@@ -1518,10 +1518,10 @@
               "lemma": "do"
             },
             {
-              "ga": "seoladh",
+              "ga": "tseoladh",
               "gloss": "launch",
-              "lemma": "seol",
-              "note": "'s-' + vowel masculine noun takes 't-' after 'don' in Standard ('don tseoladh') or stays unmutated colloquially"
+              "lemma": "seoladh",
+              "note": "Prefix 't-' on masculine 's-' + vowel noun after 'don'"
             },
             {
               "ga": "leabhair",
@@ -1745,7 +1745,7 @@
         {
           "id": "q2",
           "type": "tfnm",
-          "prompt": "Cosnaíonn an bailiúchán gearrscéalta cúig euro dhéag.",
+          "prompt": "Cosnaíonn an bailiúchán gearrscéalta cúig euro déag.",
           "promptLanguage": "ga",
           "correctAnswer": "not-mentioned",
           "explanation": "Ní luaitear praghas an leabhair sa chomhrá."
