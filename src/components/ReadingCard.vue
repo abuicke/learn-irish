@@ -303,20 +303,32 @@ function toggleSingleSentenceTranslation(sentenceId: string) {
 }
 
 function handleKeydown(event: KeyboardEvent) {
+  if (event.defaultPrevented) return;
   const activeTag = (document.activeElement as HTMLElement | null)?.tagName;
   if (activeTag === 'INPUT' || activeTag === 'TEXTAREA' || activeTag === 'SELECT') {
     return;
   }
 
   if (isReviewUnlocked.value) {
-    if (event.key === 'Enter' && activeTag !== 'BUTTON' && activeTag !== 'A') {
+    if (
+      event.key === 'Enter' &&
+      !event.repeat &&
+      activeTag !== 'BUTTON' &&
+      activeTag !== 'A'
+    ) {
       event.preventDefault();
       emit('advance');
     }
     return;
   }
 
-  if (activeQuestionResult.value && event.key === 'Enter') {
+  if (
+    activeQuestionResult.value &&
+    event.key === 'Enter' &&
+    !event.repeat &&
+    activeTag !== 'BUTTON' &&
+    activeTag !== 'A'
+  ) {
     event.preventDefault();
     advanceQuestionOrFinish();
     return;

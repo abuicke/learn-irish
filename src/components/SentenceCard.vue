@@ -162,6 +162,8 @@ function handleSkip() {
 }
 
 function handleGlobalKeydown(event: KeyboardEvent) {
+  if (event.defaultPrevented) return;
+
   if (
     (event.altKey || event.ctrlKey) &&
     (event.key === 'h' || event.key === 'H')
@@ -173,9 +175,15 @@ function handleGlobalKeydown(event: KeyboardEvent) {
     return;
   }
 
-  if (event.key === 'Enter' && isSubmitted.value) {
+  if (event.key === 'Enter' && !event.repeat && isSubmitted.value) {
     const activeTag = (document.activeElement as HTMLElement | null)?.tagName;
-    if (activeTag !== 'BUTTON' && activeTag !== 'A' && activeTag !== 'SELECT') {
+    if (
+      activeTag !== 'BUTTON' &&
+      activeTag !== 'A' &&
+      activeTag !== 'SELECT' &&
+      activeTag !== 'INPUT' &&
+      activeTag !== 'TEXTAREA'
+    ) {
       event.preventDefault();
       emit('advance');
     }

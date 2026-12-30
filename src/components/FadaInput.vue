@@ -53,6 +53,15 @@ watch(
   }
 );
 
+watch(
+  () => props.disabled,
+  (isDisabled) => {
+    if (isDisabled && inputRef.value) {
+      inputRef.value.blur();
+    }
+  }
+);
+
 function handleInput(event: Event) {
   const el = event.target as HTMLInputElement;
   const rawValue = el.value;
@@ -97,8 +106,9 @@ function handleQuickInsert(char: string) {
 }
 
 function handleKeydown(event: KeyboardEvent) {
-  if (event.key === 'Enter' && !event.shiftKey) {
+  if (event.key === 'Enter' && !event.shiftKey && !event.isComposing) {
     event.preventDefault();
+    event.stopPropagation();
     emit('submit');
   }
 }
