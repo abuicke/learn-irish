@@ -52,6 +52,7 @@ import {
   saveStats,
   saveStruggles,
 } from '../lib/storage';
+import BrandLogo from './BrandLogo.vue';
 import DeckImporterModal from './DeckImporterModal.vue';
 import ProgressDrawer from './ProgressDrawer.vue';
 import ReadingCard from './ReadingCard.vue';
@@ -453,11 +454,7 @@ function resetAllFilters() {
       >
         <!-- Brand -->
         <div class="flex items-center gap-3">
-          <div
-            class="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-800 text-sm font-extrabold tracking-tight text-emerald-50 shadow-xs dark:bg-emerald-700"
-          >
-            GA
-          </div>
+          <BrandLogo class="shrink-0" />
           <div>
             <h1 class="text-base font-bold tracking-tight text-slate-900 sm:text-lg dark:text-white">
               Foclóir &amp; Abairt
