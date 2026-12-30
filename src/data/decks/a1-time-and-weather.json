@@ -62,7 +62,8 @@
         "It's seven thirty.",
         "It is 7:30.",
         "It is half seven.",
-        "It is half-past seven."
+        "It is half-past seven.",
+        "It is seven-thirty."
       ],
       "acceptedIrish": [
         "Tá sé leathuair i ndiaidh a seacht."
@@ -274,8 +275,8 @@
         "Is it overcast outside?"
       ],
       "acceptedIrish": [
-        "An bhfuil sé néallach amuigh?",
-        "An bhfuil sé scamallach lasmuigh?"
+        "An bhfuil sé scamallach lasmuigh?",
+        "An bhfuil sé scamallach taobh amuigh?"
       ],
       "dialect": "standard",
       "difficulty": "A1",
@@ -386,9 +387,15 @@
         "We do not often get snow in the winter.",
         "We do not often get snow in winter.",
         "We do not get snow often in the winter.",
-        "We do not get snow often in winter."
+        "We do not get snow often in winter.",
+        "We rarely have snow in the winter.",
+        "We rarely have snow in winter.",
+        "We rarely get snow in the winter.",
+        "We rarely get snow in winter."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Ní minic a bhíonn sneachta againn sa gheimhreadh."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
@@ -444,7 +451,7 @@
         "Sunday's my favorite day."
       ],
       "acceptedIrish": [
-        "Is é Dé Domhnaigh an lá is fearr liom."
+        "Is é an Domhnach an lá is mó a thaitníonn liom."
       ],
       "dialect": "standard",
       "difficulty": "A1",
@@ -610,7 +617,8 @@
         "When does the TV show begin?"
       ],
       "acceptedIrish": [
-        "Cén uair a thosaíonn an clár teilifíse?"
+        "Cén uair a thosaíonn an clár teilifíse?",
+        "Cén t-am a thosaíonn an clár teilifíse?"
       ],
       "dialect": "standard",
       "difficulty": "A1",

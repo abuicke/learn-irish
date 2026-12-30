@@ -127,7 +127,8 @@
         "Cá bhfuil tú ag dul chomh luath seo?",
         "Cá bhfuil tú ag dul chomh luath sin?",
         "Cá bhfuilir ag dul chomh luath san?",
-        "Cá bhfuil sibh ag dul chomh luath seo?"
+        "Cá bhfuil sibh ag dul chomh luath seo?",
+        "Cá bhfuilir ag dul chomh luath so?"
       ],
       "dialect": "munster",
       "difficulty": "A1",
@@ -381,16 +382,16 @@
     {
       "id": "a1-munster-greetings-08",
       "irish": "Níl aon scéal nua agamsa duit.",
-      "english": "I do not have any new news for you.",
+      "english": "I do not have any news for you.",
       "acceptedEnglish": [
         "I don't have any new news for you.",
         "I have no new news for you.",
         "I've no new news for you.",
-        "I do not have any news for you.",
         "I have no news for you.",
         "I've no news for you.",
         "I do not have any fresh news for you.",
-        "I do not have any new story for you."
+        "I do not have any new story for you.",
+        "I do not have any new news for you."
       ],
       "acceptedIrish": [
         "Níl aon scéal nua agam duit.",
@@ -595,7 +596,9 @@
       "acceptedEnglish": [
         "Do you feel like music tonight?",
         "Are you all in the mood for music tonight?",
-        "Do you all feel like music tonight?"
+        "Do you all feel like music tonight?",
+        "Are you in the humour for music tonight?",
+        "Do you fancy some music tonight?"
       ],
       "acceptedIrish": [
         "An bhfuil fonn ceoil ort anocht?"
@@ -650,7 +653,8 @@
         "Farewell and may the road rise with you.",
         "Goodbye and may the road rise to meet you.",
         "Farewell and may the road rise to meet you.",
-        "Bye and may the road rise with you."
+        "Bye and may the road rise with you.",
+        "Goodbye and have a safe journey."
       ],
       "acceptedIrish": [
         "Slán agus go n-éirí an bóthar leat.",
@@ -919,7 +923,7 @@
             {
               "ga": "Téanam",
               "gloss": "let us go / come on",
-              "lemma": "téigh",
+              "lemma": "téanam",
               "note": "Classic Munster 1st person plural imperative ('let's go')"
             },
             {
@@ -1154,7 +1158,7 @@
               "ga": "Shráid",
               "gloss": "Street",
               "lemma": "sráid",
-              "note": "Séimhiú after preposition 'ar' on a definite place name"
+              "note": "Séimhiú on 'sráid' after the simple preposition 'ar' (no article)"
             },
             {
               "ga": "an Phrionsa",

@@ -309,7 +309,7 @@
           "ga": "teilifís",
           "gloss": "television",
           "lemma": "teilifís",
-          "note": "Nouns starting with 't-' do not lenite after 'aon'"
+          "note": "'aon' lenites most consonants, but 't' (like 'd' and 's') resists lenition, so 'teilifís' is unchanged"
         },
         {
           "ga": "sa",
@@ -340,7 +340,11 @@
         "Do you have any sisters or brothers?",
         "Have you sisters or brothers?",
         "Have you got sisters or brothers?",
-        "Have you got any sisters or brothers?"
+        "Have you got any sisters or brothers?",
+        "Do you have brothers or sisters?",
+        "Do you have any brothers or sisters?",
+        "Have you any brothers or sisters?",
+        "Have you got any brothers or sisters?"
       ],
       "acceptedIrish": [
         "An bhfuil deirfiúracha nó deartháireacha agaibh?",
@@ -452,7 +456,10 @@
         "She has a bright apartment in the center of town.",
         "She has a bright flat in the center of town.",
         "She has got a bright apartment in the town centre.",
-        "She has got a bright flat in the town centre."
+        "She has got a bright flat in the town centre.",
+        "She has a bright apartment in the middle of town.",
+        "She has a bright flat in the middle of town.",
+        "She has a bright apartment downtown."
       ],
       "acceptedIrish": [
         "Tá árasán geal i lár an bhaile aici."
@@ -564,10 +571,15 @@
         "Bríd is my granny.",
         "Brid is my granny.",
         "Bríd is my nan.",
-        "Brid is my nan."
+        "Brid is my nan.",
+        "Bríd is my gran.",
+        "Brid is my gran.",
+        "Bríd is my nana.",
+        "Brid is my nana."
       ],
       "acceptedIrish": [
-        "Is í Bríd mo mhamó."
+        "Is í Bríd mo mhamó.",
+        "Is í mo sheanmháthair Bríd."
       ],
       "dialect": "standard",
       "difficulty": "A1",
@@ -951,7 +963,7 @@
               "ga": "caorach",
               "gloss": "of sheep (sheepdog)",
               "lemma": "caora",
-              "note": "Genitive plural of 'caora' ('madra caorach' = sheepdog)"
+              "note": "Genitive of 'caora' (sheep) used attributively ('madra caorach' = sheepdog)"
             },
             {
               "ga": "cairdiúil",
@@ -1111,7 +1123,7 @@
         {
           "id": "q3",
           "type": "evidence",
-          "prompt": "Click the sentence that names all the family members who live with Cathal.",
+          "prompt": "Click the sentence that says which relatives live in the house with Cathal.",
           "promptLanguage": "en",
           "correctSentenceIds": ["s3"],
           "explanation": "Sentence 3 states that his parents ('a thuismitheoirí') and his grandmother Bríd live there too."

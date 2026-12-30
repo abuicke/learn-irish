@@ -231,7 +231,10 @@
       "english": "Eoin drinks orange juice at breakfast.",
       "acceptedEnglish": [
         "Eoin drinks orange juice for breakfast.",
-        "At breakfast Eoin drinks orange juice."
+        "At breakfast Eoin drinks orange juice.",
+        "Eoin drinks orange juice with breakfast.",
+        "Eoin has orange juice at breakfast.",
+        "Eoin has orange juice with breakfast."
       ],
       "acceptedIrish": [
         "Ólann Eoin sú oráiste don bhricfeasta.",
@@ -456,9 +459,13 @@
       "irish": "Tá an piobar agus an salann ar an mbord.",
       "english": "The pepper and the salt are on the table.",
       "acceptedEnglish": [
-        "The pepper and salt are on the table."
+        "The pepper and salt are on the table.",
+        "The salt and pepper are on the table.",
+        "The salt and the pepper are on the table."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Tá an salann agus an piobar ar an mbord."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -524,7 +531,9 @@
         "We have hot dinner at six o'clock.",
         "We have warm dinner at six o'clock.",
         "We have a hot dinner at 6 o'clock.",
-        "We have a warm dinner at 6 o'clock."
+        "We have a warm dinner at 6 o'clock.",
+        "We eat a hot dinner at six o'clock.",
+        "We have a hot dinner at six."
       ],
       "acceptedIrish": [
         "Tá dinnéar te againn ag a sé a chlog.",
@@ -843,7 +852,7 @@
               "ga": "sútha talún",
               "gloss": "of strawberries (strawberry)",
               "lemma": "sú",
-              "note": "Genitive plural of 'sú talún'; unlenited after feminine 'subh' because it is plural and governs the genitive 'talún'"
+              "note": "Genitive plural of 'sú talún' (strawberry); a genitive plural is not lenited after the feminine noun 'subh'"
             },
             {
               "ga": "dheas",
@@ -1097,7 +1106,7 @@
             {
               "ga": "ar fáil",
               "gloss": "available",
-              "lemma": "faigh"
+              "lemma": "fáil"
             },
             {
               "ga": "Dé Luain",

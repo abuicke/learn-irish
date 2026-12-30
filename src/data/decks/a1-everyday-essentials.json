@@ -23,7 +23,9 @@
         "Nice to meet you.",
         "It is nice to meet you.",
         "Glad to meet you.",
-        "Happy to meet you."
+        "Happy to meet you.",
+        "I am delighted to meet you.",
+        "Delighted to meet you."
       ],
       "acceptedIrish": [
         "Tá áthas orm casadh leat.",
@@ -71,7 +73,9 @@
       "irish": "Is múinteoir í Siobhán.",
       "english": "Siobhán is a teacher.",
       "acceptedEnglish": [
-        "Siobhan is a teacher."
+        "Siobhan is a teacher.",
+        "Siobhán's a teacher.",
+        "Siobhan's a teacher."
       ],
       "acceptedIrish": [
         "Múinteoir í Siobhán.",
@@ -230,7 +234,8 @@
       "acceptedIrish": [
         "Conas atá tú, a chara?",
         "Cén chaoi a bhfuil tú, a chara?",
-        "Conas atáir, a chara?"
+        "Conas atáir, a chara?",
+        "Conas taoi, a chara?"
       ],
       "dialect": "ulster",
       "difficulty": "A1",
@@ -479,10 +484,13 @@
       "acceptedEnglish": [
         "He really likes traditional music.",
         "He really enjoys traditional music.",
-        "He adores traditional music."
+        "He adores traditional music.",
+        "He likes traditional music a lot.",
+        "He loves trad music."
       ],
       "acceptedIrish": [
-        "Is aoibhinn leis ceol traidisiúnta."
+        "Is aoibhinn leis ceol traidisiúnta.",
+        "Is breá leis an ceol traidisiúnta."
       ],
       "dialect": "standard",
       "difficulty": "A1",
@@ -528,7 +536,8 @@
         "My brother resides in Galway."
       ],
       "acceptedIrish": [
-        "Cónaíonn mo dheartháir i nGaillimh."
+        "Cónaíonn mo dheartháir i nGaillimh.",
+        "Tá cónaí ar mo dheartháir i nGaillimh."
       ],
       "dialect": "standard",
       "difficulty": "A1",
