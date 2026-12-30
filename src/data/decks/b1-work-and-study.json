@@ -1,0 +1,1686 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "b1-work-and-study",
+    "title": "Work & Study",
+    "description": "Job interviews, deadlines, university life, indirect speech, autonomous verbs (saorbhriathar), and workplace communication.",
+    "difficulty": "B1",
+    "topic": "Work & Study",
+    "topicSlug": "work-and-study",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "b1-work-and-study-01",
+      "irish": "Chuir an chuideachta in iúl di gur éirigh léi san agallamh.",
+      "english": "The company informed her that she succeeded in the interview.",
+      "acceptedEnglish": [
+        "The company let her know that she succeeded in the interview.",
+        "The company informed her that she passed the interview."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Chuir",
+          "gloss": "put",
+          "lemma": "cuir",
+          "note": "'cuir in iúl do X' = inform / let X know"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "chuideachta",
+          "gloss": "company",
+          "lemma": "cuideachta",
+          "note": "Séimhiú on feminine noun 'cuideachta' after 'an'"
+        },
+        {
+          "ga": "in iúl",
+          "gloss": "into knowledge",
+          "lemma": "iúl"
+        },
+        {
+          "ga": "di",
+          "gloss": "to her",
+          "lemma": "do"
+        },
+        {
+          "ga": "gur",
+          "gloss": "that (past)",
+          "lemma": "gur",
+          "note": "Affirmative past subordinate conjunction"
+        },
+        {
+          "ga": "éirigh",
+          "gloss": "succeeded",
+          "lemma": "éirigh",
+          "note": "'éirigh le X' = X succeeds"
+        },
+        {
+          "ga": "léi",
+          "gloss": "with her",
+          "lemma": "le"
+        },
+        {
+          "ga": "san",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "agallamh",
+          "gloss": "interview",
+          "lemma": "agallamh",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-and-study-02",
+      "irish": "Tugadh ardú céime do Chathal tar éis trí bliana sa chomhlacht.",
+      "english": "Cathal was given a promotion after three years in the firm.",
+      "acceptedEnglish": [
+        "Cathal was promoted after three years in the company.",
+        "Cathal was given a promotion after three years at the company."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Tugadh",
+          "gloss": "was given",
+          "lemma": "tabhair",
+          "note": "Autonomous (saorbhriathar) past tense of irregular verb 'tabhair'"
+        },
+        {
+          "ga": "ardú",
+          "gloss": "a raising / promotion",
+          "lemma": "ardú"
+        },
+        {
+          "ga": "céime",
+          "gloss": "of rank ('ardú céime' = promotion)",
+          "lemma": "céim"
+        },
+        {
+          "ga": "do",
+          "gloss": "to",
+          "lemma": "do"
+        },
+        {
+          "ga": "Chathal",
+          "gloss": "Cathal",
+          "lemma": "Cathal",
+          "note": "Séimhiú after preposition 'do'"
+        },
+        {
+          "ga": "tar éis",
+          "gloss": "after",
+          "lemma": "éis"
+        },
+        {
+          "ga": "trí",
+          "gloss": "three",
+          "lemma": "trí"
+        },
+        {
+          "ga": "bliana",
+          "gloss": "years",
+          "lemma": "bliain",
+          "note": "Special counting plural 'bliana' used after numbers 3–10"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "chomhlacht",
+          "gloss": "firm / company",
+          "lemma": "comhlacht",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-and-study-03",
+      "irish": "Mura gcuirfidh tú an t-iarratas isteach inniu, caillfidh tú an spriocdháta.",
+      "english": "Unless you submit the application today, you will miss the deadline.",
+      "acceptedEnglish": [
+        "If you do not submit the application today, you will miss the deadline.",
+        "If you don't submit the application today, you'll miss the deadline."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Mura",
+          "gloss": "unless / if not",
+          "lemma": "mura"
+        },
+        {
+          "ga": "gcuirfidh",
+          "gloss": "will put",
+          "lemma": "cuir",
+          "note": "Urú ('g-') on future 'cuirfidh' after 'mura'"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "t-iarratas",
+          "gloss": "application",
+          "lemma": "iarratas",
+          "note": "Prefix 't-' on masculine vowel-initial noun after 'an'"
+        },
+        {
+          "ga": "isteach",
+          "gloss": "in ('cuir isteach' = submit)",
+          "lemma": "isteach",
+          "punctuation": ","
+        },
+        {
+          "ga": "caillfidh",
+          "gloss": "will miss",
+          "lemma": "caill"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "spriocdháta",
+          "gloss": "deadline",
+          "lemma": "spriocdháta",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-and-study-04",
+      "irish": "Tá sé ar intinn ag Sorcha céim mháistreachta a dhéanamh an bhliain seo chugainn.",
+      "english": "Sorcha intends to do a master's degree next year.",
+      "acceptedEnglish": [
+        "Sorcha plans to do a master's degree next year.",
+        "Sorcha intends to do a masters degree next year."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "sé",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "ar intinn",
+          "gloss": "on mind (intended)",
+          "lemma": "intinn",
+          "note": "Idiom 'Tá sé ar intinn ag X' = X intends / plans"
+        },
+        {
+          "ga": "ag",
+          "gloss": "at",
+          "lemma": "ag"
+        },
+        {
+          "ga": "Sorcha",
+          "gloss": "Sorcha",
+          "lemma": "Sorcha"
+        },
+        {
+          "ga": "céim",
+          "gloss": "a degree",
+          "lemma": "céim"
+        },
+        {
+          "ga": "mháistreachta",
+          "gloss": "master's",
+          "lemma": "máistreacht",
+          "note": "Séimhiú on genitive noun modifying feminine 'céim'"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "dhéanamh",
+          "gloss": "do",
+          "lemma": "déan"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhliain",
+          "gloss": "year",
+          "lemma": "bliain",
+          "note": "Séimhiú on feminine 'bliain' after 'an'"
+        },
+        {
+          "ga": "seo chugainn",
+          "gloss": "next (coming towards us)",
+          "lemma": "chuig",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-and-study-05",
+      "irish": "B'éigean dúinn fanacht déanach chun an tuarascáil airgeadais a chríochnú.",
+      "english": "We had to stay late to finish the financial report.",
+      "acceptedEnglish": [
+        "We were obliged to stay late to complete the financial report.",
+        "We had to stay late in order to finish the financial report."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["copula", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "B'éigean",
+          "gloss": "was necessary",
+          "lemma": "éigean",
+          "note": "Past copula 'b'éigean do X' expresses past obligation ('X had to')"
+        },
+        {
+          "ga": "dúinn",
+          "gloss": "for us",
+          "lemma": "do"
+        },
+        {
+          "ga": "fanacht",
+          "gloss": "to stay",
+          "lemma": "fan"
+        },
+        {
+          "ga": "déanach",
+          "gloss": "late",
+          "lemma": "déanach"
+        },
+        {
+          "ga": "chun",
+          "gloss": "to / in order to",
+          "lemma": "chun"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "tuarascáil",
+          "gloss": "report",
+          "lemma": "tuarascáil"
+        },
+        {
+          "ga": "airgeadais",
+          "gloss": "financial",
+          "lemma": "airgeadas"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "chríochnú",
+          "gloss": "finish",
+          "lemma": "críochnaigh",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-and-study-06",
+      "irish": "D'fhiafraigh an bainisteoir díom an raibh taithí agam ar an mbogearra sin.",
+      "english": "The manager asked me whether I had experience with that software.",
+      "acceptedEnglish": [
+        "The manager asked me if I had experience with that software."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "D'fhiafraigh",
+          "gloss": "asked / inquired",
+          "lemma": "fiafraigh",
+          "note": "'fiafraigh de X' = ask X (for information)"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bainisteoir",
+          "gloss": "manager",
+          "lemma": "bainisteoir"
+        },
+        {
+          "ga": "díom",
+          "gloss": "of me",
+          "lemma": "de",
+          "note": "Prepositional pronoun: de + mé"
+        },
+        {
+          "ga": "an",
+          "gloss": "whether / if",
+          "lemma": "an",
+          "note": "Indirect question particle 'an' used before past dependent 'raibh'"
+        },
+        {
+          "ga": "raibh",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "taithí",
+          "gloss": "experience",
+          "lemma": "taithí"
+        },
+        {
+          "ga": "agam",
+          "gloss": "at me",
+          "lemma": "ag"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on / with",
+          "lemma": "ar",
+          "note": "'taithí ar X' = experience with X"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "mbogearra",
+          "gloss": "software",
+          "lemma": "bogearra",
+          "note": "Urú ('m-') on 'bogearra' after 'ar an'"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-and-study-07",
+      "irish": "Dúirt an léachtóir nach mbeadh aon rang againn maidin Dé hAoine.",
+      "english": "The lecturer said that we would not have any class on Friday morning.",
+      "acceptedEnglish": [
+        "The lecturer said we wouldn't have any class on Friday morning.",
+        "The lecturer said we would have no class on Friday morning."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Dúirt",
+          "gloss": "said",
+          "lemma": "abair"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "léachtóir",
+          "gloss": "lecturer",
+          "lemma": "léachtóir"
+        },
+        {
+          "ga": "nach",
+          "gloss": "that not",
+          "lemma": "nach",
+          "note": "Negative subordinate particle triggering urú"
+        },
+        {
+          "ga": "mbeadh",
+          "gloss": "would be",
+          "lemma": "bí",
+          "note": "Conditional of 'bí' with urú ('m-') after 'nach' (sequence of tenses in indirect speech)"
+        },
+        {
+          "ga": "aon",
+          "gloss": "any",
+          "lemma": "aon"
+        },
+        {
+          "ga": "rang",
+          "gloss": "class",
+          "lemma": "rang"
+        },
+        {
+          "ga": "againn",
+          "gloss": "at us",
+          "lemma": "ag"
+        },
+        {
+          "ga": "maidin",
+          "gloss": "morning",
+          "lemma": "maidin"
+        },
+        {
+          "ga": "Dé hAoine",
+          "gloss": "Friday",
+          "lemma": "Aoine",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-and-study-08",
+      "irish": "Bíonn brú mór ar mhic léinn le linn sheachtain na scrúduithe.",
+      "english": "Students are under great pressure during exam week.",
+      "acceptedEnglish": [
+        "There is a lot of pressure on students during exam week."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bíonn",
+          "gloss": "is (habitually)",
+          "lemma": "bí"
+        },
+        {
+          "ga": "brú",
+          "gloss": "pressure",
+          "lemma": "brú"
+        },
+        {
+          "ga": "mór",
+          "gloss": "great / big",
+          "lemma": "mór"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "mhic léinn",
+          "gloss": "students",
+          "lemma": "mac",
+          "note": "Séimhiú on indefinite plural 'mic léinn' after preposition 'ar'"
+        },
+        {
+          "ga": "le linn",
+          "gloss": "during",
+          "lemma": "linn",
+          "note": "Governs the genitive case"
+        },
+        {
+          "ga": "sheachtain",
+          "gloss": "week",
+          "lemma": "seachtain",
+          "note": "When followed by a definite genitive ('na scrúduithe'), 'seachtain' is lenited rather than inflected"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "scrúduithe",
+          "gloss": "exams",
+          "lemma": "scrúdú",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-and-study-09",
+      "irish": "Rinne Lorcán cur i láthair soiléir os comhair an choiste.",
+      "english": "Lorcán gave a clear presentation in front of the committee.",
+      "acceptedEnglish": [
+        "Lorcan made a clear presentation before the committee.",
+        "Lorcán made a clear presentation in front of the committee."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Rinne",
+          "gloss": "made / gave",
+          "lemma": "déan"
+        },
+        {
+          "ga": "Lorcán",
+          "gloss": "Lorcán",
+          "lemma": "Lorcán"
+        },
+        {
+          "ga": "cur i láthair",
+          "gloss": "a presentation",
+          "lemma": "láthair"
+        },
+        {
+          "ga": "soiléir",
+          "gloss": "clear",
+          "lemma": "soiléir"
+        },
+        {
+          "ga": "os comhair",
+          "gloss": "in front of",
+          "lemma": "comhair"
+        },
+        {
+          "ga": "an",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "choiste",
+          "gloss": "committee",
+          "lemma": "coiste",
+          "note": "Masculine genitive singular lenited after 'an'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-and-study-10",
+      "irish": "Ní cheadaítear gutháin phóca a úsáid i halla na scrúduithe.",
+      "english": "Mobile phones are not permitted to be used in the exam hall.",
+      "acceptedEnglish": [
+        "Using mobile phones is not allowed in the examination hall.",
+        "Cell phones are not allowed in the exam hall."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ní",
+          "gloss": "not",
+          "lemma": "ní"
+        },
+        {
+          "ga": "cheadaítear",
+          "gloss": "is permitted",
+          "lemma": "ceadaigh",
+          "note": "Autonomous present tense takes séimhiú after 'ní' in Standard Irish"
+        },
+        {
+          "ga": "gutháin",
+          "gloss": "phones",
+          "lemma": "guthán"
+        },
+        {
+          "ga": "phóca",
+          "gloss": "mobile",
+          "lemma": "póca",
+          "note": "Séimhiú after slender-ending plural 'gutháin'"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "úsáid",
+          "gloss": "use",
+          "lemma": "úsáid"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "halla",
+          "gloss": "hall",
+          "lemma": "halla"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "scrúduithe",
+          "gloss": "exams",
+          "lemma": "scrúdú",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-and-study-11",
+      "irish": " Tá an cúrsa oiliúna seo dírithe ar chéimithe óga.",
+      "english": "This training course is aimed at young graduates.",
+      "acceptedEnglish": [
+        "This training course is directed at young graduates."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "cúrsa",
+          "gloss": "course",
+          "lemma": "cúrsa"
+        },
+        {
+          "ga": "oiliúna",
+          "gloss": "of training",
+          "lemma": "oiliúint"
+        },
+        {
+          "ga": "seo",
+          "gloss": "this",
+          "lemma": "seo"
+        },
+        {
+          "ga": "dírithe",
+          "gloss": "aimed / directed",
+          "lemma": "dírigh"
+        },
+        {
+          "ga": "ar",
+          "gloss": "at / on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "chéimithe",
+          "gloss": "graduates",
+          "lemma": "céimí",
+          "note": "Séimhiú after preposition 'ar'"
+        },
+        {
+          "ga": "óga",
+          "gloss": "young (plural)",
+          "lemma": "óg",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-and-study-12",
+      "irish": "Is fiú go mór scileanna nua ríomhaireachta a fhoghlaim.",
+      "english": "It is well worth learning new computer skills.",
+      "acceptedEnglish": [
+        "Learning new computer skills is well worthwhile."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["copula", "mutations"],
+      "tokens": [
+        {
+          "ga": "Is fiú",
+          "gloss": "it is worth",
+          "lemma": "fiú"
+        },
+        {
+          "ga": "go mór",
+          "gloss": "greatly / well",
+          "lemma": "mór"
+        },
+        {
+          "ga": "scileanna",
+          "gloss": "skills",
+          "lemma": "scil"
+        },
+        {
+          "ga": "nua",
+          "gloss": "new",
+          "lemma": "nua"
+        },
+        {
+          "ga": "ríomhaireachta",
+          "gloss": "of computing",
+          "lemma": "ríomhaireacht"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "fhoghlaim",
+          "gloss": "learn",
+          "lemma": "foghlaim",
+          "note": "Séimhiú on verbal noun 'foghlaim' after 'a'",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "b1-work-and-study-p1",
+      "title": "Tar éis an Agallaimh i Luimneach",
+      "format": "dialogue",
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Lorcán",
+          "irish": "Conas a d'éirigh leat san agallamh poist ar maidin, a Shorcha?",
+          "english": "How did you get on in the job interview this morning, Sorcha?",
+          "tokens": [
+            {
+              "ga": "Conas",
+              "gloss": "how",
+              "lemma": "conas"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "d'éirigh",
+              "gloss": "succeeded / got on",
+              "lemma": "éirigh"
+            },
+            {
+              "ga": "leat",
+              "gloss": "with you",
+              "lemma": "le"
+            },
+            {
+              "ga": "san",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "agallamh",
+              "gloss": "interview",
+              "lemma": "agallamh"
+            },
+            {
+              "ga": "poist",
+              "gloss": "of job",
+              "lemma": "post"
+            },
+            {
+              "ga": "ar maidin",
+              "gloss": "this morning",
+              "lemma": "maidin",
+              "punctuation": ","
+            },
+            {
+              "ga": "a",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Shorcha",
+              "gloss": "Sorcha",
+              "lemma": "Sorcha",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Sorcha",
+          "irish": "Bhí mé beagán neirbhíseach ar dtús mar bhí triúr ar an bpainéal.",
+          "english": "I was a little nervous at first because there were three people on the panel.",
+          "tokens": [
+            {
+              "ga": "Bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "beagán",
+              "gloss": "a little",
+              "lemma": "beagán"
+            },
+            {
+              "ga": "neirbhíseach",
+              "gloss": "nervous",
+              "lemma": "neirbhíseach"
+            },
+            {
+              "ga": "ar dtús",
+              "gloss": "at first",
+              "lemma": "tús"
+            },
+            {
+              "ga": "mar",
+              "gloss": "because",
+              "lemma": "mar"
+            },
+            {
+              "ga": "bhí",
+              "gloss": "there were",
+              "lemma": "bí"
+            },
+            {
+              "ga": "triúr",
+              "gloss": "three people",
+              "lemma": "triúr",
+              "note": "Personal numeral used for counting people"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bpainéal",
+              "gloss": "panel",
+              "lemma": "painéal",
+              "note": "Urú ('b-') after 'ar an'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Sorcha",
+          "irish": "Chuir siad ceisteanna deacra orm i nGaeilge agus i mBéarla araon.",
+          "english": "They asked me difficult questions in both Irish and English.",
+          "tokens": [
+            {
+              "ga": "Chuir",
+              "gloss": "put / asked",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "siad",
+              "gloss": "they",
+              "lemma": "siad"
+            },
+            {
+              "ga": "ceisteanna",
+              "gloss": "questions",
+              "lemma": "ceist"
+            },
+            {
+              "ga": "deacra",
+              "gloss": "difficult (plural)",
+              "lemma": "deacair"
+            },
+            {
+              "ga": "orm",
+              "gloss": "on me",
+              "lemma": "ar"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "nGaeilge",
+              "gloss": "Irish",
+              "lemma": "Gaeilge",
+              "note": "Urú ('n-') after 'i'"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "mBéarla",
+              "gloss": "English",
+              "lemma": "Béarla",
+              "note": "Urú ('m-') after 'i'"
+            },
+            {
+              "ga": "araon",
+              "gloss": "both",
+              "lemma": "araon",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Lorcán",
+          "irish": "Ar labhair tú fút féin agus faoin tionscadal taighde a rinne tú san ollscoil?",
+          "english": "Did you speak about yourself and about the research project you did at university?",
+          "tokens": [
+            {
+              "ga": "Ar",
+              "gloss": "did (question)",
+              "lemma": "ar"
+            },
+            {
+              "ga": "labhair",
+              "gloss": "spoke",
+              "lemma": "labhair"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "fút",
+              "gloss": "about you",
+              "lemma": "faoi",
+              "note": "Prepositional pronoun: faoi + tú"
+            },
+            {
+              "ga": "féin",
+              "gloss": "yourself",
+              "lemma": "féin"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "faoin",
+              "gloss": "about the",
+              "lemma": "faoi"
+            },
+            {
+              "ga": "tionscadal",
+              "gloss": "project",
+              "lemma": "tionscadal"
+            },
+            {
+              "ga": "taighde",
+              "gloss": "research",
+              "lemma": "taighde"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "rinne",
+              "gloss": "did",
+              "lemma": "déan"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "san",
+              "gloss": "in the / at",
+              "lemma": "i"
+            },
+            {
+              "ga": "ollscoil",
+              "gloss": "university",
+              "lemma": "ollscoil",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Sorcha",
+          "irish": "Labhair, agus bhí suim mhór acu sna torthaí a bhain ár bhfoireann amach.",
+          "english": "Yes I did, and they had great interest in the results our team achieved.",
+          "tokens": [
+            {
+              "ga": "Labhair",
+              "gloss": "spoke (yes)",
+              "lemma": "labhair",
+              "punctuation": ","
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "suim",
+              "gloss": "interest",
+              "lemma": "suim"
+            },
+            {
+              "ga": "mhór",
+              "gloss": "great",
+              "lemma": "mór"
+            },
+            {
+              "ga": "acu",
+              "gloss": "at them",
+              "lemma": "ag"
+            },
+            {
+              "ga": "sna",
+              "gloss": "in the (plural)",
+              "lemma": "i"
+            },
+            {
+              "ga": "torthaí",
+              "gloss": "results",
+              "lemma": "toradh"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "bhain",
+              "gloss": "achieved / extracted",
+              "lemma": "bain",
+              "note": "'bain amach' = achieve / reach"
+            },
+            {
+              "ga": "ár",
+              "gloss": "our",
+              "lemma": "ár"
+            },
+            {
+              "ga": "bhfoireann",
+              "gloss": "team",
+              "lemma": "foireann",
+              "note": "Urú ('bh-') on 'foireann' after 'ár'"
+            },
+            {
+              "ga": "amach",
+              "gloss": "out",
+              "lemma": "amach",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "Sorcha",
+          "irish": "Dúirt siad liom go mbeadh scéal cinnte acu dom roimh an gCéadaoin.",
+          "english": "They told me that they would have definite news for me before Wednesday.",
+          "tokens": [
+            {
+              "ga": "Dúirt",
+              "gloss": "said / told",
+              "lemma": "abair"
+            },
+            {
+              "ga": "siad",
+              "gloss": "they",
+              "lemma": "siad"
+            },
+            {
+              "ga": "liom",
+              "gloss": "to me",
+              "lemma": "le"
+            },
+            {
+              "ga": "go",
+              "gloss": "that",
+              "lemma": "go"
+            },
+            {
+              "ga": "mbeadh",
+              "gloss": "would be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "scéal",
+              "gloss": "news / word",
+              "lemma": "scéal"
+            },
+            {
+              "ga": "cinnte",
+              "gloss": "definite",
+              "lemma": "cinnte"
+            },
+            {
+              "ga": "acu",
+              "gloss": "at them",
+              "lemma": "ag"
+            },
+            {
+              "ga": "dom",
+              "gloss": "for me",
+              "lemma": "do"
+            },
+            {
+              "ga": "roimh",
+              "gloss": "before",
+              "lemma": "roimh"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "gCéadaoin",
+              "gloss": "Wednesday",
+              "lemma": "Céadaoin",
+              "note": "Urú ('g-') after 'roimh an'",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Cé mhéad duine a bhí ar phainéal an agallaimh?",
+          "promptLanguage": "ga",
+          "options": [
+            "Duine amháin",
+            "Beirt",
+            "Triúr",
+            "Ceathrar"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "Deir Sorcha in abairt 2 go raibh 'triúr ar an bpainéal'.",
+          "evidenceSentenceId": "s2"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Rinneadh an t-agallamh i mBéarla amháin.",
+          "promptLanguage": "ga",
+          "correctAnswer": "false",
+          "explanation": "Deir Sorcha in abairt 3 gur chuir siad ceisteanna uirthi 'i nGaeilge agus i mBéarla araon'.",
+          "evidenceSentenceId": "s3"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a insíonn cathain a gheobhaidh Sorcha freagra ón bpainéal.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s6"],
+          "explanation": "In abairt 6, dúirt siad léi go mbeadh scéal cinnte acu di roimh an gCéadaoin."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-and-study-p2",
+      "title": "Rialacha na Leabharlainne le Linn na Scrúduithe",
+      "format": "notice",
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Beidh leabharlann na hollscoile oscailte go dtí meán oíche ar feadh an mhí seo.",
+          "english": "The university library will be open until midnight throughout this month.",
+          "tokens": [
+            {
+              "ga": "Beidh",
+              "gloss": "will be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "leabharlann",
+              "gloss": "library",
+              "lemma": "leabharlann"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "hollscoile",
+              "gloss": "university",
+              "lemma": "ollscoil",
+              "note": "Feminine genitive singular with prefix 'h-' after 'na'"
+            },
+            {
+              "ga": "oscailte",
+              "gloss": "open",
+              "lemma": "oscailte"
+            },
+            {
+              "ga": "go dtí",
+              "gloss": "until",
+              "lemma": "tí"
+            },
+            {
+              "ga": "meán oíche",
+              "gloss": "midnight",
+              "lemma": "oíche"
+            },
+            {
+              "ga": "ar feadh",
+              "gloss": "throughout",
+              "lemma": "feadh"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "mhí",
+              "gloss": "month",
+              "lemma": "mí"
+            },
+            {
+              "ga": "seo",
+              "gloss": "this",
+              "lemma": "seo",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Ní mór do gach mac léinn cárta aitheantais bailí a thaispeáint ag an deasc.",
+          "english": "Every student must show a valid identity card at the desk.",
+          "tokens": [
+            {
+              "ga": "Ní mór",
+              "gloss": "must / is necessary",
+              "lemma": "mór",
+              "note": "'Ní mór do X' = X must"
+            },
+            {
+              "ga": "do",
+              "gloss": "for / to",
+              "lemma": "do"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "mac léinn",
+              "gloss": "student",
+              "lemma": "mac"
+            },
+            {
+              "ga": "cárta",
+              "gloss": "card",
+              "lemma": "cárta"
+            },
+            {
+              "ga": "aitheantais",
+              "gloss": "of identity",
+              "lemma": "aitheantas"
+            },
+            {
+              "ga": "bailí",
+              "gloss": "valid",
+              "lemma": "bailí"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "thaispeáint",
+              "gloss": "show",
+              "lemma": "taispeáin"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "deasc",
+              "gloss": "desk",
+              "lemma": "deasc",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Tá cosc iomlán ar chomhrá ar an dara hurlár.",
+          "english": "There is a complete ban on talking on the second floor.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "there is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "cosc",
+              "gloss": "a ban / prohibition",
+              "lemma": "cosc"
+            },
+            {
+              "ga": "iomlán",
+              "gloss": "complete",
+              "lemma": "iomlán"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "chomhrá",
+              "gloss": "conversation / talking",
+              "lemma": "comhrá"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "dara",
+              "gloss": "second",
+              "lemma": "dara",
+              "note": "Ordinal 'dara' prefixes 'h-' to a following vowel"
+            },
+            {
+              "ga": "hurlár",
+              "gloss": "floor",
+              "lemma": "urlár",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Is féidir seomraí staidéir ghrúpa a chur in áirithe ar shuíomh na leabharlainne.",
+          "english": "Group study rooms can be booked on the library website.",
+          "tokens": [
+            {
+              "ga": "Is féidir",
+              "gloss": "it is possible / can",
+              "lemma": "féidir"
+            },
+            {
+              "ga": "seomraí",
+              "gloss": "rooms",
+              "lemma": "seomra"
+            },
+            {
+              "ga": "staidéir",
+              "gloss": "of study",
+              "lemma": "staidéar"
+            },
+            {
+              "ga": "ghrúpa",
+              "gloss": "of group",
+              "lemma": "grúpa"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "chur in áirithe",
+              "gloss": "book / reserve",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "shuíomh",
+              "gloss": "website / site",
+              "lemma": "suíomh"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "leabharlainne",
+              "gloss": "library",
+              "lemma": "leabharlann",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Ní cheadaítear bia te a thabhairt isteach sna seomraí léitheoireachta.",
+          "english": "Hot food is not allowed to be brought into the reading rooms.",
+          "tokens": [
+            {
+              "ga": "Ní",
+              "gloss": "not",
+              "lemma": "ní"
+            },
+            {
+              "ga": "cheadaítear",
+              "gloss": "is permitted",
+              "lemma": "ceadaigh"
+            },
+            {
+              "ga": "bia",
+              "gloss": "food",
+              "lemma": "bia"
+            },
+            {
+              "ga": "te",
+              "gloss": "hot",
+              "lemma": "te"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "thabhairt",
+              "gloss": "bring",
+              "lemma": "tabhair"
+            },
+            {
+              "ga": "isteach",
+              "gloss": "into",
+              "lemma": "isteach"
+            },
+            {
+              "ga": "sna",
+              "gloss": "in the (plural)",
+              "lemma": "i"
+            },
+            {
+              "ga": "seomraí",
+              "gloss": "rooms",
+              "lemma": "seomra"
+            },
+            {
+              "ga": "léitheoireachta",
+              "gloss": "of reading",
+              "lemma": "léitheoireacht",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Cuirtear tae luibhe ar fáil saor in aisce sa phríomhshlí ag a naoi gach oíche.",
+          "english": "Herbal tea is provided free of charge in the main lobby at nine every night.",
+          "tokens": [
+            {
+              "ga": "Cuirtear",
+              "gloss": "is put / provided",
+              "lemma": "cuir",
+              "note": "Autonomous present of 'cuir'"
+            },
+            {
+              "ga": "tae",
+              "gloss": "tea",
+              "lemma": "tae"
+            },
+            {
+              "ga": "luibhe",
+              "gloss": "herbal (of herb)",
+              "lemma": "luibh"
+            },
+            {
+              "ga": "ar fáil",
+              "gloss": "available",
+              "lemma": "faigh"
+            },
+            {
+              "ga": "saor in aisce",
+              "gloss": "free of charge",
+              "lemma": "saor"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "phríomhshlí",
+              "gloss": "main lobby / hall",
+              "lemma": "slí"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "a naoi",
+              "gloss": "nine",
+              "lemma": "naoi"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "oíche",
+              "gloss": "night",
+              "lemma": "oíche",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Conas is féidir seomra staidéir ghrúpa a chur in áirithe?",
+          "promptLanguage": "ga",
+          "options": [
+            "Trí ghlaoch gutháin amháin",
+            "Ar shuíomh na leabharlainne",
+            "Trí litir a sheoladh chuig an uachtarán",
+            "Níl cead seomraí a chur in áirithe"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Deir abairt 4 gur féidir iad a chur in áirithe 'ar shuíomh na leabharlainne'.",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Gearrtar fíneáil deich n-euro ar dhuine ar bith a labhraíonn ar an dara hurlár.",
+          "promptLanguage": "ga",
+          "correctAnswer": "not-mentioned",
+          "explanation": "Deir an fógra go bhfuil cosc iomlán ar chomhrá ar an dara hurlár, ach ní luaitear aon fhíneáil airgid."
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a mhíníonn cad a chaithfidh gach mac léinn a thaispeáint ag an deasc.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s2"],
+          "explanation": "Míníonn abairt 2 nach mór cárta aitheantais bailí a thaispeáint ag an deasc."
+        }
+      ]
+    }
+  ]
+}

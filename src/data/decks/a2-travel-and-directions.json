@@ -1,0 +1,1577 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "a2-travel-and-directions",
+    "title": "Travel & Directions",
+    "description": "Asking and giving street directions, train and ferry timetables, booking accommodation, and travelling between Irish towns.",
+    "difficulty": "A2",
+    "topic": "Travel & Directions",
+    "topicSlug": "travel-and-directions",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "a2-travel-and-directions-01",
+      "irish": "Cas ar chlé ag na soilse tráchta agus téigh díreach ar aghaidh.",
+      "english": "Turn left at the traffic lights and go straight ahead.",
+      "acceptedEnglish": [
+        "Turn left at the traffic lights and go straight on."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cas",
+          "gloss": "turn",
+          "lemma": "cas"
+        },
+        {
+          "ga": "ar chlé",
+          "gloss": "left / to the left",
+          "lemma": "clé",
+          "note": "Fixed directional phrase with séimhiú after 'ar'"
+        },
+        {
+          "ga": "ag",
+          "gloss": "at",
+          "lemma": "ag"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "soilse",
+          "gloss": "lights",
+          "lemma": "solas"
+        },
+        {
+          "ga": "tráchta",
+          "gloss": "of traffic",
+          "lemma": "trácht"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "téigh",
+          "gloss": "go",
+          "lemma": "téigh",
+          "note": "2nd person singular imperative of irregular verb 'téigh'"
+        },
+        {
+          "ga": "díreach",
+          "gloss": "straight",
+          "lemma": "díreach"
+        },
+        {
+          "ga": "ar aghaidh",
+          "gloss": "ahead / forward",
+          "lemma": "aghaidh",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-02",
+      "irish": "An bhfuil an t-óstán i bhfad ón aerfort?",
+      "english": "Is the hotel far from the airport?",
+      "acceptedEnglish": [],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "An",
+          "gloss": "(question)",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "t-óstán",
+          "gloss": "hotel",
+          "lemma": "óstán",
+          "note": "Prefix 't-' on masculine vowel-initial noun 'óstán' after 'an'"
+        },
+        {
+          "ga": "i bhfad",
+          "gloss": "far",
+          "lemma": "fad",
+          "note": "Urú ('bh-') on 'fad' after 'i'"
+        },
+        {
+          "ga": "ón",
+          "gloss": "from the",
+          "lemma": "ó",
+          "note": "Contraction of 'ó + an'"
+        },
+        {
+          "ga": "aerfort",
+          "gloss": "airport",
+          "lemma": "aerfort",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-03",
+      "irish": "Fágann an traein go Baile Átha Luain ó ardán a trí.",
+      "english": "The train to Athlone leaves from platform three.",
+      "acceptedEnglish": [
+        "The train to Athlone departs from platform three."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["everyday"],
+      "tokens": [
+        {
+          "ga": "Fágann",
+          "gloss": "leaves / departs",
+          "lemma": "fág"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "traein",
+          "gloss": "train",
+          "lemma": "traein"
+        },
+        {
+          "ga": "go",
+          "gloss": "to",
+          "lemma": "go"
+        },
+        {
+          "ga": "Baile Átha Luain",
+          "gloss": "Athlone",
+          "lemma": "baile"
+        },
+        {
+          "ga": "ó",
+          "gloss": "from",
+          "lemma": "ó"
+        },
+        {
+          "ga": "ardán",
+          "gloss": "platform",
+          "lemma": "ardán"
+        },
+        {
+          "ga": "a trí",
+          "gloss": "three",
+          "lemma": "trí",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-04",
+      "irish": "Cheannaigh Ruairí ticéad fillte ar líne inné.",
+      "english": "Ruairí bought a return ticket online yesterday.",
+      "acceptedEnglish": [
+        "Ruairi bought a return ticket online yesterday.",
+        "Ruairí bought a round-trip ticket online yesterday.",
+        "Ruairi bought a round-trip ticket online yesterday."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cheannaigh",
+          "gloss": "bought",
+          "lemma": "ceannaigh"
+        },
+        {
+          "ga": "Ruairí",
+          "gloss": "Ruairí",
+          "lemma": "Ruairí"
+        },
+        {
+          "ga": "ticéad",
+          "gloss": "a ticket",
+          "lemma": "ticéad"
+        },
+        {
+          "ga": "fillte",
+          "gloss": "return (round-trip)",
+          "lemma": "fill"
+        },
+        {
+          "ga": "ar líne",
+          "gloss": "online",
+          "lemma": "líne"
+        },
+        {
+          "ga": "inné",
+          "gloss": "yesterday",
+          "lemma": "inné",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-05",
+      "irish": "Ní dheachaigh an bád farantóireachta amach mar bhí stoirm ann.",
+      "english": "The ferry did not go out because there was a storm.",
+      "acceptedEnglish": [
+        "The ferry didn't go out because there was a storm.",
+        "The ferryboat did not sail out because there was a storm."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Ní",
+          "gloss": "did not",
+          "lemma": "ní",
+          "note": "Irregular past 'deachaigh' takes 'ní' (not 'níor') with séimhiú"
+        },
+        {
+          "ga": "dheachaigh",
+          "gloss": "went",
+          "lemma": "téigh",
+          "note": "Dependent past form 'deachaigh' of 'téigh' with séimhiú after 'ní'"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bád",
+          "gloss": "boat",
+          "lemma": "bád"
+        },
+        {
+          "ga": "farantóireachta",
+          "gloss": "ferry",
+          "lemma": "farantóireacht"
+        },
+        {
+          "ga": "amach",
+          "gloss": "out",
+          "lemma": "amach"
+        },
+        {
+          "ga": "mar",
+          "gloss": "because",
+          "lemma": "mar"
+        },
+        {
+          "ga": "bhí",
+          "gloss": "there was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "stoirm",
+          "gloss": "a storm",
+          "lemma": "stoirm"
+        },
+        {
+          "ga": "ann",
+          "gloss": "in it / there",
+          "lemma": "i",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-06",
+      "irish": "Cá bhfuil oifig na dturasóirí sa bhaile seo?",
+      "english": "Where is the tourist office in this town?",
+      "acceptedEnglish": [
+        "Where's the tourist office in this town?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cá",
+          "gloss": "where",
+          "lemma": "cá"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "oifig",
+          "gloss": "office",
+          "lemma": "oifig"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the (plural)",
+          "lemma": "an",
+          "note": "Genitive plural article 'na' triggers urú"
+        },
+        {
+          "ga": "dturasóirí",
+          "gloss": "tourists",
+          "lemma": "turasóir",
+          "note": "Urú ('d-') on genitive plural 'turasóirí' after 'na'"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the / in",
+          "lemma": "i"
+        },
+        {
+          "ga": "bhaile",
+          "gloss": "town",
+          "lemma": "baile"
+        },
+        {
+          "ga": "seo",
+          "gloss": "this",
+          "lemma": "seo",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-07",
+      "irish": "Thóg sé dhá uair an chloig orainn tiomáint go Port Láirge.",
+      "english": "It took us two hours to drive to Waterford.",
+      "acceptedEnglish": [],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Thóg",
+          "gloss": "took",
+          "lemma": "tóg",
+          "note": "'tógann sé [am] ar X' = it takes X [time]"
+        },
+        {
+          "ga": "sé",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "dhá",
+          "gloss": "two",
+          "lemma": "dhá"
+        },
+        {
+          "ga": "uair",
+          "gloss": "hours",
+          "lemma": "uair"
+        },
+        {
+          "ga": "an chloig",
+          "gloss": "of the clock",
+          "lemma": "clog"
+        },
+        {
+          "ga": "orainn",
+          "gloss": "on us",
+          "lemma": "ar",
+          "note": "Prepositional pronoun: ar + sinn/muid"
+        },
+        {
+          "ga": "tiomáint",
+          "gloss": "to drive",
+          "lemma": "tiomáin"
+        },
+        {
+          "ga": "go",
+          "gloss": "to",
+          "lemma": "go"
+        },
+        {
+          "ga": "Port Láirge",
+          "gloss": "Waterford",
+          "lemma": "port",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-08",
+      "irish": "Caithfidh tú athrú traenach ag an gcéad stáisiún eile.",
+      "english": "You have to change trains at the next station.",
+      "acceptedEnglish": [
+        "You must change trains at the next station.",
+        "You need to change trains at the next station."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Caithfidh",
+          "gloss": "must / have to",
+          "lemma": "caith"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú"
+        },
+        {
+          "ga": "athrú",
+          "gloss": "to change",
+          "lemma": "athraigh"
+        },
+        {
+          "ga": "traenach",
+          "gloss": "of train",
+          "lemma": "traein",
+          "note": "Genitive singular of 'traein' governed by verbal noun 'athrú'"
+        },
+        {
+          "ga": "ag",
+          "gloss": "at",
+          "lemma": "ag"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "gcéad",
+          "gloss": "first / next",
+          "lemma": "céad",
+          "note": "Urú ('g-') on 'céad' after 'ag an'; 'an chéad X eile' = the next X"
+        },
+        {
+          "ga": "stáisiún",
+          "gloss": "station",
+          "lemma": "stáisiún"
+        },
+        {
+          "ga": "eile",
+          "gloss": "other / next",
+          "lemma": "eile",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-09",
+      "irish": "Ar fhan sibh i mbrú óige nó in óstán?",
+      "english": "Did you stay in a youth hostel or in a hotel?",
+      "acceptedEnglish": [
+        "Did you stay in a hostel or a hotel?",
+        "Did you stay in a youth hostel or a hotel?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ar",
+          "gloss": "did (question)",
+          "lemma": "ar",
+          "note": "Past interrogative particle triggering séimhiú"
+        },
+        {
+          "ga": "fhan",
+          "gloss": "stayed",
+          "lemma": "fan",
+          "note": "Séimhiú on 'fan' after 'Ar'"
+        },
+        {
+          "ga": "sibh",
+          "gloss": "you (plural)",
+          "lemma": "sibh"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "mbrú",
+          "gloss": "a hostel",
+          "lemma": "brú",
+          "note": "Urú ('m-') on 'brú' after 'i'"
+        },
+        {
+          "ga": "óige",
+          "gloss": "of youth",
+          "lemma": "óige"
+        },
+        {
+          "ga": "nó",
+          "gloss": "or",
+          "lemma": "nó"
+        },
+        {
+          "ga": "in",
+          "gloss": "in",
+          "lemma": "i",
+          "note": "'i' becomes 'in' before a vowel"
+        },
+        {
+          "ga": "óstán",
+          "gloss": "a hotel",
+          "lemma": "óstán",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-10",
+      "irish": "Stadann an bus díreach os comhair an mhúsaeim.",
+      "english": "The bus stops right in front of the museum.",
+      "acceptedEnglish": [
+        "The bus stops directly in front of the museum.",
+        "The bus stops right outside the museum."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Stadann",
+          "gloss": "stops",
+          "lemma": "stad"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bus",
+          "gloss": "bus",
+          "lemma": "bus"
+        },
+        {
+          "ga": "díreach",
+          "gloss": "right / directly",
+          "lemma": "díreach"
+        },
+        {
+          "ga": "os comhair",
+          "gloss": "in front of",
+          "lemma": "comhair"
+        },
+        {
+          "ga": "an",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "mhúsaeim",
+          "gloss": "museum",
+          "lemma": "músaem",
+          "note": "Genitive singular of masculine 'músaem' with séimhiú after 'an'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-11",
+      "irish": "Cas ar dheis tar éis an droichid chloiche.",
+      "english": "Turn right after the stone bridge.",
+      "acceptedEnglish": [],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cas",
+          "gloss": "turn",
+          "lemma": "cas"
+        },
+        {
+          "ga": "ar dheis",
+          "gloss": "right / to the right",
+          "lemma": "deis",
+          "note": "Fixed directional phrase 'ar dheis' = right"
+        },
+        {
+          "ga": "tar éis",
+          "gloss": "after",
+          "lemma": "éis"
+        },
+        {
+          "ga": "an",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "droichid",
+          "gloss": "bridge",
+          "lemma": "droichead",
+          "note": "Genitive singular of 'droichead' ('d-' resists lenition after 'an' due to homorganic rule)"
+        },
+        {
+          "ga": "chloiche",
+          "gloss": "of stone",
+          "lemma": "cloch",
+          "note": "Genitive noun used as adjective lenites after masculine genitive singular 'droichid'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-12",
+      "irish": "Shroich Maeve an t-aerfort dhá uair an chloig roimh an eitilt.",
+      "english": "Maeve reached the airport two hours before the flight.",
+      "acceptedEnglish": [
+        "Maeve arrived at the airport two hours before the flight."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Shroich",
+          "gloss": "reached / arrived at",
+          "lemma": "sroich"
+        },
+        {
+          "ga": "Maeve",
+          "gloss": "Maeve",
+          "lemma": "Maeve"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "t-aerfort",
+          "gloss": "airport",
+          "lemma": "aerfort",
+          "note": "Prefix 't-' on masculine vowel-initial 'aerfort' after 'an'"
+        },
+        {
+          "ga": "dhá",
+          "gloss": "two",
+          "lemma": "dhá"
+        },
+        {
+          "ga": "uair",
+          "gloss": "hours",
+          "lemma": "uair"
+        },
+        {
+          "ga": "an chloig",
+          "gloss": "of the clock",
+          "lemma": "clog"
+        },
+        {
+          "ga": "roimh",
+          "gloss": "before",
+          "lemma": "roimh"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "eitilt",
+          "gloss": "flight",
+          "lemma": "eitilt",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-13",
+      "irish": "Is breá leo taisteal timpeall na hÉireann ar rothar.",
+      "english": "They love travelling around Ireland by bicycle.",
+      "acceptedEnglish": [
+        "They love traveling around Ireland by bicycle.",
+        "They love travelling around Ireland by bike.",
+        "They love traveling around Ireland by bike."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["copula", "prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Is breá",
+          "gloss": "love",
+          "lemma": "breá"
+        },
+        {
+          "ga": "leo",
+          "gloss": "with them",
+          "lemma": "le",
+          "note": "Prepositional pronoun: le + siad"
+        },
+        {
+          "ga": "taisteal",
+          "gloss": "to travel / travelling",
+          "lemma": "taistil"
+        },
+        {
+          "ga": "timpeall",
+          "gloss": "around",
+          "lemma": "timpeall",
+          "note": "Governs the genitive case"
+        },
+        {
+          "ga": "na",
+          "gloss": "of",
+          "lemma": "an"
+        },
+        {
+          "ga": "hÉireann",
+          "gloss": "Ireland",
+          "lemma": "Éire",
+          "note": "Genitive 'Éireann' of feminine 'Éire' with prefix 'h-' after 'na'"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on / by",
+          "lemma": "ar"
+        },
+        {
+          "ga": "rothar",
+          "gloss": "bicycle",
+          "lemma": "rothar",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "a2-travel-and-directions-p1",
+      "title": "Treoracha i mBaile Átha Luain",
+      "format": "dialogue",
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Ruairí",
+          "irish": "Gabh mo leithscéal, conas a théim go dtí Caisleán Bhaile Átha Luain?",
+          "english": "Excuse me, how do I get to Athlone Castle?",
+          "tokens": [
+            {
+              "ga": "Gabh mo leithscéal",
+              "gloss": "excuse me",
+              "lemma": "leithscéal",
+              "punctuation": ","
+            },
+            {
+              "ga": "conas",
+              "gloss": "how",
+              "lemma": "conas"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "théim",
+              "gloss": "I go",
+              "lemma": "téigh",
+              "note": "1st person singular present of 'téigh' with séimhiú after relative 'a'"
+            },
+            {
+              "ga": "go dtí",
+              "gloss": "to",
+              "lemma": "tí"
+            },
+            {
+              "ga": "Caisleán",
+              "gloss": "Castle",
+              "lemma": "caisleán"
+            },
+            {
+              "ga": "Bhaile Átha Luain",
+              "gloss": "of Athlone",
+              "lemma": "baile",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Bean Áitiúil",
+          "irish": "Níl sé i bhfad uait ar chor ar bith, siúil síos an bóthar seo go dtí an abhainn.",
+          "english": "It is not far from you at all, walk down this road to the river.",
+          "tokens": [
+            {
+              "ga": "Níl",
+              "gloss": "is not",
+              "lemma": "bí"
+            },
+            {
+              "ga": "sé",
+              "gloss": "it",
+              "lemma": "sé"
+            },
+            {
+              "ga": "i bhfad",
+              "gloss": "far",
+              "lemma": "fad"
+            },
+            {
+              "ga": "uait",
+              "gloss": "from you",
+              "lemma": "ó"
+            },
+            {
+              "ga": "ar chor ar bith",
+              "gloss": "at all",
+              "lemma": "cor",
+              "punctuation": ","
+            },
+            {
+              "ga": "siúil",
+              "gloss": "walk",
+              "lemma": "siúil"
+            },
+            {
+              "ga": "síos",
+              "gloss": "down",
+              "lemma": "síos"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bóthar",
+              "gloss": "road",
+              "lemma": "bóthar"
+            },
+            {
+              "ga": "seo",
+              "gloss": "this",
+              "lemma": "seo"
+            },
+            {
+              "ga": "go dtí",
+              "gloss": "to",
+              "lemma": "tí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "abhainn",
+              "gloss": "river",
+              "lemma": "abhainn",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Bean Áitiúil",
+          "irish": "Téigh trasna an droichid mhóir thar an tSionainn.",
+          "english": "Go across the big bridge over the Shannon.",
+          "tokens": [
+            {
+              "ga": "Téigh",
+              "gloss": "go",
+              "lemma": "téigh"
+            },
+            {
+              "ga": "trasna",
+              "gloss": "across",
+              "lemma": "trasna"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "droichid",
+              "gloss": "bridge",
+              "lemma": "droichead"
+            },
+            {
+              "ga": "mhóir",
+              "gloss": "big",
+              "lemma": "mór",
+              "note": "Masculine genitive singular adjective slenderizes and lenites ('mór' -> 'mhóir')"
+            },
+            {
+              "ga": "thar",
+              "gloss": "over / past",
+              "lemma": "thar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "tSionainn",
+              "gloss": "Shannon",
+              "lemma": "Sionainn",
+              "note": "Feminine 'S-' + vowel noun takes prefix 't-' after 'an'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Bean Áitiúil",
+          "irish": "Feicfidh tú an caisleán láithreach ar an taobh eile den droichead.",
+          "english": "You will see the castle immediately on the other side of the bridge.",
+          "tokens": [
+            {
+              "ga": "Feicfidh",
+              "gloss": "will see",
+              "lemma": "feic"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "caisleán",
+              "gloss": "castle",
+              "lemma": "caisleán"
+            },
+            {
+              "ga": "láithreach",
+              "gloss": "immediately",
+              "lemma": "láithreach"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "taobh",
+              "gloss": "side",
+              "lemma": "taobh"
+            },
+            {
+              "ga": "eile",
+              "gloss": "other",
+              "lemma": "eile"
+            },
+            {
+              "ga": "den",
+              "gloss": "of the",
+              "lemma": "de"
+            },
+            {
+              "ga": "droichead",
+              "gloss": "bridge",
+              "lemma": "droichead",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Ruairí",
+          "irish": "Go raibh míle maith agat, agus an bhfuil áit ar bith ann chun rothar a fháil ar cíos?",
+          "english": "Thank you very much, and is there any place there to rent a bicycle?",
+          "tokens": [
+            {
+              "ga": "Go raibh míle maith agat",
+              "gloss": "thank you very much",
+              "lemma": "maith",
+              "punctuation": ","
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "an",
+              "gloss": "(question)",
+              "lemma": "an"
+            },
+            {
+              "ga": "bhfuil",
+              "gloss": "is there",
+              "lemma": "bí"
+            },
+            {
+              "ga": "áit",
+              "gloss": "a place",
+              "lemma": "áit"
+            },
+            {
+              "ga": "ar bith",
+              "gloss": "any / at all",
+              "lemma": "bith"
+            },
+            {
+              "ga": "ann",
+              "gloss": "there",
+              "lemma": "i"
+            },
+            {
+              "ga": "chun",
+              "gloss": "to / in order to",
+              "lemma": "chun"
+            },
+            {
+              "ga": "rothar",
+              "gloss": "a bicycle",
+              "lemma": "rothar"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "fháil",
+              "gloss": "get",
+              "lemma": "faigh",
+              "note": "Verbal noun 'fáil' lenited after 'a' ('fáil ar cíos' = rent / hire)"
+            },
+            {
+              "ga": "ar cíos",
+              "gloss": "on rent / for hire",
+              "lemma": "cíos",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "Bean Áitiúil",
+          "irish": "Tá siopa rothar glas ar chlé díreach taobh thiar den eaglais.",
+          "english": "There is a green bike shop on the left right behind the church.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "there is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "siopa",
+              "gloss": "a shop",
+              "lemma": "siopa"
+            },
+            {
+              "ga": "rothar",
+              "gloss": "of bicycles",
+              "lemma": "rothar"
+            },
+            {
+              "ga": "glas",
+              "gloss": "green",
+              "lemma": "glas"
+            },
+            {
+              "ga": "ar chlé",
+              "gloss": "on the left",
+              "lemma": "clé"
+            },
+            {
+              "ga": "díreach",
+              "gloss": "right / directly",
+              "lemma": "díreach"
+            },
+            {
+              "ga": "taobh thiar",
+              "gloss": "behind",
+              "lemma": "taobh"
+            },
+            {
+              "ga": "den",
+              "gloss": "of the",
+              "lemma": "de"
+            },
+            {
+              "ga": "eaglais",
+              "gloss": "church",
+              "lemma": "eaglais",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Which river does Ruairí need to cross to reach the castle?",
+          "promptLanguage": "en",
+          "options": [
+            "The Lee",
+            "The Liffey",
+            "The Shannon",
+            "The Corrib"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "Sentence 3 tells him to cross the big bridge 'thar an tSionainn' (over the Shannon).",
+          "evidenceSentenceId": "s3"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Athlone Castle charges ten euros for admission.",
+          "promptLanguage": "en",
+          "correctAnswer": "not-mentioned",
+          "explanation": "The dialogue only gives street directions to the castle and bike shop; admission prices are not mentioned."
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence that describes where the bicycle rental shop is located.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s6"],
+          "explanation": "Sentence 6 locates the green bike shop on the left behind the church ('ar chlé díreach taobh thiar den eaglais')."
+        }
+      ]
+    },
+    {
+      "id": "a2-travel-and-directions-p2",
+      "title": "Fógra do Phaisinéirí an Bháid",
+      "format": "notice",
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Seolann an chéad bhád go hInis Oírr ag leathuair tar éis a deich.",
+          "english": "The first boat to Inis Oírr sails at half past ten.",
+          "tokens": [
+            {
+              "ga": "Seolann",
+              "gloss": "sails",
+              "lemma": "seol"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "chéad",
+              "gloss": "first",
+              "lemma": "céad"
+            },
+            {
+              "ga": "bhád",
+              "gloss": "boat",
+              "lemma": "bád",
+              "note": "Séimhiú on 'bád' after 'an chéad'"
+            },
+            {
+              "ga": "go",
+              "gloss": "to",
+              "lemma": "go"
+            },
+            {
+              "ga": "hInis Oírr",
+              "gloss": "Inis Oírr",
+              "lemma": "inis",
+              "note": "Prefix 'h-' on vowel-initial place name after 'go'"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "leathuair",
+              "gloss": "half past",
+              "lemma": "leathuair"
+            },
+            {
+              "ga": "tar éis",
+              "gloss": "after",
+              "lemma": "éis"
+            },
+            {
+              "ga": "a deich",
+              "gloss": "ten",
+              "lemma": "deich",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Iarrtar ar gach paisinéir bheith ar an gcé fiche nóiméad roimh ré.",
+          "english": "Every passenger is asked to be on the pier twenty minutes beforehand.",
+          "tokens": [
+            {
+              "ga": "Iarrtar",
+              "gloss": "is asked",
+              "lemma": "iarr",
+              "note": "Autonomous (impersonal) present of 'iarr'"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "paisinéir",
+              "gloss": "passenger",
+              "lemma": "paisinéir"
+            },
+            {
+              "ga": "bheith",
+              "gloss": "to be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "gcé",
+              "gloss": "pier / quay",
+              "lemma": "cé",
+              "note": "Urú ('g-') on 'cé' after 'ar an'"
+            },
+            {
+              "ga": "fiche",
+              "gloss": "twenty",
+              "lemma": "fiche"
+            },
+            {
+              "ga": "nóiméad",
+              "gloss": "minutes",
+              "lemma": "nóiméad"
+            },
+            {
+              "ga": "roimh ré",
+              "gloss": "beforehand / in advance",
+              "lemma": "ré",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Tá cead ag gach duine dhá mhála taistil a thabhairt ar bord.",
+          "english": "Everyone is allowed to bring two travel bags on board.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "cead",
+              "gloss": "permission",
+              "lemma": "cead"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "duine",
+              "gloss": "person",
+              "lemma": "duine"
+            },
+            {
+              "ga": "dhá",
+              "gloss": "two",
+              "lemma": "dhá"
+            },
+            {
+              "ga": "mhála",
+              "gloss": "bags",
+              "lemma": "mála",
+              "note": "Séimhiú on singular 'mála' after 'dhá'"
+            },
+            {
+              "ga": "taistil",
+              "gloss": "of travel",
+              "lemma": "taisteal"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "thabhairt",
+              "gloss": "bring",
+              "lemma": "tabhair"
+            },
+            {
+              "ga": "ar bord",
+              "gloss": "on board",
+              "lemma": "bord",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Mar gheall ar an ngaoth láidir tráthnóna, fágfaidh an bád deireanach ag a ceathair.",
+          "english": "Because of the strong afternoon wind, the last boat will leave at four.",
+          "tokens": [
+            {
+              "ga": "Mar gheall ar",
+              "gloss": "because of",
+              "lemma": "geall"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "ngaoth",
+              "gloss": "wind",
+              "lemma": "gaoth",
+              "note": "Urú ('n-') on 'gaoth' after 'mar gheall ar an'"
+            },
+            {
+              "ga": "láidir",
+              "gloss": "strong",
+              "lemma": "láidir"
+            },
+            {
+              "ga": "tráthnóna",
+              "gloss": "this afternoon",
+              "lemma": "tráthnóna",
+              "punctuation": ","
+            },
+            {
+              "ga": "fágfaidh",
+              "gloss": "will leave",
+              "lemma": "fág"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bád",
+              "gloss": "boat",
+              "lemma": "bád"
+            },
+            {
+              "ga": "deireanach",
+              "gloss": "last / final",
+              "lemma": "deireanach"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "a ceathair",
+              "gloss": "four",
+              "lemma": "ceathair",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Ní bheidh an seoladh ag a sé a chlog ar siúl inniu.",
+          "english": "The six o'clock sailing will not take place today.",
+          "tokens": [
+            {
+              "ga": "Ní",
+              "gloss": "will not",
+              "lemma": "ní"
+            },
+            {
+              "ga": "bheidh",
+              "gloss": "be",
+              "lemma": "bí",
+              "note": "Future 'beidh' lenited after 'ní'"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "seoladh",
+              "gloss": "sailing",
+              "lemma": "seol"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "a sé",
+              "gloss": "six",
+              "lemma": "sé"
+            },
+            {
+              "ga": "a chlog",
+              "gloss": "o'clock",
+              "lemma": "clog"
+            },
+            {
+              "ga": "ar siúl",
+              "gloss": "taking place / happening",
+              "lemma": "siúl"
+            },
+            {
+              "ga": "inniu",
+              "gloss": "today",
+              "lemma": "inniu",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Tá carrchlós mór ar fáil in aice leis an oifig ticéad.",
+          "english": "A large car park is available beside the ticket office.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "carrchlós",
+              "gloss": "a car park",
+              "lemma": "carrchlós"
+            },
+            {
+              "ga": "mór",
+              "gloss": "large / big",
+              "lemma": "mór"
+            },
+            {
+              "ga": "ar fáil",
+              "gloss": "available",
+              "lemma": "faigh"
+            },
+            {
+              "ga": "in aice leis",
+              "gloss": "beside",
+              "lemma": "aice"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "oifig",
+              "gloss": "office",
+              "lemma": "oifig"
+            },
+            {
+              "ga": "ticéad",
+              "gloss": "of tickets",
+              "lemma": "ticéad",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "How early should passengers arrive on the pier?",
+          "promptLanguage": "en",
+          "options": [
+            "Five minutes before sailing",
+            "Twenty minutes beforehand",
+            "Forty-five minutes beforehand",
+            "One full hour beforehand"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Sentence 2 asks passengers to be on the pier 'fiche nóiméad roimh ré' (twenty minutes beforehand).",
+          "evidenceSentenceId": "s2"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "The six o'clock evening boat is running as normal today.",
+          "promptLanguage": "en",
+          "correctAnswer": "false",
+          "explanation": "Sentence 5 explicitly says the six o'clock sailing will not run today ('Ní bheidh an seoladh ag a sé a chlog ar siúl inniu').",
+          "evidenceSentenceId": "s5"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence that states how many bags each passenger may bring aboard.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s3"],
+          "explanation": "Sentence 3 states everyone is allowed to bring 'dhá mhála taistil' (two travel bags) on board."
+        }
+      ]
+    }
+  ]
+}

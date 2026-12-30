@@ -1,0 +1,1647 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "a2-health-and-feelings",
+    "title": "Health & Feelings",
+    "description": "Physical ailments, emotions with the preposition ar, visiting the doctor or pharmacy, and recovery phrases.",
+    "difficulty": "A2",
+    "topic": "Health & Feelings",
+    "topicSlug": "health-and-feelings",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "a2-health-and-feelings-01",
+      "irish": "Tá tinneas cinn agus scornach thinn ar Oisín inniu.",
+      "english": "Oisín has a headache and a sore throat today.",
+      "acceptedEnglish": [
+        "Oisin has a headache and a sore throat today."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "tinneas",
+          "gloss": "soreness / ache",
+          "lemma": "tinneas"
+        },
+        {
+          "ga": "cinn",
+          "gloss": "of head (headache)",
+          "lemma": "ceann",
+          "note": "Genitive singular of 'ceann'"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "scornach",
+          "gloss": "throat",
+          "lemma": "scornach"
+        },
+        {
+          "ga": "thinn",
+          "gloss": "sore",
+          "lemma": "tinn",
+          "note": "Séimhiú on adjective 'tinn' modifying feminine noun 'scornach'"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar",
+          "note": "Illnesses and pains are 'on' a person in Irish"
+        },
+        {
+          "ga": "Oisín",
+          "gloss": "Oisín",
+          "lemma": "Oisín"
+        },
+        {
+          "ga": "inniu",
+          "gloss": "today",
+          "lemma": "inniu",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-02",
+      "irish": "Bhí imní mhór uirthi roimh an scrúdú tiomána.",
+      "english": "She was very worried before the driving test.",
+      "acceptedEnglish": [
+        "She was very anxious before the driving test.",
+        "She had great worry before the driving exam."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Bhí",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "imní",
+          "gloss": "worry / anxiety",
+          "lemma": "imní"
+        },
+        {
+          "ga": "mhór",
+          "gloss": "great / big",
+          "lemma": "mór",
+          "note": "Séimhiú on 'mór' modifying feminine noun 'imní'"
+        },
+        {
+          "ga": "uirthi",
+          "gloss": "on her",
+          "lemma": "ar",
+          "note": "Prepositional pronoun: ar + sí"
+        },
+        {
+          "ga": "roimh",
+          "gloss": "before",
+          "lemma": "roimh"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "scrúdú",
+          "gloss": "test / exam",
+          "lemma": "scrúdú"
+        },
+        {
+          "ga": "tiomána",
+          "gloss": "of driving",
+          "lemma": "tiomáint",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-03",
+      "irish": "Chuir an dochtúir ceist air faoina chuid codlata.",
+      "english": "The doctor asked him a question about his sleep.",
+      "acceptedEnglish": [
+        "The doctor asked him about his sleep."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Chuir",
+          "gloss": "put",
+          "lemma": "cuir",
+          "note": "'cuir ceist ar X' = ask X a question"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "dochtúir",
+          "gloss": "doctor",
+          "lemma": "dochtúir"
+        },
+        {
+          "ga": "ceist",
+          "gloss": "a question",
+          "lemma": "ceist"
+        },
+        {
+          "ga": "air",
+          "gloss": "on him",
+          "lemma": "ar",
+          "note": "Prepositional pronoun: ar + sé"
+        },
+        {
+          "ga": "faoina",
+          "gloss": "about his",
+          "lemma": "faoi",
+          "note": "'faoi + masculine a' triggers séimhiú"
+        },
+        {
+          "ga": "chuid",
+          "gloss": "portion of",
+          "lemma": "cuid"
+        },
+        {
+          "ga": "codlata",
+          "gloss": "sleep",
+          "lemma": "codladh",
+          "note": "Genitive singular of 'codladh'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-04",
+      "irish": "Tóg dhá phiolla le huisce tar éis gach béile.",
+      "english": "Take two pills with water after every meal.",
+      "acceptedEnglish": [
+        "Take two tablets with water after each meal.",
+        "Take two tablets with water after every meal."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tóg",
+          "gloss": "take",
+          "lemma": "tóg"
+        },
+        {
+          "ga": "dhá",
+          "gloss": "two",
+          "lemma": "dhá"
+        },
+        {
+          "ga": "phiolla",
+          "gloss": "pills / tablets",
+          "lemma": "piolla",
+          "note": "Séimhiú on singular 'piolla' after 'dhá'"
+        },
+        {
+          "ga": "le",
+          "gloss": "with",
+          "lemma": "le"
+        },
+        {
+          "ga": "huisce",
+          "gloss": "water",
+          "lemma": "uisce",
+          "note": "Prefix 'h-' on vowel-initial noun after 'le'"
+        },
+        {
+          "ga": "tar éis",
+          "gloss": "after",
+          "lemma": "éis"
+        },
+        {
+          "ga": "gach",
+          "gloss": "every / each",
+          "lemma": "gach"
+        },
+        {
+          "ga": "béile",
+          "gloss": "meal",
+          "lemma": "béile",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-05",
+      "irish": "Níor mhothaigh sí go maith, mar sin d'fhan sí sa leaba.",
+      "english": "She did not feel well, so she stayed in bed.",
+      "acceptedEnglish": [
+        "She didn't feel well, so she stayed in bed."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Níor",
+          "gloss": "did not",
+          "lemma": "níor"
+        },
+        {
+          "ga": "mhothaigh",
+          "gloss": "felt",
+          "lemma": "mothaigh",
+          "note": "Séimhiú after 'níor'"
+        },
+        {
+          "ga": "sí",
+          "gloss": "she",
+          "lemma": "sí"
+        },
+        {
+          "ga": "go maith",
+          "gloss": "well",
+          "lemma": "maith",
+          "punctuation": ","
+        },
+        {
+          "ga": "mar sin",
+          "gloss": "so",
+          "lemma": "sin"
+        },
+        {
+          "ga": "d'fhan",
+          "gloss": "stayed",
+          "lemma": "fan",
+          "note": "Past 'fhan' begins with silent 'fh-', so it takes prefix 'd''"
+        },
+        {
+          "ga": "sí",
+          "gloss": "she",
+          "lemma": "sí"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the / in",
+          "lemma": "i"
+        },
+        {
+          "ga": "leaba",
+          "gloss": "bed",
+          "lemma": "leaba",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-06",
+      "irish": "An bhfuil ailléirge agat le cnónna nó le bainne?",
+      "english": "Are you allergic to nuts or milk?",
+      "acceptedEnglish": [
+        "Do you have an allergy to nuts or milk?",
+        "Are you allergic to nuts or to milk?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "An",
+          "gloss": "(question)",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "ailléirge",
+          "gloss": "an allergy",
+          "lemma": "ailléirge"
+        },
+        {
+          "ga": "agat",
+          "gloss": "at you",
+          "lemma": "ag"
+        },
+        {
+          "ga": "le",
+          "gloss": "with / to",
+          "lemma": "le"
+        },
+        {
+          "ga": "cnónna",
+          "gloss": "nuts",
+          "lemma": "cnó"
+        },
+        {
+          "ga": "nó",
+          "gloss": "or",
+          "lemma": "nó"
+        },
+        {
+          "ga": "le",
+          "gloss": "to",
+          "lemma": "le"
+        },
+        {
+          "ga": "bainne",
+          "gloss": "milk",
+          "lemma": "bainne",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-07",
+      "irish": "Bhí áthas an domhain orthu nuair a chuala siad an scéal.",
+      "english": "They were overjoyed when they heard the news.",
+      "acceptedEnglish": [
+        "They were delighted when they heard the news.",
+        "They were thrilled when they heard the story."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Bhí",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "áthas",
+          "gloss": "joy",
+          "lemma": "áthas"
+        },
+        {
+          "ga": "an",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "domhain",
+          "gloss": "world",
+          "lemma": "domhan",
+          "note": "Idiom 'áthas an domhain' = the joy of the world (overjoyed)"
+        },
+        {
+          "ga": "orthu",
+          "gloss": "on them",
+          "lemma": "ar",
+          "note": "Prepositional pronoun: ar + siad"
+        },
+        {
+          "ga": "nuair",
+          "gloss": "when",
+          "lemma": "nuair"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "chuala",
+          "gloss": "heard",
+          "lemma": "clois"
+        },
+        {
+          "ga": "siad",
+          "gloss": "they",
+          "lemma": "siad"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "scéal",
+          "gloss": "news / story",
+          "lemma": "scéal",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-08",
+      "irish": "Ghortaigh Tadhg a ghlúin agus é ag imirt peile.",
+      "english": "Tadhg hurt his knee while playing football.",
+      "acceptedEnglish": [
+        "Tadhg injured his knee while playing football.",
+        "Tadhg hurt his knee while he was playing football."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ghortaigh",
+          "gloss": "hurt / injured",
+          "lemma": "gortaigh"
+        },
+        {
+          "ga": "Tadhg",
+          "gloss": "Tadhg",
+          "lemma": "Tadhg"
+        },
+        {
+          "ga": "a",
+          "gloss": "his",
+          "lemma": "a"
+        },
+        {
+          "ga": "ghlúin",
+          "gloss": "knee",
+          "lemma": "glúin",
+          "note": "Séimhiú on 'glúin' after masculine possessive 'a'"
+        },
+        {
+          "ga": "agus",
+          "gloss": "while (and)",
+          "lemma": "agus",
+          "note": "'agus + pronoun + ag + verbal noun' expresses 'while doing X'"
+        },
+        {
+          "ga": "é",
+          "gloss": "him",
+          "lemma": "sé"
+        },
+        {
+          "ga": "ag imirt",
+          "gloss": "playing",
+          "lemma": "imir"
+        },
+        {
+          "ga": "peile",
+          "gloss": "of football",
+          "lemma": "peil",
+          "note": "Genitive singular of feminine 'peil'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-09",
+      "irish": "Tá an chógaslann oscailte go dtí a hocht a chlog anocht.",
+      "english": "The pharmacy is open until eight o'clock tonight.",
+      "acceptedEnglish": [
+        "The chemist is open until eight o'clock tonight."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "chógaslann",
+          "gloss": "pharmacy / chemist",
+          "lemma": "cógaslann",
+          "note": "Séimhiú on feminine noun 'cógaslann' after 'an'"
+        },
+        {
+          "ga": "oscailte",
+          "gloss": "open",
+          "lemma": "oscailte"
+        },
+        {
+          "ga": "go dtí",
+          "gloss": "until",
+          "lemma": "tí"
+        },
+        {
+          "ga": "a hocht",
+          "gloss": "eight",
+          "lemma": "ocht",
+          "note": "Prefix 'h-' on vowel-initial clock number after 'a'"
+        },
+        {
+          "ga": "a chlog",
+          "gloss": "o'clock",
+          "lemma": "clog"
+        },
+        {
+          "ga": "anocht",
+          "gloss": "tonight",
+          "lemma": "anocht",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-10",
+      "irish": "Ná bíodh eagla ort roimh an bhfiaclóir.",
+      "english": "Do not be afraid of the dentist.",
+      "acceptedEnglish": [
+        "Don't be afraid of the dentist."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Ná",
+          "gloss": "do not (imperative)",
+          "lemma": "ná"
+        },
+        {
+          "ga": "bíodh",
+          "gloss": "let there be",
+          "lemma": "bí",
+          "note": "3rd person singular imperative of 'bí' ('Ná bíodh eagla ort' = Don't be afraid)"
+        },
+        {
+          "ga": "eagla",
+          "gloss": "fear",
+          "lemma": "eagla"
+        },
+        {
+          "ga": "ort",
+          "gloss": "on you",
+          "lemma": "ar",
+          "note": "Prepositional pronoun: ar + tú"
+        },
+        {
+          "ga": "roimh",
+          "gloss": "before / of",
+          "lemma": "roimh",
+          "note": "Fears in Irish use 'eagla ar X roimh Y' (fear on X before Y)"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhfiaclóir",
+          "gloss": "dentist",
+          "lemma": "fiaclóir",
+          "note": "Urú ('bh-') on 'fiaclóir' after 'roimh an'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-11",
+      "irish": "Tháinig feabhas mór ar a shláinte le déanaí.",
+      "english": "His health improved greatly recently.",
+      "acceptedEnglish": [
+        "A big improvement came on his health recently.",
+        "His health has improved a lot recently."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tháinig",
+          "gloss": "came",
+          "lemma": "tar"
+        },
+        {
+          "ga": "feabhas",
+          "gloss": "improvement",
+          "lemma": "feabhas",
+          "note": "'tháinig feabhas ar X' = X improved"
+        },
+        {
+          "ga": "mór",
+          "gloss": "great / big",
+          "lemma": "mór"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "a",
+          "gloss": "his",
+          "lemma": "a"
+        },
+        {
+          "ga": "shláinte",
+          "gloss": "health",
+          "lemma": "sláinte",
+          "note": "Séimhiú on 'sláinte' after masculine possessive 'a'"
+        },
+        {
+          "ga": "le déanaí",
+          "gloss": "recently",
+          "lemma": "déanaí",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-12",
+      "irish": "Caithfidh mé coinne a dhéanamh leis an dochtúir amárach.",
+      "english": "I have to make an appointment with the doctor tomorrow.",
+      "acceptedEnglish": [
+        "I must make an appointment with the doctor tomorrow.",
+        "I need to make an appointment with the doctor tomorrow."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Caithfidh",
+          "gloss": "must / have to",
+          "lemma": "caith"
+        },
+        {
+          "ga": "mé",
+          "gloss": "I",
+          "lemma": "mé"
+        },
+        {
+          "ga": "coinne",
+          "gloss": "an appointment",
+          "lemma": "coinne"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "dhéanamh",
+          "gloss": "make",
+          "lemma": "déan"
+        },
+        {
+          "ga": "leis",
+          "gloss": "with",
+          "lemma": "le"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "dochtúir",
+          "gloss": "doctor",
+          "lemma": "dochtúir",
+          "note": "'d-' resists mutation after 'leis an'"
+        },
+        {
+          "ga": "amárach",
+          "gloss": "tomorrow",
+          "lemma": "amárach",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-13",
+      "irish": "Bhí díomá orainn nuair a cuireadh an cluiche ar ceal.",
+      "english": "We were disappointed when the match was cancelled.",
+      "acceptedEnglish": [
+        "We were disappointed when the game was canceled.",
+        "We were disappointed when the game was cancelled.",
+        "We were disappointed when the match was canceled."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns"],
+      "tokens": [
+        {
+          "ga": "Bhí",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "díomá",
+          "gloss": "disappointment",
+          "lemma": "díomá"
+        },
+        {
+          "ga": "orainn",
+          "gloss": "on us",
+          "lemma": "ar"
+        },
+        {
+          "ga": "nuair",
+          "gloss": "when",
+          "lemma": "nuair"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "cuireadh",
+          "gloss": "was put",
+          "lemma": "cuir",
+          "note": "Autonomous past tense of 'cuir' ('cuir ar ceal' = cancel)"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "cluiche",
+          "gloss": "match / game",
+          "lemma": "cluiche"
+        },
+        {
+          "ga": "ar ceal",
+          "gloss": "cancelled",
+          "lemma": "ceal",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "a2-health-and-feelings-p1",
+      "title": "Sa Chógaslann i Sligeach",
+      "format": "dialogue",
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Poitigéir",
+          "irish": "Dia duit! Conas is féidir liom cabhrú leat inniu?",
+          "english": "Hello! How can I help you today?",
+          "tokens": [
+            {
+              "ga": "Dia duit",
+              "gloss": "Hello",
+              "lemma": "Dia",
+              "punctuation": "!"
+            },
+            {
+              "ga": "Conas",
+              "gloss": "how",
+              "lemma": "conas"
+            },
+            {
+              "ga": "is féidir",
+              "gloss": "can / is possible",
+              "lemma": "féidir"
+            },
+            {
+              "ga": "liom",
+              "gloss": "with me",
+              "lemma": "le"
+            },
+            {
+              "ga": "cabhrú",
+              "gloss": "to help",
+              "lemma": "cabhraigh"
+            },
+            {
+              "ga": "leat",
+              "gloss": "with you",
+              "lemma": "le"
+            },
+            {
+              "ga": "inniu",
+              "gloss": "today",
+              "lemma": "inniu",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Maeve",
+          "irish": "Tá casacht throm agus tinneas cluaise orm le trí lá anuas.",
+          "english": "I have had a heavy cough and an earache for the past three days.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is (have had)",
+              "lemma": "bí",
+              "note": "Present tense 'Tá ... le X anuas' expresses 'have been ... for the past X'"
+            },
+            {
+              "ga": "casacht",
+              "gloss": "a cough",
+              "lemma": "casacht"
+            },
+            {
+              "ga": "throm",
+              "gloss": "heavy",
+              "lemma": "trom",
+              "note": "Séimhiú on adjective modifying feminine 'casacht'"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "tinneas",
+              "gloss": "an ache",
+              "lemma": "tinneas"
+            },
+            {
+              "ga": "cluaise",
+              "gloss": "of ear (earache)",
+              "lemma": "cluas"
+            },
+            {
+              "ga": "orm",
+              "gloss": "on me",
+              "lemma": "ar"
+            },
+            {
+              "ga": "le",
+              "gloss": "for / since",
+              "lemma": "le"
+            },
+            {
+              "ga": "trí",
+              "gloss": "three",
+              "lemma": "trí"
+            },
+            {
+              "ga": "lá",
+              "gloss": "days",
+              "lemma": "lá"
+            },
+            {
+              "ga": "anuas",
+              "gloss": "past / down to now",
+              "lemma": "anuas",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Poitigéir",
+          "irish": "An bhfuil fiabhras ort nó an bhfuil tú ag tógáil aon leighis eile?",
+          "english": "Do you have a fever or are you taking any other medicine?",
+          "tokens": [
+            {
+              "ga": "An",
+              "gloss": "(question)",
+              "lemma": "an"
+            },
+            {
+              "ga": "bhfuil",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "fiabhras",
+              "gloss": "a fever",
+              "lemma": "fiabhras"
+            },
+            {
+              "ga": "ort",
+              "gloss": "on you",
+              "lemma": "ar"
+            },
+            {
+              "ga": "nó",
+              "gloss": "or",
+              "lemma": "nó"
+            },
+            {
+              "ga": "an",
+              "gloss": "(question)",
+              "lemma": "an"
+            },
+            {
+              "ga": "bhfuil",
+              "gloss": "are",
+              "lemma": "bí"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "ag tógáil",
+              "gloss": "taking",
+              "lemma": "tóg"
+            },
+            {
+              "ga": "aon",
+              "gloss": "any",
+              "lemma": "aon"
+            },
+            {
+              "ga": "leighis",
+              "gloss": "of medicine",
+              "lemma": "leigheas",
+              "note": "Genitive singular of 'leigheas' after 'ag tógáil'"
+            },
+            {
+              "ga": "eile",
+              "gloss": "other",
+              "lemma": "eile",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Maeve",
+          "irish": "Níl fiabhras orm, ach níor chodail mé mórán aréir.",
+          "english": "I do not have a fever, but I did not sleep much last night.",
+          "tokens": [
+            {
+              "ga": "Níl",
+              "gloss": "is not",
+              "lemma": "bí"
+            },
+            {
+              "ga": "fiabhras",
+              "gloss": "a fever",
+              "lemma": "fiabhras"
+            },
+            {
+              "ga": "orm",
+              "gloss": "on me",
+              "lemma": "ar",
+              "punctuation": ","
+            },
+            {
+              "ga": "ach",
+              "gloss": "but",
+              "lemma": "ach"
+            },
+            {
+              "ga": "níor",
+              "gloss": "did not",
+              "lemma": "níor"
+            },
+            {
+              "ga": "chodail",
+              "gloss": "slept",
+              "lemma": "codail"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "mórán",
+              "gloss": "much",
+              "lemma": "mórán"
+            },
+            {
+              "ga": "aréir",
+              "gloss": "last night",
+              "lemma": "aréir",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Poitigéir",
+          "irish": "Tabharfaidh mé subhachán casachta agus braonta cluaise duit anois.",
+          "english": "I will give you cough syrup and ear drops now.",
+          "tokens": [
+            {
+              "ga": "Tabharfaidh",
+              "gloss": "will give",
+              "lemma": "tabhair"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "subhachán",
+              "gloss": "syrup",
+              "lemma": "subhachán"
+            },
+            {
+              "ga": "casachta",
+              "gloss": "of cough",
+              "lemma": "casacht"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "braonta",
+              "gloss": "drops",
+              "lemma": "braon"
+            },
+            {
+              "ga": "cluaise",
+              "gloss": "of ear",
+              "lemma": "cluas"
+            },
+            {
+              "ga": "duit",
+              "gloss": "to you",
+              "lemma": "do"
+            },
+            {
+              "ga": "anois",
+              "gloss": "now",
+              "lemma": "anois",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "Poitigéir",
+          "irish": "Mura dtagann feabhas ort faoi amárach, téigh chuig an dochtúir.",
+          "english": "If you do not improve by tomorrow, go to the doctor.",
+          "tokens": [
+            {
+              "ga": "Mura",
+              "gloss": "if not / unless",
+              "lemma": "mura",
+              "note": "'mura' triggers urú"
+            },
+            {
+              "ga": "dtagann",
+              "gloss": "comes",
+              "lemma": "tar",
+              "note": "Present of 'tar' with urú ('d-') after 'mura'"
+            },
+            {
+              "ga": "feabhas",
+              "gloss": "improvement",
+              "lemma": "feabhas"
+            },
+            {
+              "ga": "ort",
+              "gloss": "on you",
+              "lemma": "ar"
+            },
+            {
+              "ga": "faoi",
+              "gloss": "by",
+              "lemma": "faoi"
+            },
+            {
+              "ga": "amárach",
+              "gloss": "tomorrow",
+              "lemma": "amárach",
+              "punctuation": ","
+            },
+            {
+              "ga": "téigh",
+              "gloss": "go",
+              "lemma": "téigh"
+            },
+            {
+              "ga": "chuig",
+              "gloss": "to",
+              "lemma": "chuig"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "dochtúir",
+              "gloss": "doctor",
+              "lemma": "dochtúir",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "How long has Maeve had her cough and earache?",
+          "promptLanguage": "en",
+          "options": [
+            "Since this morning",
+            "For the past three days",
+            "For two weeks",
+            "Since Sunday night"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Maeve says she has had them 'le trí lá anuas' (for the past three days).",
+          "evidenceSentenceId": "s2"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Maeve currently has a high fever.",
+          "promptLanguage": "en",
+          "correctAnswer": "false",
+          "explanation": "In sentence 4, Maeve explicitly answers 'Níl fiabhras orm' (I do not have a fever).",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence where the pharmacist tells Maeve when she should visit a doctor.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s6"],
+          "explanation": "Sentence 6 advises going to the doctor if she does not improve by tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "a2-health-and-feelings-p2",
+      "title": "Nósanna Sláintiúla sa Gheimhreadh",
+      "format": "article",
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["copula", "prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Bíonn tuirse ar go leor daoine nuair a bhíonn na laethanta gearr sa gheimhreadh.",
+          "english": "Many people feel tired when the days are short in the winter.",
+          "tokens": [
+            {
+              "ga": "Bíonn",
+              "gloss": "is (habitually)",
+              "lemma": "bí"
+            },
+            {
+              "ga": "tuirse",
+              "gloss": "tiredness",
+              "lemma": "tuirse"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "go leor",
+              "gloss": "many",
+              "lemma": "leor"
+            },
+            {
+              "ga": "daoine",
+              "gloss": "people",
+              "lemma": "duine"
+            },
+            {
+              "ga": "nuair",
+              "gloss": "when",
+              "lemma": "nuair"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "bhíonn",
+              "gloss": "are",
+              "lemma": "bí"
+            },
+            {
+              "ga": "na",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "laethanta",
+              "gloss": "days",
+              "lemma": "lá"
+            },
+            {
+              "ga": "gearr",
+              "gloss": "short",
+              "lemma": "gearr"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "gheimhreadh",
+              "gloss": "winter",
+              "lemma": "geimhreadh",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Is maith an rud é dul amach ag siúl ag am lóin faoi sholas an lae.",
+          "english": "It is a good thing to go out walking at lunchtime in the daylight.",
+          "tokens": [
+            {
+              "ga": "Is",
+              "gloss": "is (copula)",
+              "lemma": "is"
+            },
+            {
+              "ga": "maith",
+              "gloss": "good",
+              "lemma": "maith"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "rud",
+              "gloss": "thing",
+              "lemma": "rud"
+            },
+            {
+              "ga": "é",
+              "gloss": "it",
+              "lemma": "sé"
+            },
+            {
+              "ga": "dul",
+              "gloss": "to go",
+              "lemma": "téigh"
+            },
+            {
+              "ga": "amach",
+              "gloss": "out",
+              "lemma": "amach"
+            },
+            {
+              "ga": "ag siúl",
+              "gloss": "walking",
+              "lemma": "siúil"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "am",
+              "gloss": "time",
+              "lemma": "am"
+            },
+            {
+              "ga": "lóin",
+              "gloss": "of lunch",
+              "lemma": "lón"
+            },
+            {
+              "ga": "faoi",
+              "gloss": "under / in",
+              "lemma": "faoi",
+              "note": "Simple preposition 'faoi' triggers séimhiú"
+            },
+            {
+              "ga": "sholas",
+              "gloss": "light",
+              "lemma": "solas"
+            },
+            {
+              "ga": "an",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "lae",
+              "gloss": "day",
+              "lemma": "lá",
+              "note": "Irregular genitive singular of 'lá'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Cabhraíonn an t-aer úr go mór le do ghiúmar agus le do shláinte.",
+          "english": "Fresh air helps your mood and your health greatly.",
+          "tokens": [
+            {
+              "ga": "Cabhraíonn",
+              "gloss": "helps",
+              "lemma": "cabhraigh"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "t-aer",
+              "gloss": "air",
+              "lemma": "aer"
+            },
+            {
+              "ga": "úr",
+              "gloss": "fresh",
+              "lemma": "úr"
+            },
+            {
+              "ga": "go mór",
+              "gloss": "greatly",
+              "lemma": "mór"
+            },
+            {
+              "ga": "le",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "do",
+              "gloss": "your",
+              "lemma": "do"
+            },
+            {
+              "ga": "ghiúmar",
+              "gloss": "mood",
+              "lemma": "giúmar",
+              "note": "Séimhiú on 'giúmar' after 'do'"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "le",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "do",
+              "gloss": "your",
+              "lemma": "do"
+            },
+            {
+              "ga": "shláinte",
+              "gloss": "health",
+              "lemma": "sláinte",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Ba chóir neart uisce a ól agus caife déanach san oíche a sheachaint.",
+          "english": "One should drink plenty of water and avoid coffee late at night.",
+          "tokens": [
+            {
+              "ga": "Ba chóir",
+              "gloss": "one should / ought to",
+              "lemma": "cóir"
+            },
+            {
+              "ga": "neart",
+              "gloss": "plenty",
+              "lemma": "neart"
+            },
+            {
+              "ga": "uisce",
+              "gloss": "of water",
+              "lemma": "uisce"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "ól",
+              "gloss": "drink",
+              "lemma": "ól"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "caife",
+              "gloss": "coffee",
+              "lemma": "caife"
+            },
+            {
+              "ga": "déanach",
+              "gloss": "late",
+              "lemma": "déanach"
+            },
+            {
+              "ga": "san",
+              "gloss": "in the / at",
+              "lemma": "i"
+            },
+            {
+              "ga": "oíche",
+              "gloss": "night",
+              "lemma": "oíche"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "sheachaint",
+              "gloss": "avoid",
+              "lemma": "seachain",
+              "note": "Verbal noun 'seachaint' lenited after 'a'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Múch do ghuthán póca leathuair an chloig roimh am codlata.",
+          "english": "Switch off your mobile phone half an hour before bedtime.",
+          "tokens": [
+            {
+              "ga": "Múch",
+              "gloss": "switch off / extinguish",
+              "lemma": "múch"
+            },
+            {
+              "ga": "do",
+              "gloss": "your",
+              "lemma": "do"
+            },
+            {
+              "ga": "ghuthán",
+              "gloss": "phone",
+              "lemma": "guthán"
+            },
+            {
+              "ga": "póca",
+              "gloss": "of pocket (mobile)",
+              "lemma": "póca"
+            },
+            {
+              "ga": "leathuair",
+              "gloss": "half an hour",
+              "lemma": "leathuair"
+            },
+            {
+              "ga": "an chloig",
+              "gloss": "of the clock",
+              "lemma": "clog"
+            },
+            {
+              "ga": "roimh",
+              "gloss": "before",
+              "lemma": "roimh"
+            },
+            {
+              "ga": "am",
+              "gloss": "time",
+              "lemma": "am"
+            },
+            {
+              "ga": "codlata",
+              "gloss": "of sleep (bedtime)",
+              "lemma": "codladh",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Dúisíonn tú i bhfad níos úire nuair a fhaigheann tú codladh sámh.",
+          "english": "You wake up far fresher when you get a peaceful sleep.",
+          "tokens": [
+            {
+              "ga": "Dúisíonn",
+              "gloss": "wake up",
+              "lemma": "dúisigh"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "i bhfad",
+              "gloss": "far / much",
+              "lemma": "fad"
+            },
+            {
+              "ga": "níos úire",
+              "gloss": "fresher",
+              "lemma": "úr",
+              "note": "Comparative form of 'úr'"
+            },
+            {
+              "ga": "nuair",
+              "gloss": "when",
+              "lemma": "nuair"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "fhaigheann",
+              "gloss": "get",
+              "lemma": "faigh",
+              "note": "Present of 'faigh' lenited after direct relative 'a'"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "codladh",
+              "gloss": "sleep",
+              "lemma": "codladh"
+            },
+            {
+              "ga": "sámh",
+              "gloss": "peaceful / sound",
+              "lemma": "sámh",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "What does the article recommend doing half an hour before bedtime?",
+          "promptLanguage": "en",
+          "options": [
+            "Going for a fast run",
+            "Drinking a strong coffee",
+            "Switching off your mobile phone",
+            "Taking a cold shower"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "Sentence 5 advises 'Múch do ghuthán póca leathuair an chloig roimh am codlata'.",
+          "evidenceSentenceId": "s5"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Adults need exactly nine hours of sleep every winter night.",
+          "promptLanguage": "en",
+          "correctAnswer": "not-mentioned",
+          "explanation": "The article recommends peaceful sleep, without specifying an exact number of hours."
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence that recommends avoiding coffee late at night.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s4"],
+          "explanation": "Sentence 4 states one should drink plenty of water and avoid late-night coffee ('caife déanach san oíche a sheachaint')."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1606 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "a2-connacht-coastal-life",
+    "title": "Connacht & Coastal Life",
+    "description": "Authentic Connacht Irish (Gaeilge Chonnacht): analytic verb + muid forms, sa + urú, cén chaoi, and coastal life in Galway and Mayo.",
+    "difficulty": "A2",
+    "topic": "Connacht & Coastal Life",
+    "topicSlug": "connacht-coastal-life",
+    "dialect": "connacht"
+  },
+  "sentences": [
+    {
+      "id": "a2-connacht-coastal-life-01",
+      "irish": "Cén chaoi a bhfuil sibh ar fad sa mbaile?",
+      "english": "How are you all at home?",
+      "acceptedEnglish": [
+        "How is everyone at home?"
+      ],
+      "acceptedIrish": [
+        "Conas atá sibh ar fad sa bhaile?"
+      ],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cén",
+          "gloss": "what the",
+          "lemma": "cé"
+        },
+        {
+          "ga": "chaoi",
+          "gloss": "way",
+          "lemma": "caoi"
+        },
+        {
+          "ga": "a",
+          "gloss": "in which",
+          "lemma": "a"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "are",
+          "lemma": "bí"
+        },
+        {
+          "ga": "sibh",
+          "gloss": "you (plural)",
+          "lemma": "sibh"
+        },
+        {
+          "ga": "ar fad",
+          "gloss": "all",
+          "lemma": "fad"
+        },
+        {
+          "ga": "sa",
+          "gloss": "at / in the",
+          "lemma": "i",
+          "note": "In Connacht Irish, 'sa' commonly triggers urú on b, c, f, g, p ('sa mbaile')"
+        },
+        {
+          "ga": "mbaile",
+          "gloss": "home",
+          "lemma": "baile",
+          "note": "Characteristic Connacht urú ('m-') after 'sa'",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-02",
+      "irish": "Chuaigh muid amach sa gcurach maidin inné.",
+      "english": "We went out in the currach yesterday morning.",
+      "acceptedEnglish": [
+        "We went out in the rowing boat yesterday morning."
+      ],
+      "acceptedIrish": [
+        "Chuamar amach sa churach maidin inné."
+      ],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Chuaigh",
+          "gloss": "went",
+          "lemma": "téigh"
+        },
+        {
+          "ga": "muid",
+          "gloss": "we",
+          "lemma": "muid",
+          "note": "Connacht strongly prefers analytic 'verb + muid' over synthetic '-amar'"
+        },
+        {
+          "ga": "amach",
+          "gloss": "out",
+          "lemma": "amach"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "gcurach",
+          "gloss": "currach (traditional boat)",
+          "lemma": "curach",
+          "note": "Connacht urú ('g-') on 'curach' after 'sa'"
+        },
+        {
+          "ga": "maidin",
+          "gloss": "morning",
+          "lemma": "maidin"
+        },
+        {
+          "ga": "inné",
+          "gloss": "yesterday",
+          "lemma": "inné",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-03",
+      "irish": "Chonaic muid trí rón ar na carraigeacha cois cuain.",
+      "english": "We saw three seals on the rocks by the harbour.",
+      "acceptedEnglish": [
+        "We saw three seals on the rocks beside the harbor.",
+        "We saw three seals on the rocks beside the harbour."
+      ],
+      "acceptedIrish": [
+        "Chonaiceamar trí rón ar na carraigeacha cois cuain."
+      ],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "Chonaic",
+          "gloss": "saw",
+          "lemma": "feic"
+        },
+        {
+          "ga": "muid",
+          "gloss": "we",
+          "lemma": "muid"
+        },
+        {
+          "ga": "trí",
+          "gloss": "three",
+          "lemma": "trí"
+        },
+        {
+          "ga": "rón",
+          "gloss": "seals",
+          "lemma": "rón",
+          "note": "Singular noun form used after 'trí'"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "carraigeacha",
+          "gloss": "rocks",
+          "lemma": "carraig"
+        },
+        {
+          "ga": "cois",
+          "gloss": "beside / by",
+          "lemma": "cois",
+          "note": "Preposition 'cois' governs the genitive case"
+        },
+        {
+          "ga": "cuain",
+          "gloss": "of the harbour",
+          "lemma": "cuan",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-04",
+      "irish": "Ní dhearna muid aon iascaireacht mar bhí an fharraige garbh.",
+      "english": "We did not do any fishing because the sea was rough.",
+      "acceptedEnglish": [
+        "We didn't do any fishing because the sea was rough."
+      ],
+      "acceptedIrish": [
+        "Ní dhearnamar aon iascaireacht mar bhí an fharraige garbh."
+      ],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Ní",
+          "gloss": "did not",
+          "lemma": "ní"
+        },
+        {
+          "ga": "dhearna",
+          "gloss": "did / made",
+          "lemma": "déan",
+          "note": "Dependent past form of irregular verb 'déan' after 'ní'"
+        },
+        {
+          "ga": "muid",
+          "gloss": "we",
+          "lemma": "muid"
+        },
+        {
+          "ga": "aon",
+          "gloss": "any",
+          "lemma": "aon"
+        },
+        {
+          "ga": "iascaireacht",
+          "gloss": "fishing",
+          "lemma": "iascaireacht"
+        },
+        {
+          "ga": "mar",
+          "gloss": "because",
+          "lemma": "mar"
+        },
+        {
+          "ga": "bhí",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "fharraige",
+          "gloss": "sea",
+          "lemma": "farraige",
+          "note": "Séimhiú on feminine noun 'farraige' after 'an'"
+        },
+        {
+          "ga": "garbh",
+          "gloss": "rough",
+          "lemma": "garbh",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-05",
+      "irish": "Cé leis an bád adhmaid sin ar an trá?",
+      "english": "Whose is that wooden boat on the beach?",
+      "acceptedEnglish": [
+        "Who owns that wooden boat on the beach?",
+        "Who does that wooden boat on the strand belong to?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["copula", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cé",
+          "gloss": "who",
+          "lemma": "cé"
+        },
+        {
+          "ga": "leis",
+          "gloss": "with (owns)",
+          "lemma": "le",
+          "note": "'Cé leis X?' = Whose is X? / Who owns X? (ownership uses copula + 'le')"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bád",
+          "gloss": "boat",
+          "lemma": "bád"
+        },
+        {
+          "ga": "adhmaid",
+          "gloss": "of wood (wooden)",
+          "lemma": "adhmad"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "trá",
+          "gloss": "beach / strand",
+          "lemma": "trá",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-06",
+      "irish": "Labhraíonn muintir an cheantair seo Gaeilge ó dhúchas.",
+      "english": "The people of this area speak Irish natively.",
+      "acceptedEnglish": [
+        "The people of this district are native Irish speakers.",
+        "People in this area speak Irish natively."
+      ],
+      "acceptedIrish": [],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Labhraíonn",
+          "gloss": "speak",
+          "lemma": "labhair"
+        },
+        {
+          "ga": "muintir",
+          "gloss": "people / folk",
+          "lemma": "muintir"
+        },
+        {
+          "ga": "an",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "cheantair",
+          "gloss": "area / district",
+          "lemma": "ceantar",
+          "note": "Masculine genitive singular of 'ceantar' with séimhiú after 'an'"
+        },
+        {
+          "ga": "seo",
+          "gloss": "this",
+          "lemma": "seo"
+        },
+        {
+          "ga": "Gaeilge",
+          "gloss": "Irish",
+          "lemma": "Gaeilge"
+        },
+        {
+          "ga": "ó dhúchas",
+          "gloss": "by heritage / natively",
+          "lemma": "dúchas",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-07",
+      "irish": "Rachaidh muid go dtí an Spidéal tráthnóna Dé hAoine.",
+      "english": "We will go to Spiddal on Friday evening.",
+      "acceptedEnglish": [
+        "We'll go to Spiddal on Friday afternoon.",
+        "We will go to An Spidéal on Friday evening."
+      ],
+      "acceptedIrish": [
+        "Rachaimid go dtí an Spidéal tráthnóna Dé hAoine."
+      ],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "Rachaidh",
+          "gloss": "will go",
+          "lemma": "téigh"
+        },
+        {
+          "ga": "muid",
+          "gloss": "we",
+          "lemma": "muid"
+        },
+        {
+          "ga": "go dtí",
+          "gloss": "to",
+          "lemma": "tí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "Spidéal",
+          "gloss": "Spiddal",
+          "lemma": "spidéal"
+        },
+        {
+          "ga": "tráthnóna",
+          "gloss": "evening / afternoon",
+          "lemma": "tráthnóna"
+        },
+        {
+          "ga": "Dé hAoine",
+          "gloss": "on Friday",
+          "lemma": "Aoine",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-08",
+      "irish": "D'fhan muid i dteach lóistín in Acaill ar feadh seachtaine.",
+      "english": "We stayed in a guesthouse in Achill for a week.",
+      "acceptedEnglish": [
+        "We stayed in a B&B in Achill for a week."
+      ],
+      "acceptedIrish": [
+        "D'fhanamar i dteach lóistín in Acaill ar feadh seachtaine."
+      ],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "D'fhan",
+          "gloss": "stayed",
+          "lemma": "fan"
+        },
+        {
+          "ga": "muid",
+          "gloss": "we",
+          "lemma": "muid"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "dteach",
+          "gloss": "a house",
+          "lemma": "teach",
+          "note": "Urú ('d-') on 'teach' after 'i'"
+        },
+        {
+          "ga": "lóistín",
+          "gloss": "of lodging (guesthouse)",
+          "lemma": "lóistín"
+        },
+        {
+          "ga": "in",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "Acaill",
+          "gloss": "Achill",
+          "lemma": "Acaill"
+        },
+        {
+          "ga": "ar feadh",
+          "gloss": "for the duration of",
+          "lemma": "feadh",
+          "note": "Governs the genitive case"
+        },
+        {
+          "ga": "seachtaine",
+          "gloss": "a week",
+          "lemma": "seachtain",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-09",
+      "irish": "Tá sé ag cur báistí go trom ar chósta Mhaigh Eo.",
+      "english": "It is raining heavily on the Mayo coast.",
+      "acceptedEnglish": [
+        "It's raining heavily on the coast of Mayo."
+      ],
+      "acceptedIrish": [],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "sé",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "ag cur báistí",
+          "gloss": "raining",
+          "lemma": "báisteach"
+        },
+        {
+          "ga": "go trom",
+          "gloss": "heavily",
+          "lemma": "trom"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "chósta",
+          "gloss": "coast",
+          "lemma": "cósta",
+          "note": "Séimhiú after preposition 'ar'"
+        },
+        {
+          "ga": "Mhaigh Eo",
+          "gloss": "of Mayo",
+          "lemma": "maigh",
+          "note": "Séimhiú on proper place name in the genitive",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-10",
+      "irish": "Ar chuala tú an t-amhrán sean-nóis sin cheana?",
+      "english": "Did you hear that sean-nós song before?",
+      "acceptedEnglish": [
+        "Have you heard that sean-nós song before?",
+        "Have you heard that traditional song before?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ar",
+          "gloss": "did / have (question)",
+          "lemma": "ar"
+        },
+        {
+          "ga": "chuala",
+          "gloss": "heard",
+          "lemma": "clois"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "t-amhrán",
+          "gloss": "song",
+          "lemma": "amhrán",
+          "note": "Prefix 't-' on masculine vowel-initial 'amhrán' after 'an'"
+        },
+        {
+          "ga": "sean-nóis",
+          "gloss": "of old-style (unaccompanied singing)",
+          "lemma": "nós"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin"
+        },
+        {
+          "ga": "cheana",
+          "gloss": "before / previously",
+          "lemma": "cheana",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-11",
+      "irish": "Bhí neart cuairteoirí ag siúl feadh na n-aillte inniu.",
+      "english": "There were plenty of visitors walking along the cliffs today.",
+      "acceptedEnglish": [
+        "Lots of visitors were walking along the cliffs today."
+      ],
+      "acceptedIrish": [],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bhí",
+          "gloss": "there were",
+          "lemma": "bí"
+        },
+        {
+          "ga": "neart",
+          "gloss": "plenty of",
+          "lemma": "neart"
+        },
+        {
+          "ga": "cuairteoirí",
+          "gloss": "visitors",
+          "lemma": "cuairteoir"
+        },
+        {
+          "ga": "ag siúl",
+          "gloss": "walking",
+          "lemma": "siúil"
+        },
+        {
+          "ga": "feadh",
+          "gloss": "along",
+          "lemma": "feadh",
+          "note": "Governs the genitive case"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "n-aillte",
+          "gloss": "cliffs",
+          "lemma": "aill",
+          "note": "Urú ('n-') on vowel-initial genitive plural 'aillte' after 'na'"
+        },
+        {
+          "ga": "inniu",
+          "gloss": "today",
+          "lemma": "inniu",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-12",
+      "irish": "B'as Carna i gConamara dá sheanathair.",
+      "english": "His grandfather was from Carna in Connemara.",
+      "acceptedEnglish": [],
+      "acceptedIrish": [],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["copula", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "B'as",
+          "gloss": "was from",
+          "lemma": "is",
+          "note": "Past copula 'ba' contracts to 'b'' before vowel-initial 'as'"
+        },
+        {
+          "ga": "Carna",
+          "gloss": "Carna",
+          "lemma": "Carna"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "gConamara",
+          "gloss": "Connemara",
+          "lemma": "Conamara",
+          "note": "Urú ('g-') on 'Conamara' after 'i'"
+        },
+        {
+          "ga": "dá",
+          "gloss": "to his",
+          "lemma": "do",
+          "note": "Idiom 'is as [áit] do X' / 'b'as [áit] do X' expresses origin"
+        },
+        {
+          "ga": "sheanathair",
+          "gloss": "grandfather",
+          "lemma": "seanathair",
+          "note": "Séimhiú after masculine 'dá'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-13",
+      "irish": "Feicfidh muid soilse na cathrach trasna an chuain anocht.",
+      "english": "We will see the city lights across the bay tonight.",
+      "acceptedEnglish": [
+        "We'll see the lights of the city across the harbour tonight."
+      ],
+      "acceptedIrish": [
+        "Feicfimid soilse na cathrach trasna an chuain anocht."
+      ],
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Feicfidh",
+          "gloss": "will see",
+          "lemma": "feic"
+        },
+        {
+          "ga": "muid",
+          "gloss": "we",
+          "lemma": "muid"
+        },
+        {
+          "ga": "soilse",
+          "gloss": "lights",
+          "lemma": "solas"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "cathrach",
+          "gloss": "city",
+          "lemma": "cathair",
+          "note": "Genitive singular of feminine noun 'cathair'"
+        },
+        {
+          "ga": "trasna",
+          "gloss": "across",
+          "lemma": "trasna"
+        },
+        {
+          "ga": "an",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "chuain",
+          "gloss": "bay / harbour",
+          "lemma": "cuan",
+          "note": "Genitive singular of 'cuan' with séimhiú after 'an'"
+        },
+        {
+          "ga": "anocht",
+          "gloss": "tonight",
+          "lemma": "anocht",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "a2-connacht-coastal-life-p1",
+      "title": "Lá Cois Farraige sa Spidéal",
+      "format": "story",
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Chaith Dara agus a chol ceathrair Róisín an Satharn sa Spidéal.",
+          "english": "Dara and his cousin Róisín spent Saturday in Spiddal.",
+          "tokens": [
+            {
+              "ga": "Chaith",
+              "gloss": "spent",
+              "lemma": "caith"
+            },
+            {
+              "ga": "Dara",
+              "gloss": "Dara",
+              "lemma": "Dara"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "a",
+              "gloss": "his",
+              "lemma": "a"
+            },
+            {
+              "ga": "chol ceathrair",
+              "gloss": "first cousin",
+              "lemma": "col",
+              "note": "Séimhiú on 'col ceathrair' after masculine possessive 'a'"
+            },
+            {
+              "ga": "Róisín",
+              "gloss": "Róisín",
+              "lemma": "Róisín"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "Satharn",
+              "gloss": "Saturday",
+              "lemma": "Satharn"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "Spidéal",
+              "gloss": "Spiddal",
+              "lemma": "spidéal",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Ar maidin, shiúil siad feadh an chladaigh agus bhailigh siad sligeáin.",
+          "english": "In the morning, they walked along the rocky shore and collected shells.",
+          "tokens": [
+            {
+              "ga": "Ar maidin",
+              "gloss": "in the morning",
+              "lemma": "maidin",
+              "punctuation": ","
+            },
+            {
+              "ga": "shiúil",
+              "gloss": "walked",
+              "lemma": "siúil"
+            },
+            {
+              "ga": "siad",
+              "gloss": "they",
+              "lemma": "siad"
+            },
+            {
+              "ga": "feadh",
+              "gloss": "along",
+              "lemma": "feadh"
+            },
+            {
+              "ga": "an",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "chladaigh",
+              "gloss": "rocky shore",
+              "lemma": "cladach",
+              "note": "Genitive singular of 'cladach' with séimhiú after 'an'"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "bhailigh",
+              "gloss": "collected",
+              "lemma": "bailigh"
+            },
+            {
+              "ga": "siad",
+              "gloss": "they",
+              "lemma": "siad"
+            },
+            {
+              "ga": "sligeáin",
+              "gloss": "shells",
+              "lemma": "sligeán",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Bhí rásaí curach ar siúl sa gcuan i ndiaidh am lóin.",
+          "english": "Currach races were taking place in the bay after lunchtime.",
+          "tokens": [
+            {
+              "ga": "Bhí",
+              "gloss": "were",
+              "lemma": "bí"
+            },
+            {
+              "ga": "rásaí",
+              "gloss": "races",
+              "lemma": "rás"
+            },
+            {
+              "ga": "curach",
+              "gloss": "of currachs",
+              "lemma": "curach"
+            },
+            {
+              "ga": "ar siúl",
+              "gloss": "taking place",
+              "lemma": "siúl"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "gcuan",
+              "gloss": "bay / harbour",
+              "lemma": "cuan",
+              "note": "Connacht urú ('g-') after 'sa'"
+            },
+            {
+              "ga": "i ndiaidh",
+              "gloss": "after",
+              "lemma": "diaidh"
+            },
+            {
+              "ga": "am",
+              "gloss": "time",
+              "lemma": "am"
+            },
+            {
+              "ga": "lóin",
+              "gloss": "of lunch",
+              "lemma": "lón",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Bhuaigh foireann ó Charna an chéad duais tar éis coimhlinte géire.",
+          "english": "A crew from Carna won first prize after a close contest.",
+          "tokens": [
+            {
+              "ga": "Bhuaigh",
+              "gloss": "won",
+              "lemma": "buaigh"
+            },
+            {
+              "ga": "foireann",
+              "gloss": "a crew / team",
+              "lemma": "foireann"
+            },
+            {
+              "ga": "ó",
+              "gloss": "from",
+              "lemma": "ó"
+            },
+            {
+              "ga": "Charna",
+              "gloss": "Carna",
+              "lemma": "Carna",
+              "note": "Séimhiú after preposition 'ó'"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "chéad",
+              "gloss": "first",
+              "lemma": "céad"
+            },
+            {
+              "ga": "duais",
+              "gloss": "prize",
+              "lemma": "duais"
+            },
+            {
+              "ga": "tar éis",
+              "gloss": "after",
+              "lemma": "éis"
+            },
+            {
+              "ga": "coimhlinte",
+              "gloss": "of a contest",
+              "lemma": "coimhlint"
+            },
+            {
+              "ga": "géire",
+              "gloss": "keen / close",
+              "lemma": "géar",
+              "note": "Feminine genitive singular of 'géar'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "D'ith Dara agus Róisín brat mara te i dteach tábhairne cois cuain.",
+          "english": "Dara and Róisín ate hot seafood chowder in a harbourside pub.",
+          "tokens": [
+            {
+              "ga": "D'ith",
+              "gloss": "ate",
+              "lemma": "ith"
+            },
+            {
+              "ga": "Dara",
+              "gloss": "Dara",
+              "lemma": "Dara"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "Róisín",
+              "gloss": "Róisín",
+              "lemma": "Róisín"
+            },
+            {
+              "ga": "brat",
+              "gloss": "stew / chowder",
+              "lemma": "brat"
+            },
+            {
+              "ga": "mara",
+              "gloss": "of sea (seafood)",
+              "lemma": "muir",
+              "note": "Genitive singular of 'muir'"
+            },
+            {
+              "ga": "te",
+              "gloss": "hot",
+              "lemma": "te"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "dteach",
+              "gloss": "a house",
+              "lemma": "teach"
+            },
+            {
+              "ga": "tábhairne",
+              "gloss": "of tavern (pub)",
+              "lemma": "tábhairne"
+            },
+            {
+              "ga": "cois",
+              "gloss": "beside",
+              "lemma": "cois"
+            },
+            {
+              "ga": "cuain",
+              "gloss": "the harbour",
+              "lemma": "cuan",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "D'éist siad le fidléir agus le hamhránaí sean-nóis sular fhill siad ar Ghaillimh.",
+          "english": "They listened to a fiddler and a sean-nós singer before returning to Galway.",
+          "tokens": [
+            {
+              "ga": "D'éist",
+              "gloss": "listened",
+              "lemma": "éist"
+            },
+            {
+              "ga": "siad",
+              "gloss": "they",
+              "lemma": "siad"
+            },
+            {
+              "ga": "le",
+              "gloss": "to",
+              "lemma": "le",
+              "note": "'éist le' = listen to"
+            },
+            {
+              "ga": "fidléir",
+              "gloss": "a fiddler",
+              "lemma": "fidléir"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "le",
+              "gloss": "to",
+              "lemma": "le"
+            },
+            {
+              "ga": "hamhránaí",
+              "gloss": "a singer",
+              "lemma": "amhránaí",
+              "note": "Prefix 'h-' after 'le'"
+            },
+            {
+              "ga": "sean-nóis",
+              "gloss": "sean-nós",
+              "lemma": "nós"
+            },
+            {
+              "ga": "sular",
+              "gloss": "before",
+              "lemma": "sular"
+            },
+            {
+              "ga": "fhill",
+              "gloss": "returned",
+              "lemma": "fill"
+            },
+            {
+              "ga": "siad",
+              "gloss": "they",
+              "lemma": "siad"
+            },
+            {
+              "ga": "ar",
+              "gloss": "to",
+              "lemma": "ar",
+              "note": "'fill ar' = return to"
+            },
+            {
+              "ga": "Ghaillimh",
+              "gloss": "Galway",
+              "lemma": "Gaillimh",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Who won first prize in the currach race?",
+          "promptLanguage": "en",
+          "options": [
+            "Dara and Róisín",
+            "A crew from Carna",
+            "A crew from Galway city",
+            "Fishermen from Achill"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Sentence 4 states 'Bhuaigh foireann ó Charna an chéad duais' (A crew from Carna won first prize).",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Dara knows how to play the fiddle himself.",
+          "promptLanguage": "en",
+          "correctAnswer": "not-mentioned",
+          "explanation": "The passage says Dara and Róisín listened to a fiddler, without mentioning whether Dara plays."
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence that describes what Dara and Róisín ate in the pub.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s5"],
+          "explanation": "Sentence 5 states they ate hot seafood chowder ('brat mara te') in a harbourside pub."
+        }
+      ]
+    },
+    {
+      "id": "a2-connacht-coastal-life-p2",
+      "title": "Ar an mBealach Glas i Maigh Eo",
+      "format": "dialogue",
+      "dialect": "connacht",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Úna",
+          "irish": "Cén fad atá idir Gob an Choire agus Baile Uí Fhiacháin ar an rothar?",
+          "english": "How far is it between Achill Sound and Newport on the bike?",
+          "tokens": [
+            {
+              "ga": "Cén",
+              "gloss": "what the",
+              "lemma": "cé"
+            },
+            {
+              "ga": "fad",
+              "gloss": "distance / length",
+              "lemma": "fad"
+            },
+            {
+              "ga": "atá",
+              "gloss": "that is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "idir",
+              "gloss": "between",
+              "lemma": "idir"
+            },
+            {
+              "ga": "Gob an Choire",
+              "gloss": "Achill Sound",
+              "lemma": "gob"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "Baile Uí Fhiacháin",
+              "gloss": "Newport",
+              "lemma": "baile"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "rothar",
+              "gloss": "bicycle",
+              "lemma": "rothar",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Peadar",
+          "irish": "Tá sé thart ar tríocha ciliméadar ar an seanlíne traenach.",
+          "english": "It is around thirty kilometres along the old railway line.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "sé",
+              "gloss": "it",
+              "lemma": "sé"
+            },
+            {
+              "ga": "thart ar",
+              "gloss": "around / approximately",
+              "lemma": "thart"
+            },
+            {
+              "ga": "tríocha",
+              "gloss": "thirty",
+              "lemma": "tríocha"
+            },
+            {
+              "ga": "ciliméadar",
+              "gloss": "kilometres",
+              "lemma": "ciliméadar"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on / along",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "seanlíne",
+              "gloss": "old line",
+              "lemma": "líne"
+            },
+            {
+              "ga": "traenach",
+              "gloss": "of train (railway)",
+              "lemma": "traein",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Úna",
+          "irish": "Is iontach an cosán é mar níl aon charranna air.",
+          "english": "It is a wonderful path because there are no cars on it.",
+          "tokens": [
+            {
+              "ga": "Is",
+              "gloss": "is (copula)",
+              "lemma": "is"
+            },
+            {
+              "ga": "iontach",
+              "gloss": "wonderful",
+              "lemma": "iontach"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "cosán",
+              "gloss": "path / trail",
+              "lemma": "cosán"
+            },
+            {
+              "ga": "é",
+              "gloss": "it",
+              "lemma": "sé"
+            },
+            {
+              "ga": "mar",
+              "gloss": "because",
+              "lemma": "mar"
+            },
+            {
+              "ga": "níl",
+              "gloss": "there are not",
+              "lemma": "bí"
+            },
+            {
+              "ga": "aon",
+              "gloss": "any",
+              "lemma": "aon"
+            },
+            {
+              "ga": "charranna",
+              "gloss": "cars",
+              "lemma": "carr",
+              "note": "Séimhiú after 'aon'"
+            },
+            {
+              "ga": "air",
+              "gloss": "on it",
+              "lemma": "ar",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Peadar",
+          "irish": "Stopfaidh muid i Maol Raithní chun scíth bheag agus lón a bheith againn.",
+          "english": "We will stop in Mulranny to have a little rest and lunch.",
+          "tokens": [
+            {
+              "ga": "Stopfaidh",
+              "gloss": "will stop",
+              "lemma": "stop"
+            },
+            {
+              "ga": "muid",
+              "gloss": "we",
+              "lemma": "muid"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "Maol Raithní",
+              "gloss": "Mulranny",
+              "lemma": "maol"
+            },
+            {
+              "ga": "chun",
+              "gloss": "in order to",
+              "lemma": "chun"
+            },
+            {
+              "ga": "scíth",
+              "gloss": "a rest",
+              "lemma": "scíth"
+            },
+            {
+              "ga": "bheag",
+              "gloss": "little",
+              "lemma": "beag",
+              "note": "Séimhiú modifying feminine 'scíth'"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "lón",
+              "gloss": "lunch",
+              "lemma": "lón"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "bheith",
+              "gloss": "have / be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "againn",
+              "gloss": "at us",
+              "lemma": "ag",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Úna",
+          "irish": "Tá an ghaoth inár ndiaidh inniu, mar sin beidh an turas éasca.",
+          "english": "The wind is behind us today, so the journey will be easy.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "ghaoth",
+              "gloss": "wind",
+              "lemma": "gaoth"
+            },
+            {
+              "ga": "inár",
+              "gloss": "in our",
+              "lemma": "i",
+              "note": "'i + ár' triggers urú"
+            },
+            {
+              "ga": "ndiaidh",
+              "gloss": "wake / behind",
+              "lemma": "diaidh",
+              "note": "'inár ndiaidh' = behind us / at our backs",
+              "punctuation": ""
+            },
+            {
+              "ga": "inniu",
+              "gloss": "today",
+              "lemma": "inniu",
+              "punctuation": ","
+            },
+            {
+              "ga": "mar sin",
+              "gloss": "so",
+              "lemma": "sin"
+            },
+            {
+              "ga": "beidh",
+              "gloss": "will be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "turas",
+              "gloss": "journey",
+              "lemma": "turas"
+            },
+            {
+              "ga": "éasca",
+              "gloss": "easy",
+              "lemma": "éasca",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "Peadar",
+          "irish": "Agus tógfaidh muid an bus tráthnóna ar ais chuig an oileán.",
+          "english": "And we will take the evening bus back to the island.",
+          "tokens": [
+            {
+              "ga": "Agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "tógfaidh",
+              "gloss": "will take",
+              "lemma": "tóg"
+            },
+            {
+              "ga": "muid",
+              "gloss": "we",
+              "lemma": "muid"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bus",
+              "gloss": "bus",
+              "lemma": "bus"
+            },
+            {
+              "ga": "tráthnóna",
+              "gloss": "evening",
+              "lemma": "tráthnóna"
+            },
+            {
+              "ga": "ar ais",
+              "gloss": "back",
+              "lemma": "ais"
+            },
+            {
+              "ga": "chuig",
+              "gloss": "to",
+              "lemma": "chuig"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "oileán",
+              "gloss": "island",
+              "lemma": "oileán",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Where do Peadar and Úna plan to stop for lunch?",
+          "promptLanguage": "en",
+          "options": [
+            "Westport",
+            "Mulranny",
+            "Castlebar",
+            "Galway"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "In sentence 4, Peadar says 'Stopfaidh muid i Maol Raithní' (We will stop in Mulranny) for a rest and lunch.",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Peadar and Úna are cycling back to the island in the evening.",
+          "promptLanguage": "en",
+          "correctAnswer": "false",
+          "explanation": "In sentence 6, Peadar says they will take the evening bus back ('tógfaidh muid an bus tráthnóna ar ais').",
+          "evidenceSentenceId": "s6"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence that explains why Úna thinks the cycle will be easy today.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s5"],
+          "explanation": "Sentence 5 says 'Tá an ghaoth inár ndiaidh inniu' (The wind is behind us today)."
+        }
+      ]
+    }
+  ]
+}

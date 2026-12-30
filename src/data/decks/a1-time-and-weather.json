@@ -1,0 +1,1280 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "a1-time-and-weather",
+    "title": "Time & Weather",
+    "description": "Telling the time, days of the week, seasons of the year, and everyday Irish weather expressions.",
+    "difficulty": "A1",
+    "topic": "Time & Weather",
+    "topicSlug": "time-and-weather",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "a1-time-and-weather-01",
+      "irish": "Cén t-am é anois?",
+      "english": "What time is it now?",
+      "acceptedEnglish": [
+        "What's the time now?",
+        "What is the time now?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cén",
+          "gloss": "what the",
+          "lemma": "cé",
+          "note": "Contraction of 'cé + an'"
+        },
+        {
+          "ga": "t-am",
+          "gloss": "time",
+          "lemma": "am",
+          "note": "Prefix 't-' on masculine vowel-initial noun 'am' after 'an'"
+        },
+        {
+          "ga": "é",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "anois",
+          "gloss": "now",
+          "lemma": "anois",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-02",
+      "irish": "Tá sé leathuair tar éis a seacht.",
+      "english": "It is half past seven.",
+      "acceptedEnglish": [
+        "It's half past seven.",
+        "It is seven thirty.",
+        "It's seven thirty."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "sé",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "leathuair",
+          "gloss": "half an hour",
+          "lemma": "leathuair"
+        },
+        {
+          "ga": "tar éis",
+          "gloss": "after / past",
+          "lemma": "éis"
+        },
+        {
+          "ga": "a seacht",
+          "gloss": "seven",
+          "lemma": "seacht",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-03",
+      "irish": "Tá an ghrian ag taitneamh i bPort Láirge inniu.",
+      "english": "The sun is shining in Waterford today.",
+      "acceptedEnglish": [],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "ghrian",
+          "gloss": "sun",
+          "lemma": "grian",
+          "note": "Séimhiú on feminine noun 'grian' after 'an'"
+        },
+        {
+          "ga": "ag taitneamh",
+          "gloss": "shining",
+          "lemma": "taitin"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "bPort Láirge",
+          "gloss": "Waterford",
+          "lemma": "port",
+          "note": "Urú ('b-') on 'Port Láirge' after preposition 'i'"
+        },
+        {
+          "ga": "inniu",
+          "gloss": "today",
+          "lemma": "inniu",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-04",
+      "irish": "Bíonn na laethanta fada agus geal sa samhradh.",
+      "english": "The days are long and bright in the summer.",
+      "acceptedEnglish": [
+        "The days are long and bright in summer."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bíonn",
+          "gloss": "are (habitually)",
+          "lemma": "bí"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "laethanta",
+          "gloss": "days",
+          "lemma": "lá",
+          "note": "Irregular plural of 'lá'"
+        },
+        {
+          "ga": "fada",
+          "gloss": "long",
+          "lemma": "fada"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "geal",
+          "gloss": "bright",
+          "lemma": "geal"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "samhradh",
+          "gloss": "summer",
+          "lemma": "samhradh",
+          "note": "Masculine 's-' noun does not take 't-' after 'sa'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-05",
+      "irish": "Tá sé ceathrú chun a naoi.",
+      "english": "It is a quarter to nine.",
+      "acceptedEnglish": [
+        "It's a quarter to nine.",
+        "It is quarter to nine.",
+        "It's quarter to nine."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "sé",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "ceathrú",
+          "gloss": "a quarter",
+          "lemma": "ceathrú"
+        },
+        {
+          "ga": "chun",
+          "gloss": "to / towards",
+          "lemma": "chun"
+        },
+        {
+          "ga": "a naoi",
+          "gloss": "nine",
+          "lemma": "naoi",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-06",
+      "irish": "An bhfuil sé scamallach amuigh?",
+      "english": "Is it cloudy outside?",
+      "acceptedEnglish": [],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "An",
+          "gloss": "(question)",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "sé",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "scamallach",
+          "gloss": "cloudy",
+          "lemma": "scamallach"
+        },
+        {
+          "ga": "amuigh",
+          "gloss": "outside",
+          "lemma": "amuigh",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-07",
+      "irish": "Titeann na duilleoga ó na crainn san fhómhar.",
+      "english": "The leaves fall from the trees in the autumn.",
+      "acceptedEnglish": [
+        "The leaves fall from the trees in autumn.",
+        "The leaves fall from the trees in the fall."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Titeann",
+          "gloss": "fall",
+          "lemma": "tit"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "duilleoga",
+          "gloss": "leaves",
+          "lemma": "duilleog"
+        },
+        {
+          "ga": "ó",
+          "gloss": "from",
+          "lemma": "ó"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "crainn",
+          "gloss": "trees",
+          "lemma": "crann"
+        },
+        {
+          "ga": "san",
+          "gloss": "in the",
+          "lemma": "i",
+          "note": "'sa' becomes 'san' before silent 'fh-' + vowel"
+        },
+        {
+          "ga": "fhómhar",
+          "gloss": "autumn / fall",
+          "lemma": "fómhar",
+          "note": "Séimhiú on 'fómhar' makes initial 'fh-' silent, triggering 'san'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-08",
+      "irish": "Ní bhíonn sneachta againn go minic sa gheimhreadh.",
+      "english": "We do not often have snow in the winter.",
+      "acceptedEnglish": [
+        "We don't often have snow in the winter.",
+        "We don't have snow often in winter.",
+        "We do not have snow often in the winter."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ní",
+          "gloss": "not",
+          "lemma": "ní"
+        },
+        {
+          "ga": "bhíonn",
+          "gloss": "is (habitually)",
+          "lemma": "bí",
+          "note": "Séimhiú on habitual 'bíonn' after 'ní'"
+        },
+        {
+          "ga": "sneachta",
+          "gloss": "snow",
+          "lemma": "sneachta"
+        },
+        {
+          "ga": "againn",
+          "gloss": "at us (we have)",
+          "lemma": "ag"
+        },
+        {
+          "ga": "go minic",
+          "gloss": "often",
+          "lemma": "minic"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "gheimhreadh",
+          "gloss": "winter",
+          "lemma": "geimhreadh",
+          "note": "Séimhiú on 'geimhreadh' after 'sa'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-09",
+      "irish": "Is é Dé Domhnaigh an lá is fearr liom.",
+      "english": "Sunday is my favourite day.",
+      "acceptedEnglish": [
+        "Sunday is my favorite day.",
+        "Sunday is the day I like best."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["copula", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Is",
+          "gloss": "is (copula)",
+          "lemma": "is"
+        },
+        {
+          "ga": "é",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "Dé Domhnaigh",
+          "gloss": "Sunday",
+          "lemma": "Domhnach"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "lá",
+          "gloss": "day",
+          "lemma": "lá"
+        },
+        {
+          "ga": "is fearr",
+          "gloss": "best",
+          "lemma": "maith",
+          "note": "Superlative phrase 'an X is fearr le Y' = Y's favourite X"
+        },
+        {
+          "ga": "liom",
+          "gloss": "with me",
+          "lemma": "le",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-10",
+      "irish": "Fásann bláthanna nua san earrach.",
+      "english": "New flowers grow in the spring.",
+      "acceptedEnglish": [
+        "New flowers grow in spring."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Fásann",
+          "gloss": "grow",
+          "lemma": "fás"
+        },
+        {
+          "ga": "bláthanna",
+          "gloss": "flowers",
+          "lemma": "bláth"
+        },
+        {
+          "ga": "nua",
+          "gloss": "new",
+          "lemma": "nua"
+        },
+        {
+          "ga": "san",
+          "gloss": "in the",
+          "lemma": "i",
+          "note": "'sa' becomes 'san' before a vowel"
+        },
+        {
+          "ga": "earrach",
+          "gloss": "spring",
+          "lemma": "earrach",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-11",
+      "irish": "Tá ceo tiubh ar an mbóthar ar maidin.",
+      "english": "There is thick fog on the road this morning.",
+      "acceptedEnglish": [
+        "There's thick fog on the road this morning."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "there is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "ceo",
+          "gloss": "fog",
+          "lemma": "ceo"
+        },
+        {
+          "ga": "tiubh",
+          "gloss": "thick",
+          "lemma": "tiubh"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "mbóthar",
+          "gloss": "road",
+          "lemma": "bóthar",
+          "note": "Urú ('m-') on 'bóthar' after 'ar an'"
+        },
+        {
+          "ga": "ar maidin",
+          "gloss": "this morning",
+          "lemma": "maidin",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-12",
+      "irish": "Cathain a thosaíonn an clár teilifíse?",
+      "english": "When does the television programme start?",
+      "acceptedEnglish": [
+        "When does the television program start?",
+        "When does the TV show start?",
+        "When does the TV programme start?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cathain",
+          "gloss": "when",
+          "lemma": "cathain"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a",
+          "note": "Direct relative particle triggering séimhiú"
+        },
+        {
+          "ga": "thosaíonn",
+          "gloss": "starts",
+          "lemma": "tosaigh",
+          "note": "Séimhiú on 'tosaíonn' after 'a'"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "clár",
+          "gloss": "programme / show",
+          "lemma": "clár"
+        },
+        {
+          "ga": "teilifíse",
+          "gloss": "of television",
+          "lemma": "teilifís",
+          "note": "Genitive singular of feminine noun 'teilifís'",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-13",
+      "irish": "Bhí sé an-ghaofar i nDoire aréir.",
+      "english": "It was very windy in Derry last night.",
+      "acceptedEnglish": [],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bhí",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "sé",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "an-ghaofar",
+          "gloss": "very windy",
+          "lemma": "gaofar",
+          "note": "Séimhiú on 'gaofar' after intensive prefix 'an-'"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "nDoire",
+          "gloss": "Derry",
+          "lemma": "Doire",
+          "note": "Urú ('n-') on 'Doire' after preposition 'i'"
+        },
+        {
+          "ga": "aréir",
+          "gloss": "last night",
+          "lemma": "aréir",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "a1-time-and-weather-p1",
+      "title": "Réamhaisnéis na hAimsire Inniu",
+      "format": "article",
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Tá maidin bhreá gheal ann i ndeisceart na tíre inniu.",
+          "english": "It is a fine bright morning in the south of the country today.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "maidin",
+              "gloss": "a morning",
+              "lemma": "maidin"
+            },
+            {
+              "ga": "bhreá",
+              "gloss": "fine",
+              "lemma": "breá",
+              "note": "Séimhiú on 'breá' after feminine noun 'maidin'"
+            },
+            {
+              "ga": "gheal",
+              "gloss": "bright",
+              "lemma": "geal"
+            },
+            {
+              "ga": "ann",
+              "gloss": "in it / there",
+              "lemma": "i"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "ndeisceart",
+              "gloss": "south",
+              "lemma": "deisceart",
+              "note": "Urú ('n-') on 'deisceart' after 'i'"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "tíre",
+              "gloss": "country",
+              "lemma": "tír"
+            },
+            {
+              "ga": "inniu",
+              "gloss": "today",
+              "lemma": "inniu",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Tá an ghrian ag taitneamh i bPort Láirge agus i gCorcaigh.",
+          "english": "The sun is shining in Waterford and in Cork.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "ghrian",
+              "gloss": "sun",
+              "lemma": "grian"
+            },
+            {
+              "ga": "ag taitneamh",
+              "gloss": "shining",
+              "lemma": "taitin"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "bPort Láirge",
+              "gloss": "Waterford",
+              "lemma": "port"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "gCorcaigh",
+              "gloss": "Cork",
+              "lemma": "Corcaigh",
+              "note": "Urú ('g-') on 'Corcaigh' after 'i'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Ach tá scamaill dhorcha agus gaoth láidir i Sligeach faoi láthair.",
+          "english": "But there are dark clouds and a strong wind in Sligo at present.",
+          "tokens": [
+            {
+              "ga": "Ach",
+              "gloss": "but",
+              "lemma": "ach"
+            },
+            {
+              "ga": "tá",
+              "gloss": "there are",
+              "lemma": "bí"
+            },
+            {
+              "ga": "scamaill",
+              "gloss": "clouds",
+              "lemma": "scamall"
+            },
+            {
+              "ga": "dhorcha",
+              "gloss": "dark",
+              "lemma": "dorcha",
+              "note": "Adjectives lenite after plural nouns ending in a slender consonant ('scamaill')"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "gaoth",
+              "gloss": "a wind",
+              "lemma": "gaoth"
+            },
+            {
+              "ga": "láidir",
+              "gloss": "strong",
+              "lemma": "láidir"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "Sligeach",
+              "gloss": "Sligo",
+              "lemma": "Sligeach"
+            },
+            {
+              "ga": "faoi láthair",
+              "gloss": "at present / currently",
+              "lemma": "láthair",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Tiocfaidh cith báistí san iarthar ag a ceathair a chlog tráthnóna.",
+          "english": "A shower of rain will arrive in the west at four o'clock in the afternoon.",
+          "tokens": [
+            {
+              "ga": "Tiocfaidh",
+              "gloss": "will come / arrive",
+              "lemma": "tar"
+            },
+            {
+              "ga": "cith",
+              "gloss": "a shower",
+              "lemma": "cith"
+            },
+            {
+              "ga": "báistí",
+              "gloss": "of rain",
+              "lemma": "báisteach"
+            },
+            {
+              "ga": "san",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "iarthar",
+              "gloss": "west",
+              "lemma": "iarthar"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "a ceathair",
+              "gloss": "four",
+              "lemma": "ceathair"
+            },
+            {
+              "ga": "a chlog",
+              "gloss": "o'clock",
+              "lemma": "clog"
+            },
+            {
+              "ga": "tráthnóna",
+              "gloss": "in the afternoon",
+              "lemma": "tráthnóna",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Beidh oíche an-fhuar agus sioc ann tar éis meán oíche.",
+          "english": "There will be a very cold night and frost after midnight.",
+          "tokens": [
+            {
+              "ga": "Beidh",
+              "gloss": "there will be",
+              "lemma": "bí",
+              "note": "Future tense of 'bí'"
+            },
+            {
+              "ga": "oíche",
+              "gloss": "a night",
+              "lemma": "oíche"
+            },
+            {
+              "ga": "an-fhuar",
+              "gloss": "very cold",
+              "lemma": "fuar"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "sioc",
+              "gloss": "frost",
+              "lemma": "sioc"
+            },
+            {
+              "ga": "ann",
+              "gloss": "in it / there",
+              "lemma": "i"
+            },
+            {
+              "ga": "tar éis",
+              "gloss": "after",
+              "lemma": "éis"
+            },
+            {
+              "ga": "meán oíche",
+              "gloss": "midnight",
+              "lemma": "oíche",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "What is the weather like in Sligo right now?",
+          "promptLanguage": "en",
+          "options": [
+            "Bright and sunny",
+            "Snowy and calm",
+            "Dark clouds and a strong wind",
+            "Warm and foggy"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "Sentence 3 mentions 'scamaill dhorcha agus gaoth láidir i Sligeach faoi láthair'.",
+          "evidenceSentenceId": "s3"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Heavy snow will close roads across Waterford tomorrow.",
+          "promptLanguage": "en",
+          "correctAnswer": "not-mentioned",
+          "explanation": "The forecast mentions frost after midnight, without any mention of snow or tomorrow's road closures."
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence that predicts frost late tonight.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s5"],
+          "explanation": "Sentence 5 says there will be 'sioc ann tar éis meán oíche' (frost after midnight)."
+        }
+      ]
+    },
+    {
+      "id": "a1-time-and-weather-p2",
+      "title": "Siúlóid i nDún Dealgan",
+      "format": "dialogue",
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Bláthnaid",
+          "irish": "Cén t-am é, a Thaidhg?",
+          "english": "What time is it, Tadhg?",
+          "tokens": [
+            {
+              "ga": "Cén",
+              "gloss": "what the",
+              "lemma": "cé"
+            },
+            {
+              "ga": "t-am",
+              "gloss": "time",
+              "lemma": "am"
+            },
+            {
+              "ga": "é",
+              "gloss": "it",
+              "lemma": "sé",
+              "punctuation": ","
+            },
+            {
+              "ga": "a",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Thaidhg",
+              "gloss": "Tadhg",
+              "lemma": "Tadhg",
+              "note": "Vocative case of 'Tadhg': séimhiú + slenderized final consonant",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Tadhg",
+          "irish": "Tá sé leathuair tar éis a trí.",
+          "english": "It is half past three.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "sé",
+              "gloss": "it",
+              "lemma": "sé"
+            },
+            {
+              "ga": "leathuair",
+              "gloss": "half an hour",
+              "lemma": "leathuair"
+            },
+            {
+              "ga": "tar éis",
+              "gloss": "past / after",
+              "lemma": "éis"
+            },
+            {
+              "ga": "a trí",
+              "gloss": "three",
+              "lemma": "trí",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Bláthnaid",
+          "irish": "Tá sé tirim fós, ar mhaith leat dul ag siúl sa pháirc?",
+          "english": "It is still dry, would you like to go walking in the park?",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "sé",
+              "gloss": "it",
+              "lemma": "sé"
+            },
+            {
+              "ga": "tirim",
+              "gloss": "dry",
+              "lemma": "tirim"
+            },
+            {
+              "ga": "fós",
+              "gloss": "still",
+              "lemma": "fós",
+              "punctuation": ","
+            },
+            {
+              "ga": "ar mhaith",
+              "gloss": "would be good",
+              "lemma": "maith",
+              "note": "'Ar mhaith leat...?' = Would you like...?"
+            },
+            {
+              "ga": "leat",
+              "gloss": "with you",
+              "lemma": "le"
+            },
+            {
+              "ga": "dul",
+              "gloss": "to go",
+              "lemma": "téigh"
+            },
+            {
+              "ga": "ag siúl",
+              "gloss": "walking",
+              "lemma": "siúil"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "pháirc",
+              "gloss": "park",
+              "lemma": "páirc",
+              "note": "Séimhiú on 'páirc' after 'sa'",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Tadhg",
+          "irish": "Ba mhaith, ach tóg do chóta uisce leat.",
+          "english": "Yes I would, but take your raincoat with you.",
+          "tokens": [
+            {
+              "ga": "Ba mhaith",
+              "gloss": "I would like (yes)",
+              "lemma": "maith",
+              "note": "Irish answers questions by echoing the verb or copula ('Ba mhaith')",
+              "punctuation": ","
+            },
+            {
+              "ga": "ach",
+              "gloss": "but",
+              "lemma": "ach"
+            },
+            {
+              "ga": "tóg",
+              "gloss": "take",
+              "lemma": "tóg"
+            },
+            {
+              "ga": "do",
+              "gloss": "your",
+              "lemma": "do"
+            },
+            {
+              "ga": "chóta",
+              "gloss": "coat",
+              "lemma": "cóta"
+            },
+            {
+              "ga": "uisce",
+              "gloss": "of water (raincoat)",
+              "lemma": "uisce"
+            },
+            {
+              "ga": "leat",
+              "gloss": "with you",
+              "lemma": "le",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Tadhg",
+          "irish": "Beidh báisteach anseo i nDún Dealgan roimh a cúig a chlog.",
+          "english": "There will be rain here in Dundalk before five o'clock.",
+          "tokens": [
+            {
+              "ga": "Beidh",
+              "gloss": "there will be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "báisteach",
+              "gloss": "rain",
+              "lemma": "báisteach"
+            },
+            {
+              "ga": "anseo",
+              "gloss": "here",
+              "lemma": "anseo"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "nDún Dealgan",
+              "gloss": "Dundalk",
+              "lemma": "dún",
+              "note": "Urú ('n-') on 'Dún Dealgan' after 'i'"
+            },
+            {
+              "ga": "roimh",
+              "gloss": "before",
+              "lemma": "roimh"
+            },
+            {
+              "ga": "a cúig",
+              "gloss": "five",
+              "lemma": "cúig"
+            },
+            {
+              "ga": "a chlog",
+              "gloss": "o'clock",
+              "lemma": "clog",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "Bláthnaid",
+          "irish": "Ceart go leor, beidh muid ar ais sa bhaile roimh an mbáisteach.",
+          "english": "Fair enough, we will be back home before the rain.",
+          "tokens": [
+            {
+              "ga": "Ceart go leor",
+              "gloss": "all right / fair enough",
+              "lemma": "ceart",
+              "punctuation": ","
+            },
+            {
+              "ga": "beidh",
+              "gloss": "will be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "muid",
+              "gloss": "we",
+              "lemma": "muid"
+            },
+            {
+              "ga": "ar ais",
+              "gloss": "back",
+              "lemma": "ais"
+            },
+            {
+              "ga": "sa",
+              "gloss": "at / in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "bhaile",
+              "gloss": "home",
+              "lemma": "baile"
+            },
+            {
+              "ga": "roimh",
+              "gloss": "before",
+              "lemma": "roimh"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "mbáisteach",
+              "gloss": "rain",
+              "lemma": "báisteach",
+              "note": "Urú ('m-') on 'báisteach' after 'roimh an'",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "What does Tadhg advise Bláthnaid to bring?",
+          "promptLanguage": "en",
+          "options": [
+            "Sunglasses",
+            "A warm scarf",
+            "Her raincoat",
+            "A bottle of water"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "Tadhg tells her 'tóg do chóta uisce leat' (take your raincoat with you).",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "It is already raining when Bláthnaid asks the time.",
+          "promptLanguage": "en",
+          "correctAnswer": "false",
+          "explanation": "In sentence 3, Bláthnaid says 'Tá sé tirim fós' (It is still dry).",
+          "evidenceSentenceId": "s3"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence where Tadhg says when rain is expected in Dundalk.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s5"],
+          "explanation": "Sentence 5 states rain will arrive in Dundalk before five o'clock ('roimh a cúig a chlog')."
+        }
+      ]
+    }
+  ]
+}

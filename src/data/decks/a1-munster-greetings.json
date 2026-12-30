@@ -1,0 +1,1232 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "a1-munster-greetings",
+    "title": "Munster Everyday",
+    "description": "Authentic Munster Irish (Gaelainn na Mumhan): synthetic verb endings (táim, atáir, bhíos), Kerry and Cork settings, and warm everyday speech.",
+    "difficulty": "A1",
+    "topic": "Munster Everyday",
+    "topicSlug": "munster-greetings",
+    "dialect": "munster"
+  },
+  "sentences": [
+    {
+      "id": "a1-munster-greetings-01",
+      "irish": "Conas atáir inniu, a Dhiarmaid?",
+      "english": "How are you today, Diarmaid?",
+      "acceptedEnglish": [
+        "How are you doing today, Diarmaid?"
+      ],
+      "acceptedIrish": [
+        "Conas taoi inniu, a Dhiarmaid?",
+        "Conas atá tú inniu, a Dhiarmaid?"
+      ],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Conas",
+          "gloss": "how",
+          "lemma": "conas",
+          "note": "Characteristic Munster/Standard word for 'how'"
+        },
+        {
+          "ga": "atáir",
+          "gloss": "you are",
+          "lemma": "bí",
+          "note": "Munster 2nd person singular synthetic relative present of 'bí' (= 'atá tú')"
+        },
+        {
+          "ga": "inniu",
+          "gloss": "today",
+          "lemma": "inniu",
+          "punctuation": ","
+        },
+        {
+          "ga": "a",
+          "gloss": "(vocative)",
+          "lemma": "a"
+        },
+        {
+          "ga": "Dhiarmaid",
+          "gloss": "Diarmaid",
+          "lemma": "Diarmaid",
+          "note": "Séimhiú on 'Diarmaid' after vocative 'a'",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-02",
+      "irish": "Táim go breá, míle buíochas.",
+      "english": "I am fine, many thanks.",
+      "acceptedEnglish": [
+        "I'm fine, many thanks.",
+        "I am great, thanks very much.",
+        "I'm doing great, thank you very much."
+      ],
+      "acceptedIrish": [
+        "Tá mé go breá, míle buíochas."
+      ],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "Táim",
+          "gloss": "I am",
+          "lemma": "bí",
+          "note": "Synthetic 1st person singular present of 'bí', strongly favoured in Munster"
+        },
+        {
+          "ga": "go breá",
+          "gloss": "fine / great",
+          "lemma": "breá",
+          "punctuation": ","
+        },
+        {
+          "ga": "míle",
+          "gloss": "a thousand",
+          "lemma": "míle"
+        },
+        {
+          "ga": "buíochas",
+          "gloss": "thanks",
+          "lemma": "buíochas",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-03",
+      "irish": "Cá bhfuilir ag dul chomh luath seo?",
+      "english": "Where are you going this early?",
+      "acceptedEnglish": [
+        "Where are you going so early?"
+      ],
+      "acceptedIrish": [
+        "Cá bhfuil tú ag dul chomh luath seo?"
+      ],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cá",
+          "gloss": "where",
+          "lemma": "cá"
+        },
+        {
+          "ga": "bhfuilir",
+          "gloss": "are you",
+          "lemma": "bí",
+          "note": "Munster 2nd person singular dependent present of 'bí' (= 'bhfuil tú')"
+        },
+        {
+          "ga": "ag dul",
+          "gloss": "going",
+          "lemma": "téigh"
+        },
+        {
+          "ga": "chomh",
+          "gloss": "so / as",
+          "lemma": "chomh"
+        },
+        {
+          "ga": "luath",
+          "gloss": "early",
+          "lemma": "luath"
+        },
+        {
+          "ga": "seo",
+          "gloss": "this",
+          "lemma": "seo",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-04",
+      "irish": "Bhíos i gCill Airne le mo chairde inné.",
+      "english": "I was in Killarney with my friends yesterday.",
+      "acceptedEnglish": [],
+      "acceptedIrish": [
+        "Bhí mé i gCill Airne le mo chairde inné."
+      ],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bhíos",
+          "gloss": "I was",
+          "lemma": "bí",
+          "note": "Munster 1st person singular synthetic past of 'bí' (= 'bhí mé')"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "gCill Airne",
+          "gloss": "Killarney",
+          "lemma": "cill",
+          "note": "Urú ('g-') on 'Cill Airne' after 'i'"
+        },
+        {
+          "ga": "le",
+          "gloss": "with",
+          "lemma": "le"
+        },
+        {
+          "ga": "mo",
+          "gloss": "my",
+          "lemma": "mo"
+        },
+        {
+          "ga": "chairde",
+          "gloss": "friends",
+          "lemma": "cara"
+        },
+        {
+          "ga": "inné",
+          "gloss": "yesterday",
+          "lemma": "inné",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-05",
+      "irish": "Is as Daingean Uí Chúis í Síle.",
+      "english": "Síle is from Dingle.",
+      "acceptedEnglish": [
+        "Sile is from Dingle."
+      ],
+      "acceptedIrish": [],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["copula", "everyday"],
+      "tokens": [
+        {
+          "ga": "Is",
+          "gloss": "is (copula)",
+          "lemma": "is"
+        },
+        {
+          "ga": "as",
+          "gloss": "from",
+          "lemma": "as"
+        },
+        {
+          "ga": "Daingean Uí Chúis",
+          "gloss": "Dingle",
+          "lemma": "daingean"
+        },
+        {
+          "ga": "í",
+          "gloss": "she",
+          "lemma": "sí"
+        },
+        {
+          "ga": "Síle",
+          "gloss": "Síle",
+          "lemma": "Síle",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-06",
+      "irish": "Tá an lá go deas i dTrá Lí inniu.",
+      "english": "The day is nice in Tralee today.",
+      "acceptedEnglish": [
+        "It is a nice day in Tralee today.",
+        "It's a nice day in Tralee today."
+      ],
+      "acceptedIrish": [],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "lá",
+          "gloss": "day",
+          "lemma": "lá"
+        },
+        {
+          "ga": "go deas",
+          "gloss": "nice / pleasant",
+          "lemma": "deas",
+          "note": "Predicate adjectives of quality often take 'go' after 'bí'"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "dTrá Lí",
+          "gloss": "Tralee",
+          "lemma": "trá",
+          "note": "Urú ('d-') on 'Trá Lí' after preposition 'i'"
+        },
+        {
+          "ga": "inniu",
+          "gloss": "today",
+          "lemma": "inniu",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-07",
+      "irish": "Labhraímid Gaelainn sa bhaile gach lá.",
+      "english": "We speak Irish at home every day.",
+      "acceptedEnglish": [],
+      "acceptedIrish": [
+        "Labhraímid Gaeilge sa bhaile gach lá."
+      ],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Labhraímid",
+          "gloss": "we speak",
+          "lemma": "labhair",
+          "note": "1st person plural synthetic present ('-ímid' = we)"
+        },
+        {
+          "ga": "Gaelainn",
+          "gloss": "Irish (language)",
+          "lemma": "Gaeilge",
+          "note": "Traditional Munster form of 'Gaeilge'"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the / at",
+          "lemma": "i"
+        },
+        {
+          "ga": "bhaile",
+          "gloss": "home",
+          "lemma": "baile"
+        },
+        {
+          "ga": "gach",
+          "gloss": "every",
+          "lemma": "gach"
+        },
+        {
+          "ga": "lá",
+          "gloss": "day",
+          "lemma": "lá",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-08",
+      "irish": "Níl aon scéal nua agamsa duit.",
+      "english": "I do not have any new news for you.",
+      "acceptedEnglish": [
+        "I don't have any new news for you.",
+        "I have no new news for you."
+      ],
+      "acceptedIrish": [],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Níl",
+          "gloss": "is not",
+          "lemma": "bí"
+        },
+        {
+          "ga": "aon",
+          "gloss": "any",
+          "lemma": "aon"
+        },
+        {
+          "ga": "scéal",
+          "gloss": "news / story",
+          "lemma": "scéal"
+        },
+        {
+          "ga": "nua",
+          "gloss": "new",
+          "lemma": "nua"
+        },
+        {
+          "ga": "agamsa",
+          "gloss": "at me (emphatic)",
+          "lemma": "ag",
+          "note": "Emphatic 1st person singular prepositional pronoun ('agam + -sa')"
+        },
+        {
+          "ga": "duit",
+          "gloss": "for you",
+          "lemma": "do",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-09",
+      "irish": "Tuigim go maith cad atá uait.",
+      "english": "I understand well what you want.",
+      "acceptedEnglish": [
+        "I understand very well what you need.",
+        "I understand well what you need."
+      ],
+      "acceptedIrish": [],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tuigim",
+          "gloss": "I understand",
+          "lemma": "tuig"
+        },
+        {
+          "ga": "go maith",
+          "gloss": "well",
+          "lemma": "maith"
+        },
+        {
+          "ga": "cad",
+          "gloss": "what",
+          "lemma": "cad"
+        },
+        {
+          "ga": "atá",
+          "gloss": "that is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "uait",
+          "gloss": "from you (you want)",
+          "lemma": "ó",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-10",
+      "irish": "Gheobhair cupán tae te sa chistin.",
+      "english": "You will get a hot cup of tea in the kitchen.",
+      "acceptedEnglish": [
+        "You'll get a cup of hot tea in the kitchen.",
+        "You will get a cup of hot tea in the kitchen."
+      ],
+      "acceptedIrish": [
+        "Gheobhaidh tú cupán tae te sa chistin."
+      ],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Gheobhair",
+          "gloss": "you will get",
+          "lemma": "faigh",
+          "note": "Munster 2nd person singular synthetic future of irregular verb 'faigh' (= 'gheobhaidh tú')"
+        },
+        {
+          "ga": "cupán",
+          "gloss": "a cup",
+          "lemma": "cupán"
+        },
+        {
+          "ga": "tae",
+          "gloss": "of tea",
+          "lemma": "tae"
+        },
+        {
+          "ga": "te",
+          "gloss": "hot",
+          "lemma": "te"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "chistin",
+          "gloss": "kitchen",
+          "lemma": "cistin",
+          "note": "Séimhiú on 'cistin' after 'sa'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-11",
+      "irish": "Is maith linn amhráin na Mumhan.",
+      "english": "We like the songs of Munster.",
+      "acceptedEnglish": [
+        "We like Munster songs."
+      ],
+      "acceptedIrish": [],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["copula", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Is",
+          "gloss": "is (copula)",
+          "lemma": "is"
+        },
+        {
+          "ga": "maith",
+          "gloss": "good",
+          "lemma": "maith"
+        },
+        {
+          "ga": "linn",
+          "gloss": "with us (we like)",
+          "lemma": "le",
+          "note": "Prepositional pronoun: le + sinn/muid"
+        },
+        {
+          "ga": "amhráin",
+          "gloss": "songs",
+          "lemma": "amhrán"
+        },
+        {
+          "ga": "na",
+          "gloss": "of",
+          "lemma": "an"
+        },
+        {
+          "ga": "Mumhan",
+          "gloss": "Munster",
+          "lemma": "Mumhain",
+          "note": "Genitive form of 'An Mhumhain' (Munster)",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-12",
+      "irish": "An bhfuil fonn ceoil oraibh anocht?",
+      "english": "Are you in the mood for music tonight?",
+      "acceptedEnglish": [
+        "Do you feel like music tonight?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "An",
+          "gloss": "(question)",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "fonn",
+          "gloss": "desire / mood",
+          "lemma": "fonn",
+          "note": "'Tá fonn X ar Y' = Y is in the mood for X"
+        },
+        {
+          "ga": "ceoil",
+          "gloss": "of music",
+          "lemma": "ceol",
+          "note": "Genitive singular of 'ceol'"
+        },
+        {
+          "ga": "oraibh",
+          "gloss": "on you (plural)",
+          "lemma": "ar",
+          "note": "Prepositional pronoun: ar + sibh"
+        },
+        {
+          "ga": "anocht",
+          "gloss": "tonight",
+          "lemma": "anocht",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-13",
+      "irish": "Slán leat agus go n-éirí an bóthar leat.",
+      "english": "Goodbye and may the road rise with you.",
+      "acceptedEnglish": [
+        "Goodbye and safe travels.",
+        "Farewell and may the road succeed for you."
+      ],
+      "acceptedIrish": [],
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Slán",
+          "gloss": "farewell / safe",
+          "lemma": "slán"
+        },
+        {
+          "ga": "leat",
+          "gloss": "with you (said to the person leaving)",
+          "lemma": "le"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "go",
+          "gloss": "may (optative)",
+          "lemma": "go",
+          "note": "Subjunctive wish particle 'go' triggers urú ('n-' before vowels)"
+        },
+        {
+          "ga": "n-éirí",
+          "gloss": "succeed / rise",
+          "lemma": "éirigh",
+          "note": "Present subjunctive of 'éirigh' with 'n-' prefix after 'go'"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bóthar",
+          "gloss": "road",
+          "lemma": "bóthar"
+        },
+        {
+          "ga": "leat",
+          "gloss": "with you",
+          "lemma": "le",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "a1-munster-greetings-p1",
+      "title": "Ar an gCé i nDaingean Uí Chúis",
+      "format": "dialogue",
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Diarmaid",
+          "irish": "Dia dhuit, a Shíle! Conas atáir ar maidin?",
+          "english": "Hello, Síle! How are you this morning?",
+          "tokens": [
+            {
+              "ga": "Dia dhuit",
+              "gloss": "Hello",
+              "lemma": "Dia",
+              "punctuation": ","
+            },
+            {
+              "ga": "a",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Shíle",
+              "gloss": "Síle",
+              "lemma": "Síle",
+              "note": "Séimhiú on 'Síle' after vocative 'a'",
+              "punctuation": "!"
+            },
+            {
+              "ga": "Conas",
+              "gloss": "how",
+              "lemma": "conas"
+            },
+            {
+              "ga": "atáir",
+              "gloss": "are you",
+              "lemma": "bí",
+              "note": "Munster 2nd person singular synthetic form (= 'atá tú')"
+            },
+            {
+              "ga": "ar maidin",
+              "gloss": "this morning",
+              "lemma": "maidin",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Síle",
+          "irish": "Táim go hiontach, tá an aimsir go hálainn cois farraige.",
+          "english": "I am wonderful, the weather is lovely beside the sea.",
+          "tokens": [
+            {
+              "ga": "Táim",
+              "gloss": "I am",
+              "lemma": "bí"
+            },
+            {
+              "ga": "go hiontach",
+              "gloss": "wonderful",
+              "lemma": "iontach",
+              "punctuation": ","
+            },
+            {
+              "ga": "tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "aimsir",
+              "gloss": "weather",
+              "lemma": "aimsir"
+            },
+            {
+              "ga": "go hálainn",
+              "gloss": "lovely / beautiful",
+              "lemma": "álainn",
+              "note": "'go' prefixes 'h-' to vowel-initial predicate adjectives"
+            },
+            {
+              "ga": "cois",
+              "gloss": "beside / by",
+              "lemma": "cois"
+            },
+            {
+              "ga": "farraige",
+              "gloss": "the sea",
+              "lemma": "farraige",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Diarmaid",
+          "irish": "Féach ar na báid iascaireachta gorma sa chuan!",
+          "english": "Look at the blue fishing boats in the harbour!",
+          "tokens": [
+            {
+              "ga": "Féach",
+              "gloss": "look",
+              "lemma": "féach"
+            },
+            {
+              "ga": "ar",
+              "gloss": "at / on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "báid",
+              "gloss": "boats",
+              "lemma": "bád"
+            },
+            {
+              "ga": "iascaireachta",
+              "gloss": "of fishing",
+              "lemma": "iascaireacht"
+            },
+            {
+              "ga": "gorma",
+              "gloss": "blue (plural)",
+              "lemma": "gorm"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "chuan",
+              "gloss": "harbour",
+              "lemma": "cuan",
+              "note": "Séimhiú on 'cuan' after 'sa'",
+              "punctuation": "!"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Síle",
+          "irish": "Tá siopa beag uachtair reoite oscailte trasna na sráide.",
+          "english": "There is a little ice-cream shop open across the street.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "there is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "siopa",
+              "gloss": "a shop",
+              "lemma": "siopa"
+            },
+            {
+              "ga": "beag",
+              "gloss": "little / small",
+              "lemma": "beag"
+            },
+            {
+              "ga": "uachtair reoite",
+              "gloss": "of ice cream",
+              "lemma": "uachtar",
+              "note": "Genitive of 'uachtar reoite' (frozen cream)"
+            },
+            {
+              "ga": "oscailte",
+              "gloss": "open",
+              "lemma": "oscailte"
+            },
+            {
+              "ga": "trasna",
+              "gloss": "across",
+              "lemma": "trasna"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "sráide",
+              "gloss": "street",
+              "lemma": "sráid",
+              "note": "Genitive singular of feminine noun 'sráid'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Diarmaid",
+          "irish": "Téanam isteach, ceannóidh mise uachtar reoite dúinn beirt.",
+          "english": "Let us go in, I will buy ice cream for the two of us.",
+          "tokens": [
+            {
+              "ga": "Téanam",
+              "gloss": "let us go / come on",
+              "lemma": "téigh",
+              "note": "Classic Munster 1st person plural imperative ('let's go')"
+            },
+            {
+              "ga": "isteach",
+              "gloss": "in / inside",
+              "lemma": "isteach",
+              "punctuation": ","
+            },
+            {
+              "ga": "ceannóidh",
+              "gloss": "will buy",
+              "lemma": "ceannaigh"
+            },
+            {
+              "ga": "mise",
+              "gloss": "I (emphatic)",
+              "lemma": "mé"
+            },
+            {
+              "ga": "uachtar reoite",
+              "gloss": "ice cream",
+              "lemma": "uachtar"
+            },
+            {
+              "ga": "dúinn",
+              "gloss": "for us",
+              "lemma": "do"
+            },
+            {
+              "ga": "beirt",
+              "gloss": "two people / both",
+              "lemma": "beirt",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "What does Diarmaid point out in the harbour?",
+          "promptLanguage": "en",
+          "options": [
+            "A large ferry arriving",
+            "Blue fishing boats",
+            "Swimmers in the water",
+            "A grey lighthouse"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Diarmaid says 'Féach ar na báid iascaireachta gorma sa chuan!' (Look at the blue fishing boats in the harbour!).",
+          "evidenceSentenceId": "s3"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Síle works in the ice-cream shop on weekends.",
+          "promptLanguage": "en",
+          "correctAnswer": "not-mentioned",
+          "explanation": "Síle mentions that the shop across the street is open, without any mention of working there."
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence where Diarmaid offers to pay for both ice creams.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s5"],
+          "explanation": "In sentence 5, Diarmaid says 'ceannóidh mise uachtar reoite dúinn beirt' (I will buy ice cream for both of us)."
+        }
+      ]
+    },
+    {
+      "id": "a1-munster-greetings-p2",
+      "title": "Ag an Margadh i gCorcaigh",
+      "format": "message",
+      "dialect": "munster",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Gráinne",
+          "irish": "A Chormaic, cá bhfuilir faoi láthair?",
+          "english": "Cormac, where are you at the moment?",
+          "tokens": [
+            {
+              "ga": "A",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Chormaic",
+              "gloss": "Cormac",
+              "lemma": "Cormac",
+              "note": "Vocative case of 'Cormac'",
+              "punctuation": ","
+            },
+            {
+              "ga": "cá",
+              "gloss": "where",
+              "lemma": "cá"
+            },
+            {
+              "ga": "bhfuilir",
+              "gloss": "are you",
+              "lemma": "bí"
+            },
+            {
+              "ga": "faoi láthair",
+              "gloss": "at the moment",
+              "lemma": "láthair",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Cormac",
+          "irish": "Bhíos sa siopa leabhar, ach táim ag siúl go dtí an margadh anois.",
+          "english": "I was in the bookshop, but I am walking to the market now.",
+          "tokens": [
+            {
+              "ga": "Bhíos",
+              "gloss": "I was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "siopa",
+              "gloss": "shop",
+              "lemma": "siopa"
+            },
+            {
+              "ga": "leabhar",
+              "gloss": "of books (bookshop)",
+              "lemma": "leabhar",
+              "note": "Genitive plural of 'leabhar'",
+              "punctuation": ","
+            },
+            {
+              "ga": "ach",
+              "gloss": "but",
+              "lemma": "ach"
+            },
+            {
+              "ga": "táim",
+              "gloss": "I am",
+              "lemma": "bí"
+            },
+            {
+              "ga": "ag siúl",
+              "gloss": "walking",
+              "lemma": "siúil"
+            },
+            {
+              "ga": "go dtí",
+              "gloss": "to",
+              "lemma": "tí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "margadh",
+              "gloss": "market",
+              "lemma": "margadh"
+            },
+            {
+              "ga": "anois",
+              "gloss": "now",
+              "lemma": "anois",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Gráinne",
+          "irish": "Go deas! Táimse ag fanacht ag an ngeata mór ar Shráid an Phrionsa.",
+          "english": "Nice! I am waiting at the big gate on Prince's Street.",
+          "tokens": [
+            {
+              "ga": "Go deas",
+              "gloss": "nice",
+              "lemma": "deas",
+              "punctuation": "!"
+            },
+            {
+              "ga": "Táimse",
+              "gloss": "I am (emphatic)",
+              "lemma": "bí",
+              "note": "Emphatic Munster 1st person singular ('táim + -se')"
+            },
+            {
+              "ga": "ag fanacht",
+              "gloss": "waiting",
+              "lemma": "fan"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "ngeata",
+              "gloss": "gate",
+              "lemma": "geata",
+              "note": "Urú ('n-') on 'geata' after 'ag an'"
+            },
+            {
+              "ga": "mór",
+              "gloss": "big",
+              "lemma": "mór"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "Shráid",
+              "gloss": "Street",
+              "lemma": "sráid",
+              "note": "Séimhiú after preposition 'ar' on a definite place name"
+            },
+            {
+              "ga": "an Phrionsa",
+              "gloss": "of the Prince",
+              "lemma": "prionsa",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Cormac",
+          "irish": "Ceannóimid ológa, cáis agus arán úr don phicnic.",
+          "english": "We will buy olives, cheese and fresh bread for the picnic.",
+          "tokens": [
+            {
+              "ga": "Ceannóimid",
+              "gloss": "we will buy",
+              "lemma": "ceannaigh",
+              "note": "1st person plural synthetic future of 'ceannaigh'"
+            },
+            {
+              "ga": "ológa",
+              "gloss": "olives",
+              "lemma": "ológ",
+              "punctuation": ","
+            },
+            {
+              "ga": "cáis",
+              "gloss": "cheese",
+              "lemma": "cáis"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "arán",
+              "gloss": "bread",
+              "lemma": "arán"
+            },
+            {
+              "ga": "úr",
+              "gloss": "fresh",
+              "lemma": "úr"
+            },
+            {
+              "ga": "don",
+              "gloss": "for the",
+              "lemma": "do",
+              "note": "'do + an' contracts to 'don' and triggers séimhiú"
+            },
+            {
+              "ga": "phicnic",
+              "gloss": "picnic",
+              "lemma": "picnic",
+              "note": "Séimhiú on 'picnic' after 'don'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Gráinne",
+          "irish": "Ar fheabhas, beidh mé leat ansin i gceann dhá nóiméad!",
+          "english": "Excellent, I will be with you there in two minutes!",
+          "tokens": [
+            {
+              "ga": "Ar fheabhas",
+              "gloss": "excellent",
+              "lemma": "feabhas",
+              "punctuation": ","
+            },
+            {
+              "ga": "beidh",
+              "gloss": "will be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "leat",
+              "gloss": "with you",
+              "lemma": "le"
+            },
+            {
+              "ga": "ansin",
+              "gloss": "there",
+              "lemma": "ansin"
+            },
+            {
+              "ga": "i gceann",
+              "gloss": "at the end of / in",
+              "lemma": "ceann",
+              "note": "'i gceann X' = in X [amount of time]"
+            },
+            {
+              "ga": "dhá",
+              "gloss": "two",
+              "lemma": "dhá"
+            },
+            {
+              "ga": "nóiméad",
+              "gloss": "minutes",
+              "lemma": "nóiméad",
+              "punctuation": "!"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Where was Cormac just before walking to the market?",
+          "promptLanguage": "en",
+          "options": [
+            "At the train station",
+            "In the bookshop",
+            "At home",
+            "In a café on Patrick Street"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Cormac writes 'Bhíos sa siopa leabhar' (I was in the bookshop).",
+          "evidenceSentenceId": "s2"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Cormac and Gráinne are buying food for a picnic.",
+          "promptLanguage": "en",
+          "correctAnswer": "true",
+          "explanation": "In sentence 4, Cormac says they will buy olives, cheese, and fresh bread 'don phicnic' (for the picnic).",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence where Gráinne explains exactly where she is waiting.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s3"],
+          "explanation": "In sentence 3, Gráinne says she is waiting at the big gate on Prince's Street ('ag an ngeata mór ar Shráid an Phrionsa')."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1529 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "a2-shopping-and-money",
+    "title": "Shopping & Money",
+    "description": "Prices, discounts, clothing sizes, paying by cash or card, receipts, and weekend market shopping.",
+    "difficulty": "A2",
+    "topic": "Shopping & Money",
+    "topicSlug": "shopping-and-money",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "a2-shopping-and-money-01",
+      "irish": "Cé mhéad atá ar an ngeansaí olla seo?",
+      "english": "How much is this woollen jumper?",
+      "acceptedEnglish": [
+        "How much is this wool sweater?",
+        "How much is this woollen sweater?",
+        "How much does this wool jumper cost?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cé mhéad",
+          "gloss": "how much",
+          "lemma": "méad"
+        },
+        {
+          "ga": "atá",
+          "gloss": "that is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on (costing)",
+          "lemma": "ar",
+          "note": "Prices in Irish are 'on' an item ('Cé mhéad atá ar X?')"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "ngeansaí",
+          "gloss": "jumper / sweater",
+          "lemma": "geansaí",
+          "note": "Urú ('n-') on 'geansaí' after 'ar an'"
+        },
+        {
+          "ga": "olla",
+          "gloss": "of wool (woollen)",
+          "lemma": "olann",
+          "note": "Genitive singular of 'olann'"
+        },
+        {
+          "ga": "seo",
+          "gloss": "this",
+          "lemma": "seo",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-02",
+      "irish": "Tá an seaicéad sin ródhaor, níl dóthain airgid agam.",
+      "english": "That jacket is too expensive, I do not have enough money.",
+      "acceptedEnglish": [
+        "That jacket is too expensive, I don't have enough money.",
+        "That jacket's too dear, I don't have enough money."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "seaicéad",
+          "gloss": "jacket",
+          "lemma": "seaicéad"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin"
+        },
+        {
+          "ga": "ródhaor",
+          "gloss": "too expensive",
+          "lemma": "daor",
+          "note": "Prefix 'ró-' triggers séimhiú ('daor' -> 'ródhaor')",
+          "punctuation": ","
+        },
+        {
+          "ga": "níl",
+          "gloss": "is not",
+          "lemma": "bí"
+        },
+        {
+          "ga": "dóthain",
+          "gloss": "enough",
+          "lemma": "dóthain"
+        },
+        {
+          "ga": "airgid",
+          "gloss": "of money",
+          "lemma": "airgead",
+          "note": "Genitive singular of 'airgead' after 'dóthain'"
+        },
+        {
+          "ga": "agam",
+          "gloss": "at me",
+          "lemma": "ag",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-03",
+      "irish": "Fuair Clodagh lascaine maith sa siopa bróg.",
+      "english": "Clodagh got a good discount in the shoe shop.",
+      "acceptedEnglish": [
+        "Clodagh got a good discount in the shoe store."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "Fuair",
+          "gloss": "got",
+          "lemma": "faigh",
+          "note": "Independent past tense of irregular verb 'faigh'"
+        },
+        {
+          "ga": "Clodagh",
+          "gloss": "Clodagh",
+          "lemma": "Clodagh"
+        },
+        {
+          "ga": "lascaine",
+          "gloss": "a discount",
+          "lemma": "lascaine"
+        },
+        {
+          "ga": "maith",
+          "gloss": "good",
+          "lemma": "maith",
+          "note": "'lascaine' is masculine in Standard Irish"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "siopa",
+          "gloss": "shop",
+          "lemma": "siopa"
+        },
+        {
+          "ga": "bróg",
+          "gloss": "of shoes",
+          "lemma": "bróg",
+          "note": "Genitive plural of 'bróg'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-04",
+      "irish": "Ar íoc tú le cárta bainc nó le hairgead tirim?",
+      "english": "Did you pay by bank card or with cash?",
+      "acceptedEnglish": [
+        "Did you pay with a bank card or cash?",
+        "Did you pay by bank card or in cash?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ar",
+          "gloss": "did (question)",
+          "lemma": "ar"
+        },
+        {
+          "ga": "íoc",
+          "gloss": "paid",
+          "lemma": "íoc"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú"
+        },
+        {
+          "ga": "le",
+          "gloss": "with / by",
+          "lemma": "le"
+        },
+        {
+          "ga": "cárta",
+          "gloss": "a card",
+          "lemma": "cárta"
+        },
+        {
+          "ga": "bainc",
+          "gloss": "of a bank",
+          "lemma": "banc"
+        },
+        {
+          "ga": "nó",
+          "gloss": "or",
+          "lemma": "nó"
+        },
+        {
+          "ga": "le",
+          "gloss": "with",
+          "lemma": "le",
+          "note": "'le' prefixes 'h-' to vowel-initial nouns"
+        },
+        {
+          "ga": "hairgead",
+          "gloss": "money",
+          "lemma": "airgead"
+        },
+        {
+          "ga": "tirim",
+          "gloss": "dry (cash)",
+          "lemma": "tirim",
+          "note": "'airgead tirim' = cash (literally 'dry money')",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-05",
+      "irish": "An féidir liom na bróga seo a thriail orm?",
+      "english": "Can I try these shoes on?",
+      "acceptedEnglish": [
+        "May I try these shoes on?",
+        "Can I try on these shoes?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["copula", "prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "An féidir",
+          "gloss": "is it possible (can)",
+          "lemma": "féidir"
+        },
+        {
+          "ga": "liom",
+          "gloss": "with me",
+          "lemma": "le"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "bróga",
+          "gloss": "shoes",
+          "lemma": "bróg"
+        },
+        {
+          "ga": "seo",
+          "gloss": "these",
+          "lemma": "seo"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "thriail",
+          "gloss": "try",
+          "lemma": "triail",
+          "note": "Séimhiú on verbal noun 'triail' after direct-object particle 'a'"
+        },
+        {
+          "ga": "orm",
+          "gloss": "on me",
+          "lemma": "ar",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-06",
+      "irish": "Ní oireann an léine sin dom, tá sí róbheag.",
+      "english": "That shirt does not fit me, it is too small.",
+      "acceptedEnglish": [
+        "That shirt doesn't fit me, it's too small.",
+        "That shirt does not suit me, it is too small."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ní",
+          "gloss": "does not",
+          "lemma": "ní"
+        },
+        {
+          "ga": "oireann",
+          "gloss": "fits / suits",
+          "lemma": "oir"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "léine",
+          "gloss": "shirt",
+          "lemma": "léine"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin"
+        },
+        {
+          "ga": "dom",
+          "gloss": "to me",
+          "lemma": "do",
+          "punctuation": ","
+        },
+        {
+          "ga": "tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "sí",
+          "gloss": "it (she)",
+          "lemma": "sí",
+          "note": "Refers to feminine noun 'léine'"
+        },
+        {
+          "ga": "róbheag",
+          "gloss": "too small",
+          "lemma": "beag",
+          "note": "Séimhiú after prefix 'ró-'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-07",
+      "irish": "Thug an freastalaí an sóinseáil agus an admháil di.",
+      "english": "The server gave her the change and the receipt.",
+      "acceptedEnglish": [
+        "The assistant gave her the change and the receipt."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Thug",
+          "gloss": "gave",
+          "lemma": "tabhair"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "freastalaí",
+          "gloss": "server / assistant",
+          "lemma": "freastalaí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "sóinseáil",
+          "gloss": "change",
+          "lemma": "sóinseáil"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "admháil",
+          "gloss": "receipt",
+          "lemma": "admháil",
+          "note": "Feminine vowel-initial noun takes no 't-' after 'an'"
+        },
+        {
+          "ga": "di",
+          "gloss": "to her",
+          "lemma": "do",
+          "note": "Prepositional pronoun: do + sí",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-08",
+      "irish": "Bíonn margadh na bhfeirmeoirí ar siúl gach maidin Dé Sathairn.",
+      "english": "The farmers' market takes place every Saturday morning.",
+      "acceptedEnglish": [
+        "The farmers market is on every Saturday morning."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bíonn",
+          "gloss": "is (habitually)",
+          "lemma": "bí"
+        },
+        {
+          "ga": "margadh",
+          "gloss": "market",
+          "lemma": "margadh"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhfeirmeoirí",
+          "gloss": "farmers",
+          "lemma": "feirmeoir",
+          "note": "Urú ('bh-') on genitive plural 'feirmeoirí' after 'na'"
+        },
+        {
+          "ga": "ar siúl",
+          "gloss": "on / taking place",
+          "lemma": "siúl"
+        },
+        {
+          "ga": "gach",
+          "gloss": "every",
+          "lemma": "gach"
+        },
+        {
+          "ga": "maidin",
+          "gloss": "morning",
+          "lemma": "maidin"
+        },
+        {
+          "ga": "Dé Sathairn",
+          "gloss": "Saturday",
+          "lemma": "Satharn",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-09",
+      "irish": "Níor chaith Fionn mórán airgid i rith na seachtaine.",
+      "english": "Fionn did not spend much money during the week.",
+      "acceptedEnglish": [
+        "Fionn didn't spend much money during the week.",
+        "Fionn didn't spend a lot of money during the week."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Níor",
+          "gloss": "did not",
+          "lemma": "níor"
+        },
+        {
+          "ga": "chaith",
+          "gloss": "spent",
+          "lemma": "caith",
+          "note": "Séimhiú on regular past 'caith' after 'níor'"
+        },
+        {
+          "ga": "Fionn",
+          "gloss": "Fionn",
+          "lemma": "Fionn"
+        },
+        {
+          "ga": "mórán",
+          "gloss": "much",
+          "lemma": "mórán",
+          "note": "Quantity noun followed by the genitive case"
+        },
+        {
+          "ga": "airgid",
+          "gloss": "of money",
+          "lemma": "airgead"
+        },
+        {
+          "ga": "i rith",
+          "gloss": "during",
+          "lemma": "rith"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "seachtaine",
+          "gloss": "week",
+          "lemma": "seachtain",
+          "note": "Genitive singular of feminine 'seachtain'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-10",
+      "irish": "Coinním mo sparán i bpóca mo chóta i gcónaí.",
+      "english": "I always keep my wallet in my coat pocket.",
+      "acceptedEnglish": [
+        "I always keep my purse in my coat pocket."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Coinním",
+          "gloss": "I keep",
+          "lemma": "coinnigh"
+        },
+        {
+          "ga": "mo",
+          "gloss": "my",
+          "lemma": "mo"
+        },
+        {
+          "ga": "sparán",
+          "gloss": "wallet / purse",
+          "lemma": "sparán",
+          "note": "'sp-' cluster never lenites"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "bpóca",
+          "gloss": "pocket",
+          "lemma": "póca",
+          "note": "Urú ('b-') on 'póca' after 'i'"
+        },
+        {
+          "ga": "mo",
+          "gloss": "of my",
+          "lemma": "mo"
+        },
+        {
+          "ga": "chóta",
+          "gloss": "coat",
+          "lemma": "cóta",
+          "note": "Séimhiú on 'cóta' after 'mo'"
+        },
+        {
+          "ga": "i gcónaí",
+          "gloss": "always",
+          "lemma": "cónaí",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-11",
+      "irish": "Cheannaigh sí dhá bhuidéal bainne agus sé cinn d'úlla.",
+      "english": "She bought two bottles of milk and six apples.",
+      "acceptedEnglish": [],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cheannaigh",
+          "gloss": "bought",
+          "lemma": "ceannaigh"
+        },
+        {
+          "ga": "sí",
+          "gloss": "she",
+          "lemma": "sí"
+        },
+        {
+          "ga": "dhá",
+          "gloss": "two",
+          "lemma": "dhá"
+        },
+        {
+          "ga": "bhuidéal",
+          "gloss": "bottles",
+          "lemma": "buidéal",
+          "note": "Séimhiú on singular 'buidéal' after 'dhá'"
+        },
+        {
+          "ga": "bainne",
+          "gloss": "of milk",
+          "lemma": "bainne"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "sé",
+          "gloss": "six",
+          "lemma": "sé"
+        },
+        {
+          "ga": "cinn",
+          "gloss": "ones / items",
+          "lemma": "ceann",
+          "note": "Counting classifier 'cinn' (plural of 'ceann') used with 'de'"
+        },
+        {
+          "ga": "d'úlla",
+          "gloss": "of apples",
+          "lemma": "úll",
+          "note": "'de' elides to 'd'' before a vowel",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-12",
+      "irish": "Is fearr liom éadaí cadáis ná éadaí olann.",
+      "english": "I prefer cotton clothes to wool clothes.",
+      "acceptedEnglish": [
+        "I like cotton clothes better than wool clothes.",
+        "I prefer cotton clothing to woollen clothing."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["copula", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Is fearr",
+          "gloss": "prefer / is better",
+          "lemma": "maith"
+        },
+        {
+          "ga": "liom",
+          "gloss": "with me",
+          "lemma": "le"
+        },
+        {
+          "ga": "éadaí",
+          "gloss": "clothes",
+          "lemma": "éadach"
+        },
+        {
+          "ga": "cadáis",
+          "gloss": "of cotton",
+          "lemma": "cadás"
+        },
+        {
+          "ga": "ná",
+          "gloss": "than / to",
+          "lemma": "ná"
+        },
+        {
+          "ga": "éadaí",
+          "gloss": "clothes",
+          "lemma": "éadach"
+        },
+        {
+          "ga": "olann",
+          "gloss": "wool",
+          "lemma": "olann",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-13",
+      "irish": "Dúnann an t-ollmhargadh ag a deich a chlog gach oíche.",
+      "english": "The supermarket closes at ten o'clock every night.",
+      "acceptedEnglish": [],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Dúnann",
+          "gloss": "closes",
+          "lemma": "dún"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "t-ollmhargadh",
+          "gloss": "supermarket",
+          "lemma": "ollmhargadh",
+          "note": "Prefix 't-' on masculine vowel-initial 'ollmhargadh' after 'an'"
+        },
+        {
+          "ga": "ag",
+          "gloss": "at",
+          "lemma": "ag"
+        },
+        {
+          "ga": "a deich",
+          "gloss": "ten",
+          "lemma": "deich"
+        },
+        {
+          "ga": "a chlog",
+          "gloss": "o'clock",
+          "lemma": "clog"
+        },
+        {
+          "ga": "gach",
+          "gloss": "every",
+          "lemma": "gach"
+        },
+        {
+          "ga": "oíche",
+          "gloss": "night",
+          "lemma": "oíche",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "a2-shopping-and-money-p1",
+      "title": "Bronntanas Breithlae sa Mhargadh",
+      "format": "story",
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Chuaigh Clodagh go dtí margadh ceardaíochta maidin Dé Sathairn.",
+          "english": "Clodagh went to a craft market on Saturday morning.",
+          "tokens": [
+            {
+              "ga": "Chuaigh",
+              "gloss": "went",
+              "lemma": "téigh"
+            },
+            {
+              "ga": "Clodagh",
+              "gloss": "Clodagh",
+              "lemma": "Clodagh"
+            },
+            {
+              "ga": "go dtí",
+              "gloss": "to",
+              "lemma": "tí"
+            },
+            {
+              "ga": "margadh",
+              "gloss": "a market",
+              "lemma": "margadh"
+            },
+            {
+              "ga": "ceardaíochta",
+              "gloss": "of crafts",
+              "lemma": "ceardaíocht"
+            },
+            {
+              "ga": "maidin",
+              "gloss": "morning",
+              "lemma": "maidin"
+            },
+            {
+              "ga": "Dé Sathairn",
+              "gloss": "Saturday",
+              "lemma": "Satharn",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Bhí sí ag lorg bronntanais dá deartháir Dara.",
+          "english": "She was looking for a gift for her brother Dara.",
+          "tokens": [
+            {
+              "ga": "Bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "sí",
+              "gloss": "she",
+              "lemma": "sí"
+            },
+            {
+              "ga": "ag lorg",
+              "gloss": "looking for",
+              "lemma": "lorg",
+              "note": "Verbal noun 'ag lorg' governs the genitive case"
+            },
+            {
+              "ga": "bronntanais",
+              "gloss": "of a gift",
+              "lemma": "bronntanas",
+              "note": "Genitive singular of 'bronntanas'"
+            },
+            {
+              "ga": "dá",
+              "gloss": "for her",
+              "lemma": "do",
+              "note": "'do + feminine a' (no lenition on 'deartháir')"
+            },
+            {
+              "ga": "deartháir",
+              "gloss": "brother",
+              "lemma": "deartháir"
+            },
+            {
+              "ga": "Dara",
+              "gloss": "Dara",
+              "lemma": "Dara",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Chonaic sí scairf uaine álainn ar dtús, ach bhí caoga euro uirthi.",
+          "english": "She saw a lovely green scarf at first, but it cost fifty euros.",
+          "tokens": [
+            {
+              "ga": "Chonaic",
+              "gloss": "saw",
+              "lemma": "feic",
+              "note": "Independent past tense of irregular verb 'feic'"
+            },
+            {
+              "ga": "sí",
+              "gloss": "she",
+              "lemma": "sí"
+            },
+            {
+              "ga": "scairf",
+              "gloss": "a scarf",
+              "lemma": "scairf"
+            },
+            {
+              "ga": "uaine",
+              "gloss": "green",
+              "lemma": "uaine"
+            },
+            {
+              "ga": "álainn",
+              "gloss": "lovely",
+              "lemma": "álainn"
+            },
+            {
+              "ga": "ar dtús",
+              "gloss": "at first",
+              "lemma": "tús",
+              "punctuation": ","
+            },
+            {
+              "ga": "ach",
+              "gloss": "but",
+              "lemma": "ach"
+            },
+            {
+              "ga": "bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "caoga",
+              "gloss": "fifty",
+              "lemma": "caoga"
+            },
+            {
+              "ga": "euro",
+              "gloss": "euros",
+              "lemma": "euro"
+            },
+            {
+              "ga": "uirthi",
+              "gloss": "on it (costing)",
+              "lemma": "ar",
+              "note": "'ar + sí' referring to feminine noun 'scairf'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Ansin fuair sí sparán leathair donn ar tríocha euro ag stalla eile.",
+          "english": "Then she found a brown leather wallet for thirty euros at another stall.",
+          "tokens": [
+            {
+              "ga": "Ansin",
+              "gloss": "then",
+              "lemma": "ansin"
+            },
+            {
+              "ga": "fuair",
+              "gloss": "found / got",
+              "lemma": "faigh"
+            },
+            {
+              "ga": "sí",
+              "gloss": "she",
+              "lemma": "sí"
+            },
+            {
+              "ga": "sparán",
+              "gloss": "a wallet",
+              "lemma": "sparán"
+            },
+            {
+              "ga": "leathair",
+              "gloss": "of leather",
+              "lemma": "leathar"
+            },
+            {
+              "ga": "donn",
+              "gloss": "brown",
+              "lemma": "donn"
+            },
+            {
+              "ga": "ar",
+              "gloss": "for (price)",
+              "lemma": "ar"
+            },
+            {
+              "ga": "tríocha",
+              "gloss": "thirty",
+              "lemma": "tríocha"
+            },
+            {
+              "ga": "euro",
+              "gloss": "euros",
+              "lemma": "euro"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "stalla",
+              "gloss": "a stall",
+              "lemma": "stalla"
+            },
+            {
+              "ga": "eile",
+              "gloss": "another",
+              "lemma": "eile",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Ní raibh an meaisín cárta ag obair ag an stalla sin.",
+          "english": "The card machine was not working at that stall.",
+          "tokens": [
+            {
+              "ga": "Ní",
+              "gloss": "was not",
+              "lemma": "ní"
+            },
+            {
+              "ga": "raibh",
+              "gloss": "was",
+              "lemma": "bí",
+              "note": "Dependent past form of 'bí'"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "meaisín",
+              "gloss": "machine",
+              "lemma": "meaisín"
+            },
+            {
+              "ga": "cárta",
+              "gloss": "card",
+              "lemma": "cárta"
+            },
+            {
+              "ga": "ag obair",
+              "gloss": "working",
+              "lemma": "obair"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "stalla",
+              "gloss": "stall",
+              "lemma": "stalla"
+            },
+            {
+              "ga": "sin",
+              "gloss": "that",
+              "lemma": "sin",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Mar sin d'íoc Clodagh as an sparán le hairgead tirim.",
+          "english": "So Clodagh paid for the wallet with cash.",
+          "tokens": [
+            {
+              "ga": "Mar sin",
+              "gloss": "so / therefore",
+              "lemma": "sin"
+            },
+            {
+              "ga": "d'íoc",
+              "gloss": "paid",
+              "lemma": "íoc",
+              "note": "Prefix 'd'' on vowel-initial past verb ('íoc as X' = pay for X)"
+            },
+            {
+              "ga": "Clodagh",
+              "gloss": "Clodagh",
+              "lemma": "Clodagh"
+            },
+            {
+              "ga": "as",
+              "gloss": "for",
+              "lemma": "as"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "sparán",
+              "gloss": "wallet",
+              "lemma": "sparán"
+            },
+            {
+              "ga": "le",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "hairgead",
+              "gloss": "money",
+              "lemma": "airgead"
+            },
+            {
+              "ga": "tirim",
+              "gloss": "cash",
+              "lemma": "tirim",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "What gift did Clodagh buy for Dara?",
+          "promptLanguage": "en",
+          "options": [
+            "A green scarf",
+            "A pair of woollen gloves",
+            "A brown leather wallet",
+            "A silver watch"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "Clodagh found 'sparán leathair donn' (a brown leather wallet) for thirty euros and paid for it.",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Clodagh paid for the wallet using her bank card.",
+          "promptLanguage": "en",
+          "correctAnswer": "false",
+          "explanation": "The card machine was broken, so she paid in cash ('le hairgead tirim').",
+          "evidenceSentenceId": "s6"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence that explains why Clodagh could not pay by card.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s5"],
+          "explanation": "Sentence 5 states 'Ní raibh an meaisín cárta ag obair ag an stalla sin'."
+        }
+      ]
+    },
+    {
+      "id": "a2-shopping-and-money-p2",
+      "title": "Admháil an Tóstaera",
+      "format": "message",
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Eoin",
+          "irish": "A Fhionn, níl an tóstaer nua ag obair ar maidin!",
+          "english": "Fionn, the new toaster is not working this morning!",
+          "tokens": [
+            {
+              "ga": "A",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Fhionn",
+              "gloss": "Fionn",
+              "lemma": "Fionn",
+              "note": "Séimhiú on 'Fionn' after vocative 'A'",
+              "punctuation": ","
+            },
+            {
+              "ga": "níl",
+              "gloss": "is not",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "tóstaer",
+              "gloss": "toaster",
+              "lemma": "tóstaer"
+            },
+            {
+              "ga": "nua",
+              "gloss": "new",
+              "lemma": "nua"
+            },
+            {
+              "ga": "ag obair",
+              "gloss": "working",
+              "lemma": "obair"
+            },
+            {
+              "ga": "ar maidin",
+              "gloss": "this morning",
+              "lemma": "maidin",
+              "punctuation": "!"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Fionn",
+          "irish": "Dáiríre? Cheannaigh mé sa siopa leictreachais inné é.",
+          "english": "Really? I bought it in the electrical shop yesterday.",
+          "tokens": [
+            {
+              "ga": "Dáiríre",
+              "gloss": "really / seriously",
+              "lemma": "dáiríre",
+              "punctuation": "?"
+            },
+            {
+              "ga": "Cheannaigh",
+              "gloss": "bought",
+              "lemma": "ceannaigh"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "siopa",
+              "gloss": "shop",
+              "lemma": "siopa"
+            },
+            {
+              "ga": "leictreachais",
+              "gloss": "electrical",
+              "lemma": "leictreachas"
+            },
+            {
+              "ga": "inné",
+              "gloss": "yesterday",
+              "lemma": "inné"
+            },
+            {
+              "ga": "é",
+              "gloss": "it",
+              "lemma": "sé",
+              "note": "Object pronouns typically move to the end of the clause in Irish",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Eoin",
+          "irish": "Ar choinnigh tú an admháil ón siopa?",
+          "english": "Did you keep the receipt from the shop?",
+          "tokens": [
+            {
+              "ga": "Ar",
+              "gloss": "did (question)",
+              "lemma": "ar"
+            },
+            {
+              "ga": "choinnigh",
+              "gloss": "kept",
+              "lemma": "coinnigh",
+              "note": "Séimhiú after past interrogative 'Ar'"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "admháil",
+              "gloss": "receipt",
+              "lemma": "admháil"
+            },
+            {
+              "ga": "ón",
+              "gloss": "from the",
+              "lemma": "ó"
+            },
+            {
+              "ga": "siopa",
+              "gloss": "shop",
+              "lemma": "siopa",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Fionn",
+          "irish": "Choinnigh, d'fhág mé sa tarraiceán beag sa chistin í.",
+          "english": "Yes I did, I left it in the small drawer in the kitchen.",
+          "tokens": [
+            {
+              "ga": "Choinnigh",
+              "gloss": "kept (yes)",
+              "lemma": "coinnigh",
+              "punctuation": ","
+            },
+            {
+              "ga": "d'fhág",
+              "gloss": "left",
+              "lemma": "fág"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "tarraiceán",
+              "gloss": "drawer",
+              "lemma": "tarraiceán"
+            },
+            {
+              "ga": "beag",
+              "gloss": "small",
+              "lemma": "beag"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "chistin",
+              "gloss": "kitchen",
+              "lemma": "cistin"
+            },
+            {
+              "ga": "í",
+              "gloss": "it (her)",
+              "lemma": "sí",
+              "note": "Refers back to feminine noun 'admháil'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Fionn",
+          "irish": "Tabharfaidh mé ar ais é ag am lóin chun aisíocaíocht a fháil.",
+          "english": "I will bring it back at lunchtime to get a refund.",
+          "tokens": [
+            {
+              "ga": "Tabharfaidh",
+              "gloss": "will bring / give",
+              "lemma": "tabhair",
+              "note": "Future tense of irregular verb 'tabhair'"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "ar ais",
+              "gloss": "back",
+              "lemma": "ais"
+            },
+            {
+              "ga": "é",
+              "gloss": "it",
+              "lemma": "sé"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "am",
+              "gloss": "time",
+              "lemma": "am"
+            },
+            {
+              "ga": "lóin",
+              "gloss": "of lunch",
+              "lemma": "lón"
+            },
+            {
+              "ga": "chun",
+              "gloss": "in order to",
+              "lemma": "chun"
+            },
+            {
+              "ga": "aisíocaíocht",
+              "gloss": "a refund",
+              "lemma": "aisíocaíocht"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "fháil",
+              "gloss": "get",
+              "lemma": "faigh",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "Eoin",
+          "irish": "Go maith, beidh an bosca agus an admháil réidh agam duit.",
+          "english": "Good, I will have the box and the receipt ready for you.",
+          "tokens": [
+            {
+              "ga": "Go maith",
+              "gloss": "good",
+              "lemma": "maith",
+              "punctuation": ","
+            },
+            {
+              "ga": "beidh",
+              "gloss": "will be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bosca",
+              "gloss": "box",
+              "lemma": "bosca"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "admháil",
+              "gloss": "receipt",
+              "lemma": "admháil"
+            },
+            {
+              "ga": "réidh",
+              "gloss": "ready",
+              "lemma": "réidh"
+            },
+            {
+              "ga": "agam",
+              "gloss": "at me",
+              "lemma": "ag"
+            },
+            {
+              "ga": "duit",
+              "gloss": "for you",
+              "lemma": "do",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Where did Fionn leave the receipt?",
+          "promptLanguage": "en",
+          "options": [
+            "In his wallet",
+            "Inside the toaster box",
+            "In the small drawer in the kitchen",
+            "On the hall table"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "In sentence 4, Fionn says 'd'fhág mé sa tarraiceán beag sa chistin í'.",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "The toaster cost forty euros.",
+          "promptLanguage": "en",
+          "correctAnswer": "not-mentioned",
+          "explanation": "Neither Eoin nor Fionn mentions how much the toaster cost."
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence where Fionn says when he plans to return the toaster.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s5"],
+          "explanation": "In sentence 5, Fionn says he will bring it back at lunchtime ('ag am lóin') for a refund."
+        }
+      ]
+    }
+  ]
+}

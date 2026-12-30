@@ -1,0 +1,1775 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "b1-music-sport-and-culture",
+    "title": "Music, Sport & Culture",
+    "description": "Gaelic games, traditional music sessions, festivals, visual arts, and comparative/superlative adjectives.",
+    "difficulty": "B1",
+    "topic": "Music, Sport & Culture",
+    "topicSlug": "music-sport-and-culture",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "b1-music-sport-and-culture-01",
+      "irish": "Scóráil an captaen cúilín cinniúnach sna nóiméid dheireanacha.",
+      "english": "The captain scored a decisive point in the final minutes.",
+      "acceptedEnglish": [
+        "The captain scored a crucial point in the last minutes."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Scóráil",
+          "gloss": "scored",
+          "lemma": "scóráil"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "captaen",
+          "gloss": "captain",
+          "lemma": "captaen"
+        },
+        {
+          "ga": "cúilín",
+          "gloss": "a point (over the bar in GAA)",
+          "lemma": "cúilín",
+          "note": "In GAA sports, 'cúl' = goal (3 pts) and 'cúilín' = point (1 pt)"
+        },
+        {
+          "ga": "cinniúnach",
+          "gloss": "decisive / crucial",
+          "lemma": "cinniúnach"
+        },
+        {
+          "ga": "sna",
+          "gloss": "in the (plural)",
+          "lemma": "i"
+        },
+        {
+          "ga": "nóiméid",
+          "gloss": "minutes",
+          "lemma": "nóiméad"
+        },
+        {
+          "ga": "dheireanacha",
+          "gloss": "final / last",
+          "lemma": "deireanach",
+          "note": "Séimhiú on adjective after slender-ending plural 'nóiméid'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-sport-and-culture-02",
+      "irish": "Ba é sin an cluiche iománaíochta ba spreagúla den bhliain.",
+      "english": "That was the most exciting hurling match of the year.",
+      "acceptedEnglish": [
+        "That was the most exciting hurling game of the year."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["copula", "mutations"],
+      "tokens": [
+        {
+          "ga": "Ba",
+          "gloss": "was (copula)",
+          "lemma": "is"
+        },
+        {
+          "ga": "é",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "cluiche",
+          "gloss": "match / game",
+          "lemma": "cluiche"
+        },
+        {
+          "ga": "iománaíochta",
+          "gloss": "of hurling",
+          "lemma": "iománaíocht"
+        },
+        {
+          "ga": "ba",
+          "gloss": "most (past superlative)",
+          "lemma": "is",
+          "note": "Past superlative uses 'ba' instead of present 'is'"
+        },
+        {
+          "ga": "spreagúla",
+          "gloss": "exciting",
+          "lemma": "spreagúil"
+        },
+        {
+          "ga": "den",
+          "gloss": "of the",
+          "lemma": "de"
+        },
+        {
+          "ga": "bhliain",
+          "gloss": "year",
+          "lemma": "bliain",
+          "note": "Séimhiú after 'den'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-sport-and-culture-03",
+      "irish": "Seinneann Fionnuala an chláirseach níos binne ná aon cheoltóir eile.",
+      "english": "Fionnuala plays the harp more sweetly than any other musician.",
+      "acceptedEnglish": [
+        "Fionnuala plays the harp more melodiously than any other musician."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Seinneann",
+          "gloss": "plays (an instrument)",
+          "lemma": "seinn"
+        },
+        {
+          "ga": "Fionnuala",
+          "gloss": "Fionnuala",
+          "lemma": "Fionnuala"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "chláirseach",
+          "gloss": "harp",
+          "lemma": "cláirseach",
+          "note": "Séimhiú on feminine noun 'cláirseach' after 'an'"
+        },
+        {
+          "ga": "níos binne",
+          "gloss": "more sweetly",
+          "lemma": "binn",
+          "note": "Comparative form of 'binn' (sweet/melodious)"
+        },
+        {
+          "ga": "ná",
+          "gloss": "than",
+          "lemma": "ná"
+        },
+        {
+          "ga": "aon",
+          "gloss": "any",
+          "lemma": "aon"
+        },
+        {
+          "ga": "cheoltóir",
+          "gloss": "musician",
+          "lemma": "ceoltóir",
+          "note": "Séimhiú after 'aon'"
+        },
+        {
+          "ga": "eile",
+          "gloss": "other",
+          "lemma": "eile",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-sport-and-culture-04",
+      "irish": "Osclaíodh taispeántas grianghrafadóireachta nua i nGailearaí na Cathrach inné.",
+      "english": "A new photography exhibition was opened in the City Gallery yesterday.",
+      "acceptedEnglish": [
+        "A new photography exhibit opened in the City Gallery yesterday."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Osclaíodh",
+          "gloss": "was opened",
+          "lemma": "oscail",
+          "note": "Autonomous past tense of 'oscail'"
+        },
+        {
+          "ga": "taispeántas",
+          "gloss": "an exhibition",
+          "lemma": "taispeántas"
+        },
+        {
+          "ga": "grianghrafadóireachta",
+          "gloss": "of photography",
+          "lemma": "grianghrafadóireacht"
+        },
+        {
+          "ga": "nua",
+          "gloss": "new",
+          "lemma": "nua"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "nGailearaí",
+          "gloss": "Gallery",
+          "lemma": "gailearaí",
+          "note": "Urú ('n-') after 'i'"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "Cathrach",
+          "gloss": "City",
+          "lemma": "cathair"
+        },
+        {
+          "ga": "inné",
+          "gloss": "yesterday",
+          "lemma": "inné",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-sport-and-culture-05",
+      "irish": "Ní fhaca mé riamh imreoir chomh lúfar léi ar an bpáirc.",
+      "english": "I have never seen a player as agile as her on the pitch.",
+      "acceptedEnglish": [
+        "I never saw a player as agile as her on the field.",
+        "I have never seen a player as nimble as her on the pitch."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Ní",
+          "gloss": "not",
+          "lemma": "ní"
+        },
+        {
+          "ga": "fhaca",
+          "gloss": "saw / have seen",
+          "lemma": "feic"
+        },
+        {
+          "ga": "mé",
+          "gloss": "I",
+          "lemma": "mé"
+        },
+        {
+          "ga": "riamh",
+          "gloss": "ever / never",
+          "lemma": "riamh"
+        },
+        {
+          "ga": "imreoir",
+          "gloss": "a player",
+          "lemma": "imreoir"
+        },
+        {
+          "ga": "chomh",
+          "gloss": "as",
+          "lemma": "chomh",
+          "note": "Equative structure 'chomh [adj] le X' = as [adj] as X"
+        },
+        {
+          "ga": "lúfar",
+          "gloss": "agile / nimble",
+          "lemma": "lúfar"
+        },
+        {
+          "ga": "léi",
+          "gloss": "with her (as her)",
+          "lemma": "le"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bpáirc",
+          "gloss": "pitch / field",
+          "lemma": "páirc",
+          "note": "Urú ('b-') after 'ar an'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-sport-and-culture-06",
+      "irish": "Bhí an slua ag canadh le chéile ag deireadh na ceolchoirme.",
+      "english": "The crowd was singing together at the end of the concert.",
+      "acceptedEnglish": [
+        "The crowd were singing together at the end of the concert."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bhí",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "slua",
+          "gloss": "crowd",
+          "lemma": "slua"
+        },
+        {
+          "ga": "ag canadh",
+          "gloss": "singing",
+          "lemma": "can"
+        },
+        {
+          "ga": "le chéile",
+          "gloss": "together",
+          "lemma": "céile"
+        },
+        {
+          "ga": "ag",
+          "gloss": "at",
+          "lemma": "ag"
+        },
+        {
+          "ga": "deireadh",
+          "gloss": "end",
+          "lemma": "deireadh"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "ceolchoirme",
+          "gloss": "concert",
+          "lemma": "ceolchoirm",
+          "note": "Genitive singular of feminine noun 'ceolchoirm'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-sport-and-culture-07",
+      "irish": "Meallann an fhéile na mílte ceoltóir go hInis gach Lúnasa.",
+      "english": "The festival attracts thousands of musicians to Ennis every August.",
+      "acceptedEnglish": [
+        "The festival draws thousands of musicians to Ennis every August."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Meallann",
+          "gloss": "attracts",
+          "lemma": "meall"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "fhéile",
+          "gloss": "festival",
+          "lemma": "féile",
+          "note": "Séimhiú on feminine noun 'féile' after 'an'"
+        },
+        {
+          "ga": "na",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "mílte",
+          "gloss": "thousands",
+          "lemma": "míle"
+        },
+        {
+          "ga": "ceoltóir",
+          "gloss": "musicians",
+          "lemma": "ceoltóir",
+          "note": "Singular noun form follows 'na mílte'"
+        },
+        {
+          "ga": "go",
+          "gloss": "to",
+          "lemma": "go"
+        },
+        {
+          "ga": "hInis",
+          "gloss": "Ennis",
+          "lemma": "Inis"
+        },
+        {
+          "ga": "gach",
+          "gloss": "every",
+          "lemma": "gach"
+        },
+        {
+          "ga": "Lúnasa",
+          "gloss": "August",
+          "lemma": "Lúnasa",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-sport-and-culture-08",
+      "irish": "Bíonn traenáil peile againn faoi na tuilsoilse dhá oíche sa tseachtain.",
+      "english": "We have football training under the floodlights two nights a week.",
+      "acceptedEnglish": [
+        "We have football practice under the floodlights twice a week."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bíonn",
+          "gloss": "is (habitually)",
+          "lemma": "bí"
+        },
+        {
+          "ga": "traenáil",
+          "gloss": "training",
+          "lemma": "traenáil"
+        },
+        {
+          "ga": "peile",
+          "gloss": "of football",
+          "lemma": "peil"
+        },
+        {
+          "ga": "againn",
+          "gloss": "at us",
+          "lemma": "ag"
+        },
+        {
+          "ga": "faoi",
+          "gloss": "under",
+          "lemma": "faoi"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "tuilsoilse",
+          "gloss": "floodlights",
+          "lemma": "tuilsolas"
+        },
+        {
+          "ga": "dhá",
+          "gloss": "two",
+          "lemma": "dhá"
+        },
+        {
+          "ga": "oíche",
+          "gloss": "nights",
+          "lemma": "oíche"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the / per",
+          "lemma": "i"
+        },
+        {
+          "ga": "tseachtain",
+          "gloss": "week",
+          "lemma": "seachtain",
+          "note": "Prefix 't-' on feminine 's-' + vowel noun after 'sa'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-sport-and-culture-09",
+      "irish": "D'fhoghlaim sé na foinn sin ar an gconsairtín óna aintín.",
+      "english": "He learned those tunes on the concertina from his aunt.",
+      "acceptedEnglish": [
+        "He learnt those tunes on the concertina from his aunt."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "D'fhoghlaim",
+          "gloss": "learned",
+          "lemma": "foghlaim"
+        },
+        {
+          "ga": "sé",
+          "gloss": "he",
+          "lemma": "sé"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "foinn",
+          "gloss": "tunes / airs",
+          "lemma": "fonn"
+        },
+        {
+          "ga": "sin",
+          "gloss": "those",
+          "lemma": "sin"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "gconsairtín",
+          "gloss": "concertina",
+          "lemma": "consairtín",
+          "note": "Urú ('g-') on 'consairtín' after 'ar an'"
+        },
+        {
+          "ga": "óna",
+          "gloss": "from his",
+          "lemma": "ó",
+          "note": "'ó + masculine a' (vowel-initial 'aintín' takes no mutation)"
+        },
+        {
+          "ga": "aintín",
+          "gloss": "aunt",
+          "lemma": "aintín",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-sport-and-culture-10",
+      "irish": "Bhí an dráma stairiúil chomh corraitheach sin gur bhain sé deora as an lucht féachana.",
+      "english": "The historical play was so moving that it brought tears from the audience.",
+      "acceptedEnglish": [
+        "The historical drama was so moving that it brought tears to the audience."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Bhí",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "dráma",
+          "gloss": "play / drama",
+          "lemma": "dráma"
+        },
+        {
+          "ga": "stairiúil",
+          "gloss": "historical",
+          "lemma": "stairiúil"
+        },
+        {
+          "ga": "chomh",
+          "gloss": "so",
+          "lemma": "chomh"
+        },
+        {
+          "ga": "corraitheach",
+          "gloss": "moving / stirring",
+          "lemma": "corraitheach"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin"
+        },
+        {
+          "ga": "gur",
+          "gloss": "that (result)",
+          "lemma": "gur"
+        },
+        {
+          "ga": "bhain",
+          "gloss": "drew / extracted",
+          "lemma": "bain"
+        },
+        {
+          "ga": "sé",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "deora",
+          "gloss": "tears",
+          "lemma": "deoir"
+        },
+        {
+          "ga": "as",
+          "gloss": "out of / from",
+          "lemma": "as"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "lucht féachana",
+          "gloss": "audience",
+          "lemma": "lucht",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-sport-and-culture-11",
+      "irish": "Díoladh gach ticéad don chluiche ceannais i gceann uair an chloig.",
+      "english": "Every ticket for the final was sold within an hour.",
+      "acceptedEnglish": [
+        "All tickets for the final sold out in an hour."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Díoladh",
+          "gloss": "was sold",
+          "lemma": "díol",
+          "note": "Autonomous past tense of 'díol'"
+        },
+        {
+          "ga": "gach",
+          "gloss": "every",
+          "lemma": "gach"
+        },
+        {
+          "ga": "ticéad",
+          "gloss": "ticket",
+          "lemma": "ticéad"
+        },
+        {
+          "ga": "don",
+          "gloss": "for the",
+          "lemma": "do"
+        },
+        {
+          "ga": "chluiche",
+          "gloss": "match",
+          "lemma": "cluiche",
+          "note": "Séimhiú after 'don'"
+        },
+        {
+          "ga": "ceannais",
+          "gloss": "final / championship",
+          "lemma": "ceannas"
+        },
+        {
+          "ga": "i gceann",
+          "gloss": "within",
+          "lemma": "ceann"
+        },
+        {
+          "ga": "uair",
+          "gloss": "an hour",
+          "lemma": "uair"
+        },
+        {
+          "ga": "an chloig",
+          "gloss": "of the clock",
+          "lemma": "clog",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-sport-and-culture-12",
+      "irish": "Is mó suim atá aige sa rince Gaelach ná sa sacar.",
+      "english": "He has more interest in Irish dancing than in soccer.",
+      "acceptedEnglish": [
+        "He is more interested in Irish dance than in soccer."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["copula", "prepositional-pronouns"],
+      "tokens": [
+        {
+          "ga": "Is mó",
+          "gloss": "is greater / more",
+          "lemma": "mór",
+          "note": "Comparative copula 'Is mó X atá ag Y ná Z'"
+        },
+        {
+          "ga": "suim",
+          "gloss": "interest",
+          "lemma": "suim"
+        },
+        {
+          "ga": "atá",
+          "gloss": "that is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "aige",
+          "gloss": "at him",
+          "lemma": "ag"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "rince",
+          "gloss": "dancing",
+          "lemma": "rince"
+        },
+        {
+          "ga": "Gaelach",
+          "gloss": "Irish / Gaelic",
+          "lemma": "Gaelach"
+        },
+        {
+          "ga": "ná",
+          "gloss": "than",
+          "lemma": "ná"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "sacar",
+          "gloss": "soccer",
+          "lemma": "sacar",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "b1-music-sport-and-culture-p1",
+      "title": "Fleadh Cheoil ar Shráideanna na hInse",
+      "format": "article",
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Bíonn atmaisféar faoi leith le brath in Inis le linn Fhleadh Cheoil na hÉireann.",
+          "english": "A special atmosphere can be felt in Ennis during Fleadh Cheoil na hÉireann.",
+          "tokens": [
+            {
+              "ga": "Bíonn",
+              "gloss": "is (habitually)",
+              "lemma": "bí"
+            },
+            {
+              "ga": "atmaisféar",
+              "gloss": "atmosphere",
+              "lemma": "atmaisféar"
+            },
+            {
+              "ga": "faoi leith",
+              "gloss": "special / particular",
+              "lemma": "leith"
+            },
+            {
+              "ga": "le brath",
+              "gloss": "to be felt",
+              "lemma": "braith"
+            },
+            {
+              "ga": "in",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "Inis",
+              "gloss": "Ennis",
+              "lemma": "Inis"
+            },
+            {
+              "ga": "le linn",
+              "gloss": "during",
+              "lemma": "linn"
+            },
+            {
+              "ga": "Fhleadh",
+              "gloss": "Festival",
+              "lemma": "fleadh"
+            },
+            {
+              "ga": "Cheoil",
+              "gloss": "of Music",
+              "lemma": "ceol"
+            },
+            {
+              "ga": "na",
+              "gloss": "of",
+              "lemma": "an"
+            },
+            {
+              "ga": "hÉireann",
+              "gloss": "Ireland",
+              "lemma": "Éire",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Tagann ceoltóirí ó gach cearn den domhan chun páirt a ghlacadh sna comórtais.",
+          "english": "Musicians come from every corner of the world to take part in the competitions.",
+          "tokens": [
+            {
+              "ga": "Tagann",
+              "gloss": "come",
+              "lemma": "tar"
+            },
+            {
+              "ga": "ceoltóirí",
+              "gloss": "musicians",
+              "lemma": "ceoltóir"
+            },
+            {
+              "ga": "ó",
+              "gloss": "from",
+              "lemma": "ó"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "cearn",
+              "gloss": "corner / quarter",
+              "lemma": "cearn"
+            },
+            {
+              "ga": "den",
+              "gloss": "of the",
+              "lemma": "de"
+            },
+            {
+              "ga": "domhan",
+              "gloss": "world",
+              "lemma": "domhan"
+            },
+            {
+              "ga": "chun",
+              "gloss": "to",
+              "lemma": "chun"
+            },
+            {
+              "ga": "páirt",
+              "gloss": "part",
+              "lemma": "páirt"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "ghlacadh",
+              "gloss": "take",
+              "lemma": "glac"
+            },
+            {
+              "ga": "sna",
+              "gloss": "in the (plural)",
+              "lemma": "i"
+            },
+            {
+              "ga": "comórtais",
+              "gloss": "competitions",
+              "lemma": "comórtas",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Bíonn ceol binn na bpíob uilleann agus na bhfidlí le cloisteáil ar gach cúinne sráide.",
+          "english": "The sweet music of uilleann pipes and fiddles can be heard on every street corner.",
+          "tokens": [
+            {
+              "ga": "Bíonn",
+              "gloss": "is (habitually)",
+              "lemma": "bí"
+            },
+            {
+              "ga": "ceol",
+              "gloss": "music",
+              "lemma": "ceol"
+            },
+            {
+              "ga": "binn",
+              "gloss": "sweet",
+              "lemma": "binn"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "bpíob",
+              "gloss": "pipes",
+              "lemma": "píob",
+              "note": "Urú ('b-') on genitive plural 'píob' after 'na'"
+            },
+            {
+              "ga": "uilleann",
+              "gloss": "uilleann (of elbow)",
+              "lemma": "uillinn"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "bhfidlí",
+              "gloss": "fiddles",
+              "lemma": "fidil",
+              "note": "Urú ('bh-') on genitive plural 'fidlí' after 'na'"
+            },
+            {
+              "ga": "le cloisteáil",
+              "gloss": "to be heard",
+              "lemma": "clois"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "cúinne",
+              "gloss": "corner",
+              "lemma": "cúinne"
+            },
+            {
+              "ga": "sráide",
+              "gloss": "of street",
+              "lemma": "sráid",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Foghlaimíonn ceoltóirí óga poirt nua ó na máistrí gan aon leabhar ceoil os a gcomhair.",
+          "english": "Young musicians learn new jigs from the masters without any music book in front of them.",
+          "tokens": [
+            {
+              "ga": "Foghlaimíonn",
+              "gloss": "learn",
+              "lemma": "foghlaim"
+            },
+            {
+              "ga": "ceoltóirí",
+              "gloss": "musicians",
+              "lemma": "ceoltóir"
+            },
+            {
+              "ga": "óga",
+              "gloss": "young",
+              "lemma": "óg"
+            },
+            {
+              "ga": "poirt",
+              "gloss": "jigs / tunes",
+              "lemma": "port"
+            },
+            {
+              "ga": "nua",
+              "gloss": "new",
+              "lemma": "nua"
+            },
+            {
+              "ga": "ó",
+              "gloss": "from",
+              "lemma": "ó"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "máistrí",
+              "gloss": "masters",
+              "lemma": "máistir"
+            },
+            {
+              "ga": "gan",
+              "gloss": "without",
+              "lemma": "gan"
+            },
+            {
+              "ga": "aon",
+              "gloss": "any",
+              "lemma": "aon"
+            },
+            {
+              "ga": "leabhar",
+              "gloss": "book",
+              "lemma": "leabhar"
+            },
+            {
+              "ga": "ceoil",
+              "gloss": "of music",
+              "lemma": "ceol"
+            },
+            {
+              "ga": "os",
+              "gloss": "in front",
+              "lemma": "os"
+            },
+            {
+              "ga": "a",
+              "gloss": "of their",
+              "lemma": "a"
+            },
+            {
+              "ga": "gcomhair",
+              "gloss": "presence ('os a gcomhair' = in front of them)",
+              "lemma": "comhair",
+              "note": "Urú ('g-') after plural possessive 'a'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Cuirtear gach óstán sa bhaile in áirithe míonna fada roimh thús na féile.",
+          "english": "Every hotel in town is booked long months before the start of the festival.",
+          "tokens": [
+            {
+              "ga": "Cuirtear",
+              "gloss": "is put (booked)",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "óstán",
+              "gloss": "hotel",
+              "lemma": "óstán"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "bhaile",
+              "gloss": "town",
+              "lemma": "baile"
+            },
+            {
+              "ga": "in áirithe",
+              "gloss": "reserved / booked",
+              "lemma": "áirithe"
+            },
+            {
+              "ga": "míonna",
+              "gloss": "months",
+              "lemma": "mí"
+            },
+            {
+              "ga": "fada",
+              "gloss": "long",
+              "lemma": "fada"
+            },
+            {
+              "ga": "roimh",
+              "gloss": "before",
+              "lemma": "roimh"
+            },
+            {
+              "ga": "thús",
+              "gloss": "start",
+              "lemma": "tús",
+              "note": "Séimhiú after 'roimh'"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "féile",
+              "gloss": "festival",
+              "lemma": "féile",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Is iontach an treisiú a thugann an tseachtain sin do gheilleagar an chontae.",
+          "english": "That week gives a wonderful boost to the county's economy.",
+          "tokens": [
+            {
+              "ga": "Is",
+              "gloss": "is (copula)",
+              "lemma": "is"
+            },
+            {
+              "ga": "iontach",
+              "gloss": "wonderful",
+              "lemma": "iontach"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "treisiú",
+              "gloss": "boost / strengthening",
+              "lemma": "treisigh"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "thugann",
+              "gloss": "gives",
+              "lemma": "tabhair"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "tseachtain",
+              "gloss": "week",
+              "lemma": "seachtain",
+              "note": "Prefix 't-' on feminine 's-' + vowel noun after 'an'"
+            },
+            {
+              "ga": "sin",
+              "gloss": "that",
+              "lemma": "sin"
+            },
+            {
+              "ga": "do",
+              "gloss": "to",
+              "lemma": "do"
+            },
+            {
+              "ga": "gheilleagar",
+              "gloss": "economy",
+              "lemma": "geilleagar",
+              "note": "Séimhiú after 'do'"
+            },
+            {
+              "ga": "an",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "chontae",
+              "gloss": "county",
+              "lemma": "contae",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Conas a fhoghlaimíonn na ceoltóirí óga poirt nua ag an bhféile?",
+          "promptLanguage": "ga",
+          "options": [
+            "As leabhair mhóra cheoil amháin",
+            "Ar chúrsaí idirlín sa leabharlann",
+            "Ó na máistrí gan leabhar ceoil os a gcomhair",
+            "Ní cheadaítear do dhaoine óga seinm"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "Deir abairt 4 go bhfoghlaimíonn siad poirt nua 'ó na máistrí gan aon leabhar ceoil os a gcomhair'.",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Bíonn sé furasta seomra óstáin a fháil in Inis an lá roimh an bhféile.",
+          "promptLanguage": "ga",
+          "correctAnswer": "false",
+          "explanation": "Deir abairt 5 go gcuirtear gach óstán in áirithe 'míonna fada roimh thús na féile'.",
+          "evidenceSentenceId": "s5"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a luann an tairbhe a dhéanann an fhéile do ghnólachtaí an chontae.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s6"],
+          "explanation": "Míníonn abairt 6 go dtugann an tseachtain treisiú iontach do gheilleagar an chontae."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-sport-and-culture-p2",
+      "title": "Cluiche Ceannais na Camógaíochta",
+      "format": "message",
+      "dialect": "standard",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Gearóid",
+          "irish": "A Laoise, an bhfaca tú cluiche ceannais na camógaíochta i gCill Chainnigh tráthnóna?",
+          "english": "Laoise, did you see the camogie final in Kilkenny this afternoon?",
+          "tokens": [
+            {
+              "ga": "A",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Laoise",
+              "gloss": "Laoise",
+              "lemma": "Laoise",
+              "punctuation": ","
+            },
+            {
+              "ga": "an",
+              "gloss": "did (question)",
+              "lemma": "an",
+              "note": "Irregular past 'faca' uses 'an' + urú ('an bhfaca')"
+            },
+            {
+              "ga": "bhfaca",
+              "gloss": "saw",
+              "lemma": "feic"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "cluiche",
+              "gloss": "match",
+              "lemma": "cluiche"
+            },
+            {
+              "ga": "ceannais",
+              "gloss": "final",
+              "lemma": "ceannas"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "camógaíochta",
+              "gloss": "camogie",
+              "lemma": "camógaíocht"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "gCill Chainnigh",
+              "gloss": "Kilkenny",
+              "lemma": "cill"
+            },
+            {
+              "ga": "tráthnóna",
+              "gloss": "this afternoon",
+              "lemma": "tráthnóna",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Laoise",
+          "irish": "Chonaic, bhí mé ar an ardán le mo dheirfiúr cé go raibh an fhéar sleamhain tar éis na báistí.",
+          "english": "Yes I did, I was in the stand with my sister even though the grass was slippery after the rain.",
+          "tokens": [
+            {
+              "ga": "Chonaic",
+              "gloss": "saw (yes)",
+              "lemma": "feic",
+              "punctuation": ","
+            },
+            {
+              "ga": "bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on / in",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "ardán",
+              "gloss": "stand / terrace",
+              "lemma": "ardán"
+            },
+            {
+              "ga": "le",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "mo",
+              "gloss": "my",
+              "lemma": "mo"
+            },
+            {
+              "ga": "dheirfiúr",
+              "gloss": "sister",
+              "lemma": "deirfiúr"
+            },
+            {
+              "ga": "cé go",
+              "gloss": "although / even though",
+              "lemma": "cé"
+            },
+            {
+              "ga": "raibh",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "féar",
+              "gloss": "grass",
+              "lemma": "féar"
+            },
+            {
+              "ga": "sleamhain",
+              "gloss": "slippery",
+              "lemma": "sleamhain"
+            },
+            {
+              "ga": "tar éis",
+              "gloss": "after",
+              "lemma": "éis"
+            },
+            {
+              "ga": "na",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "báistí",
+              "gloss": "rain",
+              "lemma": "báisteach",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Gearóid",
+          "irish": "Bhí an dá fhoireann ar comhscór ag deireadh na ngnáthnóiméad!",
+          "english": "The two teams were level at the end of normal time!",
+          "tokens": [
+            {
+              "ga": "Bhí",
+              "gloss": "were",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "dá",
+              "gloss": "two",
+              "lemma": "dhá",
+              "note": "'dhá' loses lenition ('dá') immediately after definite article 'an'"
+            },
+            {
+              "ga": "fhoireann",
+              "gloss": "teams",
+              "lemma": "foireann",
+              "note": "Séimhiú after 'an dá'"
+            },
+            {
+              "ga": "ar comhscór",
+              "gloss": "level / tied",
+              "lemma": "scór"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "deireadh",
+              "gloss": "end",
+              "lemma": "deireadh"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "ngnáthnóiméad",
+              "gloss": "normal minutes",
+              "lemma": "nóiméad",
+              "note": "Urú ('n-') on genitive plural after 'na'",
+              "punctuation": "!"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Laoise",
+          "irish": "Ansin d'imir ár gcúl báire go seoigh nuair a shábháil sí cic éirice san am breise.",
+          "english": "Then our goalkeeper played brilliantly when she saved a penalty in extra time.",
+          "tokens": [
+            {
+              "ga": "Ansin",
+              "gloss": "then",
+              "lemma": "ansin"
+            },
+            {
+              "ga": "d'imir",
+              "gloss": "played",
+              "lemma": "imir"
+            },
+            {
+              "ga": "ár",
+              "gloss": "our",
+              "lemma": "ár"
+            },
+            {
+              "ga": "gcúl báire",
+              "gloss": "goalkeeper",
+              "lemma": "cúl",
+              "note": "Urú ('g-') after 'ár'"
+            },
+            {
+              "ga": "go seoigh",
+              "gloss": "brilliantly / wonderfully",
+              "lemma": "seoidh"
+            },
+            {
+              "ga": "nuair",
+              "gloss": "when",
+              "lemma": "nuair"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "shábháil",
+              "gloss": "saved",
+              "lemma": "sábháil"
+            },
+            {
+              "ga": "sí",
+              "gloss": "she",
+              "lemma": "sí"
+            },
+            {
+              "ga": "cic éirice",
+              "gloss": "a penalty shot",
+              "lemma": "cic"
+            },
+            {
+              "ga": "san",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "am",
+              "gloss": "time",
+              "lemma": "am"
+            },
+            {
+              "ga": "breise",
+              "gloss": "extra",
+              "lemma": "breis",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Gearóid",
+          "irish": "Bhuaigh siad le dhá chúilín sa deireadh, tuillte go maith acu!",
+          "english": "They won by two points in the end, well deserved by them!",
+          "tokens": [
+            {
+              "ga": "Bhuaigh",
+              "gloss": "won",
+              "lemma": "buaigh"
+            },
+            {
+              "ga": "siad",
+              "gloss": "they",
+              "lemma": "siad"
+            },
+            {
+              "ga": "le",
+              "gloss": "by / with",
+              "lemma": "le"
+            },
+            {
+              "ga": "dhá",
+              "gloss": "two",
+              "lemma": "dhá"
+            },
+            {
+              "ga": "chúilín",
+              "gloss": "points",
+              "lemma": "cúilín"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "deireadh",
+              "gloss": "end",
+              "lemma": "deireadh",
+              "punctuation": ","
+            },
+            {
+              "ga": "tuillte",
+              "gloss": "deserved / earned",
+              "lemma": "tuill"
+            },
+            {
+              "ga": "go maith",
+              "gloss": "well",
+              "lemma": "maith"
+            },
+            {
+              "ga": "acu",
+              "gloss": "by them",
+              "lemma": "ag",
+              "punctuation": "!"
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "Laoise",
+          "irish": "Beidh seisiún ceoil mór sa chlubtheach anocht chun an bua a cheiliúradh.",
+          "english": "There will be a big music session in the clubhouse tonight to celebrate the victory.",
+          "tokens": [
+            {
+              "ga": "Beidh",
+              "gloss": "there will be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "seisiún",
+              "gloss": "a session",
+              "lemma": "seisiún"
+            },
+            {
+              "ga": "ceoil",
+              "gloss": "of music",
+              "lemma": "ceol"
+            },
+            {
+              "ga": "mór",
+              "gloss": "big",
+              "lemma": "mór"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "chlubtheach",
+              "gloss": "clubhouse",
+              "lemma": "clubtheach"
+            },
+            {
+              "ga": "anocht",
+              "gloss": "tonight",
+              "lemma": "anocht"
+            },
+            {
+              "ga": "chun",
+              "gloss": "to",
+              "lemma": "chun"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bua",
+              "gloss": "victory",
+              "lemma": "bua"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "cheiliúradh",
+              "gloss": "celebrate",
+              "lemma": "ceiliúir",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Cad a rinne an cúl báire san am breise?",
+          "promptLanguage": "ga",
+          "options": [
+            "Ghortaigh sí a glúin",
+            "Scóráil sí trí chúl",
+            "Shábháil sí cic éirice",
+            "Fuair sí cárta dearg"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "Deir Laoise in abairt 4 gur shábháil an cúl báire cic éirice san am breise.",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Bhí níos mó ná deich míle duine ag féachaint ar an gcluiche.",
+          "promptLanguage": "ga",
+          "correctAnswer": "not-mentioned",
+          "explanation": "Ní luaitear líon an lucht féachana sna teachtaireachtaí."
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a insíonn cá mbeidh an ceiliúradh ar siúl anocht.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s6"],
+          "explanation": "Deir abairt 6 go mbeidh seisiún ceoil mór sa chlubtheach anocht."
+        }
+      ]
+    }
+  ]
+}

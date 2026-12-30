@@ -1,0 +1,1372 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "a1-family-and-home",
+    "title": "Family & Home",
+    "description": "Family members, rooms in the house, pets, possessive adjectives (mo, do, a, ár), and home life.",
+    "difficulty": "A1",
+    "topic": "Family & Home",
+    "topicSlug": "family-and-home",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "a1-family-and-home-01",
+      "irish": "Tá ár dteach in aice leis an abhainn.",
+      "english": "Our house is beside the river.",
+      "acceptedEnglish": [
+        "Our house is next to the river.",
+        "Our home is beside the river."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "ár",
+          "gloss": "our",
+          "lemma": "ár",
+          "note": "Possessive 'ár' (our) triggers urú"
+        },
+        {
+          "ga": "dteach",
+          "gloss": "house",
+          "lemma": "teach",
+          "note": "Urú ('d-') on 'teach' after 'ár'"
+        },
+        {
+          "ga": "in aice leis",
+          "gloss": "beside / next to",
+          "lemma": "aice"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "abhainn",
+          "gloss": "river",
+          "lemma": "abhainn",
+          "note": "Feminine vowel-initial noun does not take 't-' after 'an'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-02",
+      "irish": "Is innealtóir é m'uncail i Sligeach.",
+      "english": "My uncle is an engineer in Sligo.",
+      "acceptedEnglish": [],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["copula", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Is",
+          "gloss": "is (copula)",
+          "lemma": "is"
+        },
+        {
+          "ga": "innealtóir",
+          "gloss": "an engineer",
+          "lemma": "innealtóir"
+        },
+        {
+          "ga": "é",
+          "gloss": "he",
+          "lemma": "sé",
+          "note": "Subpredicate pronoun required before definite subject 'm'uncail'"
+        },
+        {
+          "ga": "m'uncail",
+          "gloss": "my uncle",
+          "lemma": "uncail",
+          "note": "'mo' elides to 'm'' before a vowel"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "Sligeach",
+          "gloss": "Sligo",
+          "lemma": "Sligeach",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-03",
+      "irish": "Tá dhá chat agus madra mór acu.",
+      "english": "They have two cats and a big dog.",
+      "acceptedEnglish": [
+        "They've two cats and a big dog.",
+        "They have got two cats and a big dog."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "are",
+          "lemma": "bí"
+        },
+        {
+          "ga": "dhá",
+          "gloss": "two",
+          "lemma": "dhá",
+          "note": "'dhá' takes a singular noun and triggers séimhiú"
+        },
+        {
+          "ga": "chat",
+          "gloss": "cats",
+          "lemma": "cat",
+          "note": "Séimhiú on singular 'cat' after 'dhá'"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "madra",
+          "gloss": "a dog",
+          "lemma": "madra"
+        },
+        {
+          "ga": "mór",
+          "gloss": "big",
+          "lemma": "mór"
+        },
+        {
+          "ga": "acu",
+          "gloss": "at them (they have)",
+          "lemma": "ag",
+          "note": "Prepositional pronoun: ag + siad",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-04",
+      "irish": "Cá bhfuil do chóta gorm?",
+      "english": "Where is your blue coat?",
+      "acceptedEnglish": [
+        "Where's your blue coat?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cá",
+          "gloss": "where",
+          "lemma": "cá"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "do",
+          "gloss": "your",
+          "lemma": "do",
+          "note": "Possessive 'do' triggers séimhiú"
+        },
+        {
+          "ga": "chóta",
+          "gloss": "coat",
+          "lemma": "cóta",
+          "note": "Séimhiú on 'cóta' after 'do'"
+        },
+        {
+          "ga": "gorm",
+          "gloss": "blue",
+          "lemma": "gorm",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-05",
+      "irish": "Tá a hathair ag obair sa ghairdín.",
+      "english": "Her father is working in the garden.",
+      "acceptedEnglish": [
+        "Her dad is working in the garden."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "a",
+          "gloss": "her",
+          "lemma": "a",
+          "note": "Feminine possessive 'a' (her) prefixes 'h-' to a vowel"
+        },
+        {
+          "ga": "hathair",
+          "gloss": "father",
+          "lemma": "athair",
+          "note": "Prefix 'h-' on 'athair' shows 'a' means 'her' (compare 'a athair' = his father)"
+        },
+        {
+          "ga": "ag obair",
+          "gloss": "working",
+          "lemma": "obair"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "ghairdín",
+          "gloss": "garden",
+          "lemma": "gairdín",
+          "note": "Séimhiú on 'gairdín' after 'sa'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-06",
+      "irish": "Níl aon teilifís sa seomra leapa.",
+      "english": "There is no television in the bedroom.",
+      "acceptedEnglish": [
+        "There isn't any television in the bedroom.",
+        "There is no TV in the bedroom.",
+        "There isn't a TV in the bedroom."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "Níl",
+          "gloss": "there is not",
+          "lemma": "bí"
+        },
+        {
+          "ga": "aon",
+          "gloss": "any",
+          "lemma": "aon"
+        },
+        {
+          "ga": "teilifís",
+          "gloss": "television",
+          "lemma": "teilifís",
+          "note": "Nouns starting with 't-' do not lenite after 'aon'"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "seomra",
+          "gloss": "room",
+          "lemma": "seomra",
+          "note": "Masculine 's-' noun does not take 't-' after 'sa'"
+        },
+        {
+          "ga": "leapa",
+          "gloss": "of a bed (bedroom)",
+          "lemma": "leaba",
+          "note": "Genitive singular of 'leaba'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-07",
+      "irish": "An bhfuil deirfiúracha nó deartháireacha agat?",
+      "english": "Do you have sisters or brothers?",
+      "acceptedEnglish": [
+        "Have you any sisters or brothers?",
+        "Do you have any sisters or brothers?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "An",
+          "gloss": "(question)",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "are",
+          "lemma": "bí"
+        },
+        {
+          "ga": "deirfiúracha",
+          "gloss": "sisters",
+          "lemma": "deirfiúr"
+        },
+        {
+          "ga": "nó",
+          "gloss": "or",
+          "lemma": "nó"
+        },
+        {
+          "ga": "deartháireacha",
+          "gloss": "brothers",
+          "lemma": "deartháir"
+        },
+        {
+          "ga": "agat",
+          "gloss": "at you (do you have)",
+          "lemma": "ag",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-08",
+      "irish": "Codlaíonn an leanbh go ciúin ina chliabhán.",
+      "english": "The baby sleeps quietly in his cot.",
+      "acceptedEnglish": [
+        "The baby sleeps quietly in his crib.",
+        "The child sleeps quietly in his cradle."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Codlaíonn",
+          "gloss": "sleeps",
+          "lemma": "codail"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "leanbh",
+          "gloss": "baby / child",
+          "lemma": "leanbh"
+        },
+        {
+          "ga": "go ciúin",
+          "gloss": "quietly",
+          "lemma": "ciúin",
+          "note": "Particle 'go' turns adjective 'ciúin' into an adverb"
+        },
+        {
+          "ga": "ina",
+          "gloss": "in his",
+          "lemma": "i"
+        },
+        {
+          "ga": "chliabhán",
+          "gloss": "cot / cradle",
+          "lemma": "cliabhán",
+          "note": "Séimhiú on 'cliabhán' after masculine 'ina'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-09",
+      "irish": "Tá árasán geal aici i lár an bhaile.",
+      "english": "She has a bright apartment in the town centre.",
+      "acceptedEnglish": [
+        "She has a bright flat in the town centre.",
+        "She has a bright apartment in the center of town.",
+        "She has a bright flat in the center of town."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "árasán",
+          "gloss": "an apartment / flat",
+          "lemma": "árasán"
+        },
+        {
+          "ga": "geal",
+          "gloss": "bright",
+          "lemma": "geal"
+        },
+        {
+          "ga": "aici",
+          "gloss": "at her (she has)",
+          "lemma": "ag",
+          "note": "Prepositional pronoun: ag + sí"
+        },
+        {
+          "ga": "i lár",
+          "gloss": "in the middle / centre of",
+          "lemma": "lár"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhaile",
+          "gloss": "town",
+          "lemma": "baile",
+          "note": "Masculine genitive singular takes séimhiú after 'an'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-10",
+      "irish": "Glanann Oisín an chistin gach tráthnóna.",
+      "english": "Oisín cleans the kitchen every evening.",
+      "acceptedEnglish": [
+        "Oisin cleans the kitchen every evening.",
+        "Oisín cleans the kitchen every afternoon."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Glanann",
+          "gloss": "cleans",
+          "lemma": "glan"
+        },
+        {
+          "ga": "Oisín",
+          "gloss": "Oisín",
+          "lemma": "Oisín"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "chistin",
+          "gloss": "kitchen",
+          "lemma": "cistin",
+          "note": "Séimhiú on feminine noun 'cistin' after 'an'"
+        },
+        {
+          "ga": "gach",
+          "gloss": "every",
+          "lemma": "gach"
+        },
+        {
+          "ga": "tráthnóna",
+          "gloss": "evening / afternoon",
+          "lemma": "tráthnóna",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-11",
+      "irish": "Is í Bríd mo sheanmháthair.",
+      "english": "Bríd is my grandmother.",
+      "acceptedEnglish": [
+        "Brid is my grandmother."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["copula", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Is",
+          "gloss": "is (copula)",
+          "lemma": "is"
+        },
+        {
+          "ga": "í",
+          "gloss": "she",
+          "lemma": "sí",
+          "note": "Identification copula requires pronoun 'í' before a proper name"
+        },
+        {
+          "ga": "Bríd",
+          "gloss": "Bríd",
+          "lemma": "Bríd"
+        },
+        {
+          "ga": "mo",
+          "gloss": "my",
+          "lemma": "mo"
+        },
+        {
+          "ga": "sheanmháthair",
+          "gloss": "grandmother",
+          "lemma": "seanmháthair",
+          "note": "Séimhiú on 'seanmháthair' after 'mo'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-12",
+      "irish": "Dún an fhuinneog mhór, tá gaoth fhuar ann.",
+      "english": "Close the big window, there is a cold wind.",
+      "acceptedEnglish": [
+        "Shut the big window, there is a cold wind.",
+        "Close the big window, there's a cold wind."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Dún",
+          "gloss": "close / shut",
+          "lemma": "dún"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "fhuinneog",
+          "gloss": "window",
+          "lemma": "fuinneog",
+          "note": "Séimhiú on feminine noun 'fuinneog' after 'an'"
+        },
+        {
+          "ga": "mhór",
+          "gloss": "big",
+          "lemma": "mór",
+          "note": "Séimhiú on adjective modifying feminine 'fuinneog'",
+          "punctuation": ","
+        },
+        {
+          "ga": "tá",
+          "gloss": "there is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "gaoth",
+          "gloss": "a wind",
+          "lemma": "gaoth"
+        },
+        {
+          "ga": "fhuar",
+          "gloss": "cold",
+          "lemma": "fuar",
+          "note": "Séimhiú on adjective 'fuar' modifying feminine noun 'gaoth'"
+        },
+        {
+          "ga": "ann",
+          "gloss": "in it / there",
+          "lemma": "i",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-13",
+      "irish": "Suíonn na páistí ar an urlár os comhair na tine.",
+      "english": "The children sit on the floor in front of the fire.",
+      "acceptedEnglish": [
+        "The kids sit on the floor in front of the fire."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Suíonn",
+          "gloss": "sit",
+          "lemma": "suigh"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "páistí",
+          "gloss": "children",
+          "lemma": "páiste"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "urlár",
+          "gloss": "floor",
+          "lemma": "urlár",
+          "note": "After preposition + 'an', vowel-initial masculine nouns do not take 't-'"
+        },
+        {
+          "ga": "os comhair",
+          "gloss": "in front of",
+          "lemma": "comhair",
+          "note": "Compound preposition governing the genitive case"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "tine",
+          "gloss": "fire",
+          "lemma": "tine",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "a1-family-and-home-p1",
+      "title": "Teach Chathail in Inis",
+      "format": "story",
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["copula", "prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Tá Cathal ina chónaí i dteach beag bán in aice le hInis.",
+          "english": "Cathal lives in a small white house near Ennis.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "Cathal",
+              "gloss": "Cathal",
+              "lemma": "Cathal"
+            },
+            {
+              "ga": "ina chónaí",
+              "gloss": "living",
+              "lemma": "cónaí"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "dteach",
+              "gloss": "a house",
+              "lemma": "teach",
+              "note": "Urú ('d-') on 'teach' after preposition 'i'"
+            },
+            {
+              "ga": "beag",
+              "gloss": "small",
+              "lemma": "beag"
+            },
+            {
+              "ga": "bán",
+              "gloss": "white",
+              "lemma": "bán"
+            },
+            {
+              "ga": "in aice le",
+              "gloss": "near / beside",
+              "lemma": "aice",
+              "note": "'le' prefixes 'h-' to vowel-initial words"
+            },
+            {
+              "ga": "hInis",
+              "gloss": "Ennis",
+              "lemma": "Inis",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Tá trí sheomra leapa agus cistin bhuí gheal sa teach.",
+          "english": "There are three bedrooms and a bright yellow kitchen in the house.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "there are",
+              "lemma": "bí"
+            },
+            {
+              "ga": "trí",
+              "gloss": "three",
+              "lemma": "trí",
+              "note": "Numbers 3–6 take singular nouns and trigger séimhiú"
+            },
+            {
+              "ga": "sheomra",
+              "gloss": "rooms",
+              "lemma": "seomra",
+              "note": "Séimhiú on 'seomra' after 'trí'"
+            },
+            {
+              "ga": "leapa",
+              "gloss": "of a bed (bedrooms)",
+              "lemma": "leaba"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "cistin",
+              "gloss": "a kitchen",
+              "lemma": "cistin"
+            },
+            {
+              "ga": "bhuí",
+              "gloss": "yellow",
+              "lemma": "buí",
+              "note": "Séimhiú on 'buí' modifying feminine 'cistin'"
+            },
+            {
+              "ga": "gheal",
+              "gloss": "bright",
+              "lemma": "geal",
+              "note": "Séimhiú on 'geal' modifying feminine 'cistin'"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "teach",
+              "gloss": "house",
+              "lemma": "teach",
+              "note": "Nouns starting with d, t, s resist lenition after 'sa'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Tá a thuismitheoirí agus a sheanmháthair Bríd ina gcónaí ann freisin.",
+          "english": "His parents and his grandmother Bríd live there too.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "are",
+              "lemma": "bí"
+            },
+            {
+              "ga": "a",
+              "gloss": "his",
+              "lemma": "a"
+            },
+            {
+              "ga": "thuismitheoirí",
+              "gloss": "parents",
+              "lemma": "tuismitheoir",
+              "note": "Séimhiú after masculine possessive 'a'"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "a",
+              "gloss": "his",
+              "lemma": "a"
+            },
+            {
+              "ga": "sheanmháthair",
+              "gloss": "grandmother",
+              "lemma": "seanmháthair"
+            },
+            {
+              "ga": "Bríd",
+              "gloss": "Bríd",
+              "lemma": "Bríd"
+            },
+            {
+              "ga": "ina",
+              "gloss": "in their",
+              "lemma": "i",
+              "note": "Plural possessive 'ina' triggers urú"
+            },
+            {
+              "ga": "gcónaí",
+              "gloss": "living",
+              "lemma": "cónaí",
+              "note": "Urú ('g-') on 'cónaí' for plural 'ina gcónaí' (they live)"
+            },
+            {
+              "ga": "ann",
+              "gloss": "there",
+              "lemma": "i"
+            },
+            {
+              "ga": "freisin",
+              "gloss": "also / too",
+              "lemma": "freisin",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Is madra caorach cairdiúil é Bran.",
+          "english": "Bran is a friendly sheepdog.",
+          "tokens": [
+            {
+              "ga": "Is",
+              "gloss": "is (copula)",
+              "lemma": "is"
+            },
+            {
+              "ga": "madra",
+              "gloss": "a dog",
+              "lemma": "madra"
+            },
+            {
+              "ga": "caorach",
+              "gloss": "of a sheep (sheepdog)",
+              "lemma": "caora",
+              "note": "Genitive singular of 'caora'"
+            },
+            {
+              "ga": "cairdiúil",
+              "gloss": "friendly",
+              "lemma": "cairdiúil"
+            },
+            {
+              "ga": "é",
+              "gloss": "he",
+              "lemma": "sé"
+            },
+            {
+              "ga": "Bran",
+              "gloss": "Bran",
+              "lemma": "Bran",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Codlaíonn Bran sa seomra suí gach oíche.",
+          "english": "Bran sleeps in the sitting room every night.",
+          "tokens": [
+            {
+              "ga": "Codlaíonn",
+              "gloss": "sleeps",
+              "lemma": "codail"
+            },
+            {
+              "ga": "Bran",
+              "gloss": "Bran",
+              "lemma": "Bran"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "seomra suí",
+              "gloss": "sitting room",
+              "lemma": "seomra"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "oíche",
+              "gloss": "night",
+              "lemma": "oíche",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Is breá le Bríd leabhair a léamh sa ghairdín nuair a bhíonn sé te.",
+          "english": "Bríd loves to read books in the garden when it is warm.",
+          "tokens": [
+            {
+              "ga": "Is breá",
+              "gloss": "loves",
+              "lemma": "breá"
+            },
+            {
+              "ga": "le",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "Bríd",
+              "gloss": "Bríd",
+              "lemma": "Bríd"
+            },
+            {
+              "ga": "leabhair",
+              "gloss": "books",
+              "lemma": "leabhar"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "léamh",
+              "gloss": "read",
+              "lemma": "léigh"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "ghairdín",
+              "gloss": "garden",
+              "lemma": "gairdín"
+            },
+            {
+              "ga": "nuair",
+              "gloss": "when",
+              "lemma": "nuair"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "bhíonn",
+              "gloss": "is (habitually)",
+              "lemma": "bí"
+            },
+            {
+              "ga": "sé",
+              "gloss": "it",
+              "lemma": "sé"
+            },
+            {
+              "ga": "te",
+              "gloss": "warm",
+              "lemma": "te",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "What colour is the kitchen in Cathal's house?",
+          "promptLanguage": "en",
+          "options": [
+            "Dark blue",
+            "Green",
+            "Bright yellow",
+            "Red"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "Sentence 2 describes 'cistin bhuí gheal' (a bright yellow kitchen).",
+          "evidenceSentenceId": "s2"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Bran sleeps outside in the garden every night.",
+          "promptLanguage": "en",
+          "correctAnswer": "false",
+          "explanation": "Sentence 5 says Bran sleeps 'sa seomra suí gach oíche' (in the sitting room every night).",
+          "evidenceSentenceId": "s5"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence that names all the family members who live with Cathal.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s3"],
+          "explanation": "Sentence 3 states that his parents ('a thuismitheoirí') and his grandmother Bríd live there too."
+        }
+      ]
+    },
+    {
+      "id": "a1-family-and-home-p2",
+      "title": "Cá bhfuil an Eochair?",
+      "format": "message",
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Caoimhe",
+          "irish": "A Niamh, tá mé lasmuigh den doras tosaigh agus níl m'eochair agam!",
+          "english": "Niamh, I am outside the front door and I do not have my key!",
+          "tokens": [
+            {
+              "ga": "A",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Niamh",
+              "gloss": "Niamh",
+              "lemma": "Niamh",
+              "punctuation": ","
+            },
+            {
+              "ga": "tá",
+              "gloss": "am",
+              "lemma": "bí"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "lasmuigh",
+              "gloss": "outside",
+              "lemma": "lasmuigh"
+            },
+            {
+              "ga": "den",
+              "gloss": "of the",
+              "lemma": "de",
+              "note": "Contraction of 'de + an'"
+            },
+            {
+              "ga": "doras",
+              "gloss": "door",
+              "lemma": "doras"
+            },
+            {
+              "ga": "tosaigh",
+              "gloss": "front",
+              "lemma": "tosach"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "níl",
+              "gloss": "is not",
+              "lemma": "bí"
+            },
+            {
+              "ga": "m'eochair",
+              "gloss": "my key",
+              "lemma": "eochair"
+            },
+            {
+              "ga": "agam",
+              "gloss": "at me",
+              "lemma": "ag",
+              "punctuation": "!"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Niamh",
+          "irish": "Níl mé sa bhaile fós, tá mé ar an traein le Daidí.",
+          "english": "I am not at home yet, I am on the train with Dad.",
+          "tokens": [
+            {
+              "ga": "Níl",
+              "gloss": "am not",
+              "lemma": "bí"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the / at",
+              "lemma": "i"
+            },
+            {
+              "ga": "bhaile",
+              "gloss": "home",
+              "lemma": "baile"
+            },
+            {
+              "ga": "fós",
+              "gloss": "yet",
+              "lemma": "fós",
+              "punctuation": ","
+            },
+            {
+              "ga": "tá",
+              "gloss": "am",
+              "lemma": "bí"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "traein",
+              "gloss": "train",
+              "lemma": "traein"
+            },
+            {
+              "ga": "le",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "Daidí",
+              "gloss": "Dad",
+              "lemma": "daidí",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Niamh",
+          "irish": "Féach faoin bpota bláthanna mór in aice leis an mballa.",
+          "english": "Look under the big flowerpot beside the wall.",
+          "tokens": [
+            {
+              "ga": "Féach",
+              "gloss": "look",
+              "lemma": "féach"
+            },
+            {
+              "ga": "faoin",
+              "gloss": "under the",
+              "lemma": "faoi",
+              "note": "'faoi + an' triggers urú in Standard Irish"
+            },
+            {
+              "ga": "bpota",
+              "gloss": "pot",
+              "lemma": "pota",
+              "note": "Urú ('b-') on 'pota' after 'faoin'"
+            },
+            {
+              "ga": "bláthanna",
+              "gloss": "of flowers",
+              "lemma": "bláth"
+            },
+            {
+              "ga": "mór",
+              "gloss": "big",
+              "lemma": "mór"
+            },
+            {
+              "ga": "in aice leis",
+              "gloss": "beside",
+              "lemma": "aice"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "mballa",
+              "gloss": "wall",
+              "lemma": "balla",
+              "note": "Urú ('m-') on 'balla' after 'leis an'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Caoimhe",
+          "irish": "Fuair mé an eochair spárála ann, míle buíochas!",
+          "english": "I found the spare key there, many thanks!",
+          "tokens": [
+            {
+              "ga": "Fuair",
+              "gloss": "found / got",
+              "lemma": "faigh",
+              "note": "Past tense of irregular verb 'faigh'"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "eochair",
+              "gloss": "key",
+              "lemma": "eochair",
+              "note": "Feminine vowel-initial noun takes no 't-' after 'an'"
+            },
+            {
+              "ga": "spárála",
+              "gloss": "spare",
+              "lemma": "spáráil"
+            },
+            {
+              "ga": "ann",
+              "gloss": "there",
+              "lemma": "i",
+              "punctuation": ","
+            },
+            {
+              "ga": "míle",
+              "gloss": "a thousand",
+              "lemma": "míle"
+            },
+            {
+              "ga": "buíochas",
+              "gloss": "thanks",
+              "lemma": "buíochas",
+              "punctuation": "!"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Niamh",
+          "irish": "Go hiontach, cuir an citeal síos dúinn!",
+          "english": "Great, put the kettle on for us!",
+          "tokens": [
+            {
+              "ga": "Go hiontach",
+              "gloss": "wonderful / great",
+              "lemma": "iontach",
+              "note": "Adverbial 'go' prefixes 'h-' to vowel-initial adjectives",
+              "punctuation": ","
+            },
+            {
+              "ga": "cuir",
+              "gloss": "put",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "citeal",
+              "gloss": "kettle",
+              "lemma": "citeal"
+            },
+            {
+              "ga": "síos",
+              "gloss": "down / on",
+              "lemma": "síos",
+              "note": "'cuir an citeal síos' = put the kettle on"
+            },
+            {
+              "ga": "dúinn",
+              "gloss": "for us",
+              "lemma": "do",
+              "note": "Prepositional pronoun: do + sinn/muid",
+              "punctuation": "!"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Where is the spare key hidden?",
+          "promptLanguage": "en",
+          "options": [
+            "Inside the letterbox",
+            "Under the big flowerpot beside the wall",
+            "With a neighbour next door",
+            "On top of the garden shed"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Niamh tells Caoimhe to look 'faoin bpota bláthanna mór in aice leis an mballa'.",
+          "evidenceSentenceId": "s3"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Caoimhe lost her key at school earlier today.",
+          "promptLanguage": "en",
+          "correctAnswer": "not-mentioned",
+          "explanation": "Caoimhe only says she does not have her key with her; she never mentions where she left or lost it."
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence that explains where Niamh and her dad are right now.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s2"],
+          "explanation": "In sentence 2, Niamh explains 'tá mé ar an traein le Daidí'."
+        }
+      ]
+    }
+  ]
+}

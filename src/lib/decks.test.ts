@@ -59,6 +59,19 @@ describe('Built-in JSON Decks in src/data/decks/', () => {
       totalSentences += deck.sentences.length;
       totalPassages += deck.passages?.length ?? 0;
 
+      const isLegacyStarter =
+        deck.metadata.id === 'a1-everyday-essentials' ||
+        deck.metadata.id === 'a2-daily-life-and-verbs' ||
+        deck.metadata.id === 'b1-idioms-and-mutations';
+
+      if (!isLegacyStarter) {
+        expect(deck.sentences.length).toBeGreaterThanOrEqual(12);
+        expect(deck.sentences.length).toBeLessThanOrEqual(15);
+      }
+
+      const syntheticDoublingRegex =
+        /\b\p{L}+(?:im|aim|ím|amar|eamar|imid|aimid|faimid|fimid)\s+(?:mé|muid|sinn)\b/iu;
+
       // Check every Sentence has non-empty tokens that reconstruct sentence.irish
       for (const sentence of deck.sentences) {
         expect(sentence.tokens.length).toBeGreaterThan(0);
@@ -66,15 +79,42 @@ describe('Built-in JSON Decks in src/data/decks/', () => {
           .map((t) => `${t.ga}${t.punctuation ?? ''}`)
           .join(' ');
         expect(reconstructed).toBe(sentence.irish);
+        expect(sentence.irish).not.toMatch(syntheticDoublingRegex);
+        for (const variant of sentence.acceptedIrish) {
+          expect(variant).not.toMatch(syntheticDoublingRegex);
+        }
       }
 
       // Check every ReadingPassage has valid question types, bounds, and sentence references
+      const passages = deck.passages ?? [];
+      expect(passages.length).toBe(2);
+      const formatsInDeck = new Set(passages.map((p) => p.format));
+      expect(formatsInDeck.size).toBe(2);
+
       const questionTypesInDeck = new Set<string>();
       let notMentionedCountInDeck = 0;
 
-      for (const passage of deck.passages ?? []) {
-        expect(passage.sentences.length).toBeGreaterThanOrEqual(4);
+      for (const passage of passages) {
+        const len = passage.sentences.length;
+        if (deck.metadata.difficulty === 'A1') {
+          expect(len).toBeGreaterThanOrEqual(5);
+          expect(len).toBeLessThanOrEqual(6);
+        } else if (deck.metadata.difficulty === 'A2') {
+          expect(len).toBeGreaterThanOrEqual(6);
+          expect(len).toBeLessThanOrEqual(7);
+        } else if (
+          deck.metadata.difficulty === 'B1' ||
+          deck.metadata.difficulty === 'B2'
+        ) {
+          expect(len).toBeGreaterThanOrEqual(6);
+          expect(len).toBeLessThanOrEqual(8);
+        } else if (deck.metadata.difficulty === 'C1') {
+          expect(len).toBeGreaterThanOrEqual(7);
+          expect(len).toBeLessThanOrEqual(9);
+        }
+
         expect(passage.questions.length).toBeGreaterThanOrEqual(3);
+        expect(passage.questions.length).toBeLessThanOrEqual(4);
 
         const passageSentenceIds = new Set(passage.sentences.map((s) => s.id));
         expect(passageSentenceIds.size).toBe(passage.sentences.length);
@@ -85,12 +125,18 @@ describe('Built-in JSON Decks in src/data/decks/', () => {
             .map((t) => `${t.ga}${t.punctuation ?? ''}`)
             .join(' ');
           expect(reconstructed).toBe(pSentence.irish);
+          expect(pSentence.irish).not.toMatch(syntheticDoublingRegex);
         }
 
         for (const q of passage.questions) {
           questionTypesInDeck.add(q.type);
 
-          if (deck.metadata.difficulty === 'B1') {
+          if (
+            deck.metadata.difficulty === 'A1' ||
+            deck.metadata.difficulty === 'A2'
+          ) {
+            expect(q.promptLanguage).toBe('en');
+          } else {
             expect(q.promptLanguage).toBe('ga');
           }
 
@@ -116,7 +162,7 @@ describe('Built-in JSON Decks in src/data/decks/', () => {
         }
       }
 
-      if ((deck.passages?.length ?? 0) > 0) {
+      if (passages.length > 0) {
         expect(Array.from(questionTypesInDeck).sort()).toEqual([
           'evidence',
           'mcq',
@@ -128,8 +174,8 @@ describe('Built-in JSON Decks in src/data/decks/', () => {
       validatedEntries.push({ filename, deck });
     }
 
-    expect(totalSentences).toBe(30);
-    expect(totalPassages).toBe(6);
+    expect(totalSentences).toBeGreaterThanOrEqual(30);
+    expect(totalPassages).toBeGreaterThanOrEqual(6);
 
     const uniqueness = validateDeckCollectionUniqueness(validatedEntries);
     expect(uniqueness.valid, uniqueness.errors.join('\n')).toBe(true);

@@ -1517,7 +1517,7 @@
         {
           "id": "q2",
           "type": "tfnm",
-          "prompt": "Airíonn Sadhbh uirthi an comhrá lena comhghleacaithe san oifig.",
+          "prompt": "Airíonn Sadhbh uaithi an comhrá lena comhghleacaithe san oifig.",
           "promptLanguage": "ga",
           "correctAnswer": "true",
           "explanation": "Deir Sadhbh in abairt 4: 'airím uaim an comhrá leis na comhghleacaithe san oifig'.",

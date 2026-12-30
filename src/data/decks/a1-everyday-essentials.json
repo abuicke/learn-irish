@@ -316,9 +316,7 @@
         "Sorry, I don't understand.",
         "Sorry, I do not understand."
       ],
-      "acceptedIrish": [
-        "Tá brón orm, ní thuigim mé."
-      ],
+      "acceptedIrish": [],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["prepositional-pronouns", "mutations", "everyday"],

@@ -1,0 +1,1764 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "b1-ulster-voices",
+    "title": "Ulster Voices",
+    "description": "Authentic Ulster Irish (Gaeilge Uladh): goidé, cha/chan negatives, ar an + séimhiú, cuidiú and cluinstin, and Donegal and Belfast settings.",
+    "difficulty": "B1",
+    "topic": "Ulster Voices",
+    "topicSlug": "ulster-voices",
+    "dialect": "ulster"
+  },
+  "sentences": [
+    {
+      "id": "b1-ulster-voices-01",
+      "irish": "Goidé mar a d'éirigh leat sa chomórtas amhránaíochta i nGaoth Dobhair?",
+      "english": "How did you get on in the singing competition in Gweedore?",
+      "acceptedEnglish": [
+        "How did you do in the singing competition in Gaoth Dobhair?"
+      ],
+      "acceptedIrish": [
+        "Conas a d'éirigh leat sa chomórtas amhránaíochta i nGaoth Dobhair?"
+      ],
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Goidé mar",
+          "gloss": "how",
+          "lemma": "cad",
+          "note": "Distinctive Ulster spelling/pronunciation of 'cad é mar' (= how)"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "d'éirigh",
+          "gloss": "succeeded / got on",
+          "lemma": "éirigh"
+        },
+        {
+          "ga": "leat",
+          "gloss": "with you",
+          "lemma": "le"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "chomórtas",
+          "gloss": "competition",
+          "lemma": "comórtas"
+        },
+        {
+          "ga": "amhránaíochta",
+          "gloss": "of singing",
+          "lemma": "amhránaíocht"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "nGaoth Dobhair",
+          "gloss": "Gweedore",
+          "lemma": "gaoth",
+          "note": "Urú ('n-') after 'i'",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "b1-ulster-voices-02",
+      "irish": "Cha raibh a fhios agam go raibh tú i mBéal Feirste inné.",
+      "english": "I did not know that you were in Belfast yesterday.",
+      "acceptedEnglish": [
+        "I didn't know you were in Belfast yesterday.",
+        "I didn't know that you were in Belfast yesterday."
+      ],
+      "acceptedIrish": [
+        "Ní raibh a fhios agam go raibh tú i mBéal Feirste inné."
+      ],
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Cha",
+          "gloss": "not",
+          "lemma": "cha",
+          "note": "Ulster negative particle 'cha' (= 'ní')"
+        },
+        {
+          "ga": "raibh",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "a fhios",
+          "gloss": "its knowledge",
+          "lemma": "fios"
+        },
+        {
+          "ga": "agam",
+          "gloss": "at me",
+          "lemma": "ag"
+        },
+        {
+          "ga": "go",
+          "gloss": "that",
+          "lemma": "go"
+        },
+        {
+          "ga": "raibh",
+          "gloss": "were",
+          "lemma": "bí"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "mBéal Feirste",
+          "gloss": "Belfast",
+          "lemma": "béal",
+          "note": "Urú ('m-') after 'i'"
+        },
+        {
+          "ga": "inné",
+          "gloss": "yesterday",
+          "lemma": "inné",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-ulster-voices-03",
+      "irish": "Chan fhuil aon chiall bheith ag gearán faoin aimsir.",
+      "english": "There is no sense in complaining about the weather.",
+      "acceptedEnglish": [
+        "There's no point complaining about the weather.",
+        "There is no point in complaining about the weather."
+      ],
+      "acceptedIrish": [
+        "Níl aon chiall bheith ag gearán faoin aimsir."
+      ],
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Chan",
+          "gloss": "not",
+          "lemma": "cha",
+          "note": "Ulster 'cha' becomes 'chan' before vowels and 'fh-'"
+        },
+        {
+          "ga": "fhuil",
+          "gloss": "is",
+          "lemma": "bí",
+          "note": "'Chan fhuil' is the Ulster equivalent of 'Níl'"
+        },
+        {
+          "ga": "aon",
+          "gloss": "any",
+          "lemma": "aon"
+        },
+        {
+          "ga": "chiall",
+          "gloss": "sense / point",
+          "lemma": "ciall"
+        },
+        {
+          "ga": "bheith",
+          "gloss": "being",
+          "lemma": "bí"
+        },
+        {
+          "ga": "ag gearán",
+          "gloss": "complaining",
+          "lemma": "gearán"
+        },
+        {
+          "ga": "faoin",
+          "gloss": "about the",
+          "lemma": "faoi"
+        },
+        {
+          "ga": "aimsir",
+          "gloss": "weather",
+          "lemma": "aimsir",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-ulster-voices-04",
+      "irish": "Ar mhiste leat cuidiú liom leis na boscaí troma seo?",
+      "english": "Would you mind helping me with these heavy boxes?",
+      "acceptedEnglish": [
+        "Do you mind helping me with these heavy boxes?"
+      ],
+      "acceptedIrish": [
+        "Ar mhiste leat cabhrú liom leis na boscaí troma seo?"
+      ],
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["copula", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ar mhiste",
+          "gloss": "would it be harm / mind",
+          "lemma": "miste",
+          "note": "'Ar mhiste leat...?' = Would you mind...?"
+        },
+        {
+          "ga": "leat",
+          "gloss": "with you",
+          "lemma": "le"
+        },
+        {
+          "ga": "cuidiú",
+          "gloss": "helping / to help",
+          "lemma": "cuidigh",
+          "note": "'cuidigh le' is the preferred Ulster verb for 'help' (alongside 'cabhraigh le')"
+        },
+        {
+          "ga": "liom",
+          "gloss": "with me",
+          "lemma": "le"
+        },
+        {
+          "ga": "leis",
+          "gloss": "with",
+          "lemma": "le"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "boscaí",
+          "gloss": "boxes",
+          "lemma": "bosca"
+        },
+        {
+          "ga": "troma",
+          "gloss": "heavy (plural)",
+          "lemma": "trom"
+        },
+        {
+          "ga": "seo",
+          "gloss": "these",
+          "lemma": "seo",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "b1-ulster-voices-05",
+      "irish": "Bhí muid uilig tuirseach i ndiaidh na siúlóide suas an tEaragail.",
+      "english": "We were all tired after the walk up Errigal.",
+      "acceptedEnglish": [
+        "We were all tired after walking up Mount Errigal."
+      ],
+      "acceptedIrish": [],
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bhí",
+          "gloss": "were",
+          "lemma": "bí"
+        },
+        {
+          "ga": "muid",
+          "gloss": "we",
+          "lemma": "muid"
+        },
+        {
+          "ga": "uilig",
+          "gloss": "all",
+          "lemma": "uile",
+          "note": "'uilig' = all / everyone (widespread in Ulster and Connacht)"
+        },
+        {
+          "ga": "tuirseach",
+          "gloss": "tired",
+          "lemma": "tuirseach"
+        },
+        {
+          "ga": "i ndiaidh",
+          "gloss": "after",
+          "lemma": "diaidh",
+          "note": "'i ndiaidh' is favoured in Ulster over 'tar éis'"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "siúlóide",
+          "gloss": "walk",
+          "lemma": "siúlóid"
+        },
+        {
+          "ga": "suas",
+          "gloss": "up",
+          "lemma": "suas"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "tEaragail",
+          "gloss": "Errigal (Donegal's highest peak)",
+          "lemma": "Earagail",
+          "note": "Prefix 't-' without hyphen before capital vowel after 'an'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-ulster-voices-06",
+      "irish": "Tá Gaeilge bhríomhar le cluinstin ar shráideanna Bhéal Feirste inniu.",
+      "english": "Lively Irish can be heard on the streets of Belfast today.",
+      "acceptedEnglish": [
+        "Vibrant Irish is to be heard on Belfast's streets today."
+      ],
+      "acceptedIrish": [],
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "Gaeilge",
+          "gloss": "Irish",
+          "lemma": "Gaeilge"
+        },
+        {
+          "ga": "bhríomhar",
+          "gloss": "lively / vibrant",
+          "lemma": "bríomhar",
+          "note": "Séimhiú modifying feminine 'Gaeilge'"
+        },
+        {
+          "ga": "le cluinstin",
+          "gloss": "to be heard",
+          "lemma": "clois",
+          "note": "'cluinstin' is the Ulster verbal noun of 'clois/cluin' (= Standard 'cloisteáil')"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "shráideanna",
+          "gloss": "streets",
+          "lemma": "sráid"
+        },
+        {
+          "ga": "Bhéal Feirste",
+          "gloss": "of Belfast",
+          "lemma": "béal",
+          "note": "Séimhiú on proper noun in the genitive"
+        },
+        {
+          "ga": "inniu",
+          "gloss": "today",
+          "lemma": "inniu",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-ulster-voices-07",
+      "irish": "Fan go bhfeicfidh tú an radharc ón mhullach ar lá geal.",
+      "english": "Wait until you see the view from the summit on a clear day.",
+      "acceptedEnglish": [
+        "Wait till you see the view from the top on a bright day."
+      ],
+      "acceptedIrish": [
+        "Fan go bhfeicfidh tú an radharc ón mullach ar lá geal."
+      ],
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Fan",
+          "gloss": "wait",
+          "lemma": "fan"
+        },
+        {
+          "ga": "go",
+          "gloss": "until",
+          "lemma": "go"
+        },
+        {
+          "ga": "bhfeicfidh",
+          "gloss": "will see",
+          "lemma": "feic",
+          "note": "Urú ('bh-') on future of 'feic' after 'go' (until)"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "radharc",
+          "gloss": "view",
+          "lemma": "radharc"
+        },
+        {
+          "ga": "ón",
+          "gloss": "from the",
+          "lemma": "ó",
+          "note": "In Ulster Irish, simple prepositions + 'an' trigger séimhiú ('ón mhullach', 'ar an bhus')"
+        },
+        {
+          "ga": "mhullach",
+          "gloss": "summit / top",
+          "lemma": "mullach",
+          "note": "Characteristic Ulster séimhiú after 'ón'"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "lá",
+          "gloss": "a day",
+          "lemma": "lá"
+        },
+        {
+          "ga": "geal",
+          "gloss": "bright / clear",
+          "lemma": "geal",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-ulster-voices-08",
+      "irish": "Cha dtéim go Doire ach uair nó dhó sa mhí.",
+      "english": "I only go to Derry once or twice a month.",
+      "acceptedEnglish": [
+        "I do not go to Derry except once or twice a month."
+      ],
+      "acceptedIrish": [
+        "Ní théim go Doire ach uair nó dhó sa mhí."
+      ],
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cha",
+          "gloss": "not",
+          "lemma": "cha",
+          "note": "Ulster 'cha' triggers urú on 'd/t' ('cha dtéim') and takes future/present meaning"
+        },
+        {
+          "ga": "dtéim",
+          "gloss": "I go",
+          "lemma": "téigh",
+          "note": "Urú ('d-') on 'téim' after Ulster negative 'cha'"
+        },
+        {
+          "ga": "go",
+          "gloss": "to",
+          "lemma": "go"
+        },
+        {
+          "ga": "Doire",
+          "gloss": "Derry",
+          "lemma": "Doire"
+        },
+        {
+          "ga": "ach",
+          "gloss": "except / only",
+          "lemma": "ach",
+          "note": "'ní/cha ... ach' = only"
+        },
+        {
+          "ga": "uair",
+          "gloss": "once / a time",
+          "lemma": "uair"
+        },
+        {
+          "ga": "nó",
+          "gloss": "or",
+          "lemma": "nó"
+        },
+        {
+          "ga": "dhó",
+          "gloss": "two (twice)",
+          "lemma": "dó"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the / per",
+          "lemma": "i"
+        },
+        {
+          "ga": "mhí",
+          "gloss": "month",
+          "lemma": "mí",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-ulster-voices-09",
+      "irish": "Dúirt an bádóir go dtiocfadh an bád go hÁrainn Mhór roimh thráthnóna.",
+      "english": "The boatman said that the boat would come to Arranmore before evening.",
+      "acceptedEnglish": [
+        "The boatman said the boat would reach Arranmore before afternoon."
+      ],
+      "acceptedIrish": [],
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Dúirt",
+          "gloss": "said",
+          "lemma": "abair"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bádóir",
+          "gloss": "boatman",
+          "lemma": "bádóir"
+        },
+        {
+          "ga": "go",
+          "gloss": "that",
+          "lemma": "go"
+        },
+        {
+          "ga": "dtiocfadh",
+          "gloss": "would come",
+          "lemma": "tar",
+          "note": "Conditional of 'tar' with urú ('d-') after 'go'"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bád",
+          "gloss": "boat",
+          "lemma": "bád"
+        },
+        {
+          "ga": "go",
+          "gloss": "to",
+          "lemma": "go"
+        },
+        {
+          "ga": "hÁrainn Mhór",
+          "gloss": "Arranmore Island (Donegal)",
+          "lemma": "Árainn"
+        },
+        {
+          "ga": "roimh",
+          "gloss": "before",
+          "lemma": "roimh"
+        },
+        {
+          "ga": "thráthnóna",
+          "gloss": "evening / afternoon",
+          "lemma": "tráthnóna",
+          "note": "Séimhiú after 'roimh'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-ulster-voices-10",
+      "irish": "Bhí lúcháir mhór orthu nuair a bhuaigh Tír Chonaill an corn.",
+      "english": "They were delighted when Donegal won the cup.",
+      "acceptedEnglish": [
+        "There was great delight on them when Donegal won the trophy."
+      ],
+      "acceptedIrish": [],
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Bhí",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "lúcháir",
+          "gloss": "delight / joy",
+          "lemma": "lúcháir",
+          "note": "Characteristic Ulster noun for 'delight / joy'"
+        },
+        {
+          "ga": "mhór",
+          "gloss": "great",
+          "lemma": "mór",
+          "note": "Séimhiú modifying feminine 'lúcháir'"
+        },
+        {
+          "ga": "orthu",
+          "gloss": "on them",
+          "lemma": "ar"
+        },
+        {
+          "ga": "nuair",
+          "gloss": "when",
+          "lemma": "nuair"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "bhuaigh",
+          "gloss": "won",
+          "lemma": "buaigh"
+        },
+        {
+          "ga": "Tír Chonaill",
+          "gloss": "Donegal",
+          "lemma": "tír"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "corn",
+          "gloss": "cup / trophy",
+          "lemma": "corn",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b1-ulster-voices-11",
+      "irish": "Goidé an t-am a thosóidh an dráma sa Chultúrlann anocht?",
+      "english": "What time will the play start in the Cultúrlann tonight?",
+      "acceptedEnglish": [
+        "What time will the drama begin in the cultural centre tonight?"
+      ],
+      "acceptedIrish": [
+        "Cén t-am a thosóidh an dráma sa Chultúrlann anocht?"
+      ],
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Goidé",
+          "gloss": "what",
+          "lemma": "cad",
+          "note": "Ulster 'goidé' (= 'cad é' / what)"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "t-am",
+          "gloss": "time",
+          "lemma": "am"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "thosóidh",
+          "gloss": "will start",
+          "lemma": "tosaigh"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "dráma",
+          "gloss": "play",
+          "lemma": "dráma"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "Chultúrlann",
+          "gloss": "Cultúrlann (Irish arts centre)",
+          "lemma": "cultúrlann"
+        },
+        {
+          "ga": "anocht",
+          "gloss": "tonight",
+          "lemma": "anocht",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "b1-ulster-voices-12",
+      "irish": "Tá cuma na báistí ar na cnoic os cionn Ghleann Cholm Cille.",
+      "english": "The hills above Glencolmcille look like rain.",
+      "acceptedEnglish": [
+        "There is a look of rain on the hills over Glencolmcille."
+      ],
+      "acceptedIrish": [],
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "cuma",
+          "gloss": "appearance / look",
+          "lemma": "cuma"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "báistí",
+          "gloss": "rain",
+          "lemma": "báisteach"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "cnoic",
+          "gloss": "hills",
+          "lemma": "cnoc"
+        },
+        {
+          "ga": "os cionn",
+          "gloss": "above / over",
+          "lemma": "ceann",
+          "note": "Compound preposition governing the genitive"
+        },
+        {
+          "ga": "Ghleann Cholm Cille",
+          "gloss": "of Glencolmcille",
+          "lemma": "gleann",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "b1-ulster-voices-p1",
+      "title": "Maidin Fhómhair ar an Earagail",
+      "format": "story",
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "D'éirigh Odhrán agus Méabh ag breacadh an lae chun an tEaragail a dhreapadh.",
+          "english": "Odhrán and Méabh got up at daybreak to climb Errigal.",
+          "tokens": [
+            {
+              "ga": "D'éirigh",
+              "gloss": "got up",
+              "lemma": "éirigh"
+            },
+            {
+              "ga": "Odhrán",
+              "gloss": "Odhrán",
+              "lemma": "Odhrán"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "Méabh",
+              "gloss": "Méabh",
+              "lemma": "Méabh"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "breacadh",
+              "gloss": "dawning / speckling",
+              "lemma": "breac"
+            },
+            {
+              "ga": "an",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "lae",
+              "gloss": "day ('breacadh an lae' = daybreak)",
+              "lemma": "lá"
+            },
+            {
+              "ga": "chun",
+              "gloss": "to",
+              "lemma": "chun"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "tEaragail",
+              "gloss": "Errigal",
+              "lemma": "Earagail"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "dhreapadh",
+              "gloss": "climb",
+              "lemma": "dreap",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Bhí ceo éadrom ar an chnoc ar dtús, ach scaipeadh é de réir mar a d'éirigh an ghrian.",
+          "english": "There was light mist on the hill at first, but it cleared as the sun rose.",
+          "tokens": [
+            {
+              "ga": "Bhí",
+              "gloss": "there was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "ceo",
+              "gloss": "mist / fog",
+              "lemma": "ceo"
+            },
+            {
+              "ga": "éadrom",
+              "gloss": "light",
+              "lemma": "éadrom"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "chnoc",
+              "gloss": "hill",
+              "lemma": "cnoc",
+              "note": "Ulster séimhiú after 'ar an' (= Standard 'ar an gcnoc')"
+            },
+            {
+              "ga": "ar dtús",
+              "gloss": "at first",
+              "lemma": "tús",
+              "punctuation": ","
+            },
+            {
+              "ga": "ach",
+              "gloss": "but",
+              "lemma": "ach"
+            },
+            {
+              "ga": "scaipeadh",
+              "gloss": "was dispersed",
+              "lemma": "scaip"
+            },
+            {
+              "ga": "é",
+              "gloss": "it",
+              "lemma": "sé"
+            },
+            {
+              "ga": "de réir mar",
+              "gloss": "as / according as",
+              "lemma": "réir"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "d'éirigh",
+              "gloss": "rose",
+              "lemma": "éirigh"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "ghrian",
+              "gloss": "sun",
+              "lemma": "grian",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Lean siad an cosán géar cloiche go cúramach go dtí gur shroich siad an mullach.",
+          "english": "They followed the steep stone path carefully until they reached the summit.",
+          "tokens": [
+            {
+              "ga": "Lean",
+              "gloss": "followed",
+              "lemma": "lean"
+            },
+            {
+              "ga": "siad",
+              "gloss": "they",
+              "lemma": "siad"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "cosán",
+              "gloss": "path",
+              "lemma": "cosán"
+            },
+            {
+              "ga": "géar",
+              "gloss": "steep",
+              "lemma": "géar"
+            },
+            {
+              "ga": "cloiche",
+              "gloss": "of stone",
+              "lemma": "cloch"
+            },
+            {
+              "ga": "go cúramach",
+              "gloss": "carefully",
+              "lemma": "cúramach"
+            },
+            {
+              "ga": "go dtí",
+              "gloss": "until",
+              "lemma": "tí"
+            },
+            {
+              "ga": "gur",
+              "gloss": "that",
+              "lemma": "gur"
+            },
+            {
+              "ga": "shroich",
+              "gloss": "reached",
+              "lemma": "sroich"
+            },
+            {
+              "ga": "siad",
+              "gloss": "they",
+              "lemma": "siad"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "mullach",
+              "gloss": "summit",
+              "lemma": "mullach",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Ón bharr, bhí radharc acu ar lochanna Thír Chonaill agus ar oileán Árainn Mhór.",
+          "english": "From the top, they had a view of the lakes of Donegal and of Arranmore Island.",
+          "tokens": [
+            {
+              "ga": "Ón",
+              "gloss": "from the",
+              "lemma": "ó"
+            },
+            {
+              "ga": "bharr",
+              "gloss": "top",
+              "lemma": "barr",
+              "note": "Ulster séimhiú after 'ón'",
+              "punctuation": ","
+            },
+            {
+              "ga": "bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "radharc",
+              "gloss": "a view",
+              "lemma": "radharc"
+            },
+            {
+              "ga": "acu",
+              "gloss": "at them",
+              "lemma": "ag"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on / of",
+              "lemma": "ar"
+            },
+            {
+              "ga": "lochanna",
+              "gloss": "lakes",
+              "lemma": "loch"
+            },
+            {
+              "ga": "Thír Chonaill",
+              "gloss": "of Donegal",
+              "lemma": "tír"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "ar",
+              "gloss": "of",
+              "lemma": "ar"
+            },
+            {
+              "ga": "oileán",
+              "gloss": "island",
+              "lemma": "oileán"
+            },
+            {
+              "ga": "Árainn Mhór",
+              "gloss": "Arranmore",
+              "lemma": "Árainn",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Chaith siad fiche nóiméad thuas ansin ag tógáil grianghraf agus ag ól tae as fleasc.",
+          "english": "They spent twenty minutes up there taking photos and drinking tea from a flask.",
+          "tokens": [
+            {
+              "ga": "Chaith",
+              "gloss": "spent",
+              "lemma": "caith"
+            },
+            {
+              "ga": "siad",
+              "gloss": "they",
+              "lemma": "siad"
+            },
+            {
+              "ga": "fiche",
+              "gloss": "twenty",
+              "lemma": "fiche"
+            },
+            {
+              "ga": "nóiméad",
+              "gloss": "minutes",
+              "lemma": "nóiméad"
+            },
+            {
+              "ga": "thuas",
+              "gloss": "up (stationary)",
+              "lemma": "thuas",
+              "note": "'thuas' = up there (rest), vs 'suas' = upwards (motion)"
+            },
+            {
+              "ga": "ansin",
+              "gloss": "there",
+              "lemma": "ansin"
+            },
+            {
+              "ga": "ag tógáil",
+              "gloss": "taking",
+              "lemma": "tóg"
+            },
+            {
+              "ga": "grianghraf",
+              "gloss": "of photographs",
+              "lemma": "grianghraf"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "ag ól",
+              "gloss": "drinking",
+              "lemma": "ól"
+            },
+            {
+              "ga": "tae",
+              "gloss": "of tea",
+              "lemma": "tae"
+            },
+            {
+              "ga": "as",
+              "gloss": "out of",
+              "lemma": "as"
+            },
+            {
+              "ga": "fleasc",
+              "gloss": "a flask",
+              "lemma": "fleasc",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Ar an bhealach abhaile, bhuail siad isteach i gcaifé i nGaoth Dobhair le greim lóin a fháil.",
+          "english": "On the way home, they dropped into a café in Gweedore to get a bite of lunch.",
+          "tokens": [
+            {
+              "ga": "Ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bhealach",
+              "gloss": "way",
+              "lemma": "bealach",
+              "note": "Ulster séimhiú after 'ar an'"
+            },
+            {
+              "ga": "abhaile",
+              "gloss": "homeward",
+              "lemma": "baile",
+              "punctuation": ","
+            },
+            {
+              "ga": "bhuail",
+              "gloss": "dropped / struck",
+              "lemma": "buail",
+              "note": "'buail isteach' = drop in"
+            },
+            {
+              "ga": "siad",
+              "gloss": "they",
+              "lemma": "siad"
+            },
+            {
+              "ga": "isteach",
+              "gloss": "in",
+              "lemma": "isteach"
+            },
+            {
+              "ga": "i",
+              "gloss": "into",
+              "lemma": "i"
+            },
+            {
+              "ga": "gcaifé",
+              "gloss": "a café",
+              "lemma": "caifé"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "nGaoth Dobhair",
+              "gloss": "Gweedore",
+              "lemma": "gaoth"
+            },
+            {
+              "ga": "le",
+              "gloss": "to / in order to",
+              "lemma": "le",
+              "note": "'le' is frequently used in Ulster/Connacht for purpose ('in order to')"
+            },
+            {
+              "ga": "greim",
+              "gloss": "a bite",
+              "lemma": "greim"
+            },
+            {
+              "ga": "lóin",
+              "gloss": "of lunch",
+              "lemma": "lón"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "fháil",
+              "gloss": "get",
+              "lemma": "faigh",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Goidé a d'athraigh de réir mar a d'éirigh an ghrian?",
+          "promptLanguage": "ga",
+          "options": [
+            "Thosaigh sé ag cur sneachta",
+            "Scaipeadh an ceo éadrom a bhí ar an chnoc",
+            "Bhris fleasc Odhráin",
+            "Dúnadh an cosán cloiche"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Deir abairt 2 go raibh ceo éadrom ann ar dtús, ach gur scaipeadh é de réir mar a d'éirigh an ghrian.",
+          "evidenceSentenceId": "s2"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Chaith Odhrán agus Méabh dhá uair an chloig iomlána ar mhullach an tsléibhe.",
+          "promptLanguage": "ga",
+          "correctAnswer": "false",
+          "explanation": "Deir abairt 5 gur chaith siad 'fiche nóiméad' thuas ansin.",
+          "evidenceSentenceId": "s5"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a insíonn cad a bhí le feiceáil acu ó bharr an tsléibhe.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s4"],
+          "explanation": "Míníonn abairt 4 go raibh radharc acu ar lochanna Thír Chonaill agus ar oileán Árainn Mhór."
+        }
+      ]
+    },
+    {
+      "id": "b1-ulster-voices-p2",
+      "title": "Oíche Chultúir i mBéal Feirste",
+      "format": "dialogue",
+      "dialect": "ulster",
+      "difficulty": "B1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Aisling",
+          "irish": "Goidé mar atá tú, a Chaoimhín? Chan fhaca mé thú le míonna!",
+          "english": "How are you, Caoimhín? I have not seen you for months!",
+          "tokens": [
+            {
+              "ga": "Goidé mar",
+              "gloss": "how",
+              "lemma": "cad"
+            },
+            {
+              "ga": "atá",
+              "gloss": "are",
+              "lemma": "bí"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú",
+              "punctuation": ","
+            },
+            {
+              "ga": "a",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Chaoimhín",
+              "gloss": "Caoimhín",
+              "lemma": "Caoimhín",
+              "punctuation": "?"
+            },
+            {
+              "ga": "Chan",
+              "gloss": "not",
+              "lemma": "cha"
+            },
+            {
+              "ga": "fhaca",
+              "gloss": "saw / have seen",
+              "lemma": "feic"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "thú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "le",
+              "gloss": "for / since",
+              "lemma": "le"
+            },
+            {
+              "ga": "míonna",
+              "gloss": "months",
+              "lemma": "mí",
+              "punctuation": "!"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Caoimhín",
+          "irish": "Tá mé go maith, a Aisling, bhí mé thar lear i nGlaschú ag obair ó mhí Eanáir.",
+          "english": "I am well, Aisling, I was abroad in Glasgow working since January.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "am",
+              "lemma": "bí"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "go maith",
+              "gloss": "well",
+              "lemma": "maith",
+              "punctuation": ","
+            },
+            {
+              "ga": "a",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Aisling",
+              "gloss": "Aisling",
+              "lemma": "Aisling",
+              "punctuation": ","
+            },
+            {
+              "ga": "bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "thar lear",
+              "gloss": "abroad / overseas",
+              "lemma": "lear"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "nGlaschú",
+              "gloss": "Glasgow",
+              "lemma": "Glaschú"
+            },
+            {
+              "ga": "ag obair",
+              "gloss": "working",
+              "lemma": "obair"
+            },
+            {
+              "ga": "ó",
+              "gloss": "since",
+              "lemma": "ó"
+            },
+            {
+              "ga": "mhí",
+              "gloss": "month",
+              "lemma": "mí"
+            },
+            {
+              "ga": "Eanáir",
+              "gloss": "of January",
+              "lemma": "Eanáir",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Aisling",
+          "irish": "Fáilte abhaile! An bhfuil tú anseo don seoladh leabhair sa Chultúrlann anocht?",
+          "english": "Welcome home! Are you here for the book launch in the Cultúrlann tonight?",
+          "tokens": [
+            {
+              "ga": "Fáilte",
+              "gloss": "welcome",
+              "lemma": "fáilte"
+            },
+            {
+              "ga": "abhaile",
+              "gloss": "home",
+              "lemma": "baile",
+              "punctuation": "!"
+            },
+            {
+              "ga": "An",
+              "gloss": "(question)",
+              "lemma": "an"
+            },
+            {
+              "ga": "bhfuil",
+              "gloss": "are",
+              "lemma": "bí"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "anseo",
+              "gloss": "here",
+              "lemma": "anseo"
+            },
+            {
+              "ga": "don",
+              "gloss": "for the",
+              "lemma": "do"
+            },
+            {
+              "ga": "seoladh",
+              "gloss": "launch",
+              "lemma": "seol",
+              "note": "'s-' + vowel masculine noun takes 't-' after 'don' in Standard ('don tseoladh') or stays unmutated colloquially"
+            },
+            {
+              "ga": "leabhair",
+              "gloss": "of a book",
+              "lemma": "leabhar"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "Chultúrlann",
+              "gloss": "Cultúrlann",
+              "lemma": "cultúrlann"
+            },
+            {
+              "ga": "anocht",
+              "gloss": "tonight",
+              "lemma": "anocht",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Caoimhín",
+          "irish": "Tá, scríobh mo chara bailiúchán gearrscéalta faoi stair Bhóthar na bhFál.",
+          "english": "Yes, my friend wrote a collection of short stories about the history of the Falls Road.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "am (yes)",
+              "lemma": "bí",
+              "punctuation": ","
+            },
+            {
+              "ga": "scríobh",
+              "gloss": "wrote",
+              "lemma": "scríobh"
+            },
+            {
+              "ga": "mo",
+              "gloss": "my",
+              "lemma": "mo"
+            },
+            {
+              "ga": "chara",
+              "gloss": "friend",
+              "lemma": "cara"
+            },
+            {
+              "ga": "bailiúchán",
+              "gloss": "a collection",
+              "lemma": "bailiúchán"
+            },
+            {
+              "ga": "gearrscéalta",
+              "gloss": "of short stories",
+              "lemma": "gearrscéal"
+            },
+            {
+              "ga": "faoi",
+              "gloss": "about",
+              "lemma": "faoi"
+            },
+            {
+              "ga": "stair",
+              "gloss": "history",
+              "lemma": "stair"
+            },
+            {
+              "ga": "Bhóthar",
+              "gloss": "of Road",
+              "lemma": "bóthar"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bhFál",
+              "gloss": "Falls (hedges)",
+              "lemma": "fál",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Aisling",
+          "irish": "Beidh léamh filíochta agus ceol fidle ar siúl sa chaifé thíos staighre ina dhiaidh sin.",
+          "english": "There will be a poetry reading and fiddle music on in the café downstairs afterwards.",
+          "tokens": [
+            {
+              "ga": "Beidh",
+              "gloss": "there will be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "léamh",
+              "gloss": "a reading",
+              "lemma": "léigh"
+            },
+            {
+              "ga": "filíochta",
+              "gloss": "of poetry",
+              "lemma": "filíocht"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "ceol",
+              "gloss": "music",
+              "lemma": "ceol"
+            },
+            {
+              "ga": "fidle",
+              "gloss": "of fiddle",
+              "lemma": "fidil"
+            },
+            {
+              "ga": "ar siúl",
+              "gloss": "taking place",
+              "lemma": "siúl"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "chaifé",
+              "gloss": "café",
+              "lemma": "caifé"
+            },
+            {
+              "ga": "thíos staighre",
+              "gloss": "downstairs",
+              "lemma": "staighre"
+            },
+            {
+              "ga": "ina dhiaidh sin",
+              "gloss": "afterwards",
+              "lemma": "diaidh",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "Caoimhín",
+          "irish": "Iontach ar fad, suífidh muid le chéile ag bord cúil!",
+          "english": "Wonderful altogether, we will sit together at a back table!",
+          "tokens": [
+            {
+              "ga": "Iontach",
+              "gloss": "wonderful",
+              "lemma": "iontach"
+            },
+            {
+              "ga": "ar fad",
+              "gloss": "altogether",
+              "lemma": "fad",
+              "punctuation": ","
+            },
+            {
+              "ga": "suífidh",
+              "gloss": "will sit",
+              "lemma": "suigh"
+            },
+            {
+              "ga": "muid",
+              "gloss": "we",
+              "lemma": "muid"
+            },
+            {
+              "ga": "le chéile",
+              "gloss": "together",
+              "lemma": "céile"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "bord",
+              "gloss": "a table",
+              "lemma": "bord"
+            },
+            {
+              "ga": "cúil",
+              "gloss": "back / rear",
+              "lemma": "cúl",
+              "punctuation": "!"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Cá raibh Caoimhín ag obair ó mhí Eanáir?",
+          "promptLanguage": "ga",
+          "options": [
+            "I nDoire",
+            "I nGlaschú",
+            "I Londain",
+            "I nGaoth Dobhair"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Deir Caoimhín in abairt 2 go raibh sé thar lear 'i nGlaschú ag obair ó mhí Eanáir'.",
+          "evidenceSentenceId": "s2"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Cosnaíonn an bailiúchán gearrscéalta cúig euro dhéag.",
+          "promptLanguage": "ga",
+          "correctAnswer": "not-mentioned",
+          "explanation": "Ní luaitear praghas an leabhair sa chomhrá."
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a mhíníonn cad é ábhar an leabhair nua.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s4"],
+          "explanation": "Míníonn abairt 4 gur bailiúchán gearrscéalta faoi stair Bhóthar na bhFál atá ann."
+        }
+      ]
+    }
+  ]
+}

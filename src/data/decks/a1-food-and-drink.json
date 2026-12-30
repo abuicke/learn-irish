@@ -1,0 +1,1272 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "a1-food-and-drink",
+    "title": "Food & Drink",
+    "description": "Ordering in cafés, everyday meals, groceries, likes and dislikes with the copula, and polite requests.",
+    "difficulty": "A1",
+    "topic": "Food & Drink",
+    "topicSlug": "food-and-drink",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "a1-food-and-drink-01",
+      "irish": "Is maith liom úlla dearga agus cáis.",
+      "english": "I like red apples and cheese.",
+      "acceptedEnglish": [
+        "I enjoy red apples and cheese."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["copula", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Is",
+          "gloss": "is (copula)",
+          "lemma": "is"
+        },
+        {
+          "ga": "maith",
+          "gloss": "good",
+          "lemma": "maith",
+          "note": "'Is maith le X' literally 'X deems good' = X likes"
+        },
+        {
+          "ga": "liom",
+          "gloss": "with me",
+          "lemma": "le",
+          "note": "Prepositional pronoun: le + mé"
+        },
+        {
+          "ga": "úlla",
+          "gloss": "apples",
+          "lemma": "úll"
+        },
+        {
+          "ga": "dearga",
+          "gloss": "red (plural)",
+          "lemma": "dearg",
+          "note": "Plural adjective adds '-a' to agree with plural noun 'úlla'"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "cáis",
+          "gloss": "cheese",
+          "lemma": "cáis",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-02",
+      "irish": "Ní maith léi bainne ina cuid tae.",
+      "english": "She does not like milk in her tea.",
+      "acceptedEnglish": [
+        "She doesn't like milk in her tea."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["copula", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ní",
+          "gloss": "is not (copula)",
+          "lemma": "is",
+          "note": "Negative copula; does not lenite 'maith' in 'ní maith le'"
+        },
+        {
+          "ga": "maith",
+          "gloss": "good",
+          "lemma": "maith"
+        },
+        {
+          "ga": "léi",
+          "gloss": "with her",
+          "lemma": "le",
+          "note": "Prepositional pronoun: le + sí"
+        },
+        {
+          "ga": "bainne",
+          "gloss": "milk",
+          "lemma": "bainne"
+        },
+        {
+          "ga": "ina",
+          "gloss": "in her",
+          "lemma": "i",
+          "note": "Preposition 'i' + feminine possessive 'a' (no lenition on 'cuid')"
+        },
+        {
+          "ga": "cuid",
+          "gloss": "portion / share of",
+          "lemma": "cuid",
+          "note": "'cuid' is used with possessives before mass nouns like food and drink"
+        },
+        {
+          "ga": "tae",
+          "gloss": "tea",
+          "lemma": "tae",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-03",
+      "irish": "An maith leat iasc úr?",
+      "english": "Do you like fresh fish?",
+      "acceptedEnglish": [],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["copula", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "An",
+          "gloss": "is? (copula question)",
+          "lemma": "is",
+          "note": "Interrogative present copula"
+        },
+        {
+          "ga": "maith",
+          "gloss": "good",
+          "lemma": "maith"
+        },
+        {
+          "ga": "leat",
+          "gloss": "with you",
+          "lemma": "le",
+          "note": "Prepositional pronoun: le + tú"
+        },
+        {
+          "ga": "iasc",
+          "gloss": "fish",
+          "lemma": "iasc"
+        },
+        {
+          "ga": "úr",
+          "gloss": "fresh",
+          "lemma": "úr",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-04",
+      "irish": "Ithim ubh bhruite agus tósta gach maidin.",
+      "english": "I eat a boiled egg and toast every morning.",
+      "acceptedEnglish": [
+        "Every morning I eat a boiled egg and toast."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ithim",
+          "gloss": "I eat",
+          "lemma": "ith",
+          "note": "1st person singular synthetic present of 'ith'"
+        },
+        {
+          "ga": "ubh",
+          "gloss": "an egg",
+          "lemma": "ubh"
+        },
+        {
+          "ga": "bhruite",
+          "gloss": "boiled",
+          "lemma": "bruite",
+          "note": "Séimhiú on adjective 'bruite' modifying feminine noun 'ubh'"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "tósta",
+          "gloss": "toast",
+          "lemma": "tósta"
+        },
+        {
+          "ga": "gach",
+          "gloss": "every",
+          "lemma": "gach"
+        },
+        {
+          "ga": "maidin",
+          "gloss": "morning",
+          "lemma": "maidin",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-05",
+      "irish": "Ólann Eoin sú oráiste ag an mbricfeasta.",
+      "english": "Eoin drinks orange juice at breakfast.",
+      "acceptedEnglish": [
+        "Eoin drinks orange juice for breakfast."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ólann",
+          "gloss": "drinks",
+          "lemma": "ól"
+        },
+        {
+          "ga": "Eoin",
+          "gloss": "Eoin",
+          "lemma": "Eoin"
+        },
+        {
+          "ga": "sú",
+          "gloss": "juice",
+          "lemma": "sú"
+        },
+        {
+          "ga": "oráiste",
+          "gloss": "orange",
+          "lemma": "oráiste"
+        },
+        {
+          "ga": "ag",
+          "gloss": "at",
+          "lemma": "ag"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "mbricfeasta",
+          "gloss": "breakfast",
+          "lemma": "bricfeasta",
+          "note": "Urú ('m-') on 'bricfeasta' after 'ag an'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-06",
+      "irish": "Níl aon siúcra sa chaife seo.",
+      "english": "There is no sugar in this coffee.",
+      "acceptedEnglish": [
+        "There isn't any sugar in this coffee.",
+        "There is not any sugar in this coffee."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Níl",
+          "gloss": "there is not",
+          "lemma": "bí"
+        },
+        {
+          "ga": "aon",
+          "gloss": "any",
+          "lemma": "aon",
+          "note": "'aon' does not lenite nouns starting with d, t, s"
+        },
+        {
+          "ga": "siúcra",
+          "gloss": "sugar",
+          "lemma": "siúcra"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i",
+          "note": "'sa' triggers séimhiú"
+        },
+        {
+          "ga": "chaife",
+          "gloss": "coffee",
+          "lemma": "caife",
+          "note": "Séimhiú on 'caife' after 'sa'"
+        },
+        {
+          "ga": "seo",
+          "gloss": "this",
+          "lemma": "seo",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-07",
+      "irish": "Tabhair dom gloine uisce, le do thoil.",
+      "english": "Give me a glass of water, please.",
+      "acceptedEnglish": [
+        "Please give me a glass of water.",
+        "Give me a glass of water please."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tabhair",
+          "gloss": "give",
+          "lemma": "tabhair",
+          "note": "2nd person singular imperative of irregular verb 'tabhair'"
+        },
+        {
+          "ga": "dom",
+          "gloss": "to me",
+          "lemma": "do",
+          "note": "Prepositional pronoun: do + mé"
+        },
+        {
+          "ga": "gloine",
+          "gloss": "a glass",
+          "lemma": "gloine"
+        },
+        {
+          "ga": "uisce",
+          "gloss": "of water",
+          "lemma": "uisce",
+          "punctuation": ","
+        },
+        {
+          "ga": "le",
+          "gloss": "with",
+          "lemma": "le"
+        },
+        {
+          "ga": "do",
+          "gloss": "your",
+          "lemma": "do"
+        },
+        {
+          "ga": "thoil",
+          "gloss": "will (please)",
+          "lemma": "toil",
+          "note": "Séimhiú on 'toil' after possessive 'do'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-08",
+      "irish": "Cá bhfuil an t-im agus an t-arán?",
+      "english": "Where are the butter and the bread?",
+      "acceptedEnglish": [
+        "Where is the butter and the bread?",
+        "Where's the butter and the bread?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cá",
+          "gloss": "where",
+          "lemma": "cá",
+          "note": "Interrogative 'cá' triggers urú and takes dependent verb forms"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "is / are",
+          "lemma": "bí",
+          "note": "Dependent present of 'bí' with urú after 'Cá'"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "t-im",
+          "gloss": "butter",
+          "lemma": "im",
+          "note": "Prefix 't-' on masculine vowel-initial noun 'im' after 'an'"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "t-arán",
+          "gloss": "bread",
+          "lemma": "arán",
+          "note": "Prefix 't-' on masculine vowel-initial noun 'arán' after 'an'",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-09",
+      "irish": "Tá an piobar agus an salann ar an mbord.",
+      "english": "The pepper and the salt are on the table.",
+      "acceptedEnglish": [
+        "The pepper and salt are on the table."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "are",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "piobar",
+          "gloss": "pepper",
+          "lemma": "piobar"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "salann",
+          "gloss": "salt",
+          "lemma": "salann",
+          "note": "Masculine 's-' noun does not take 't-' after 'an'"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "mbord",
+          "gloss": "table",
+          "lemma": "bord",
+          "note": "Urú ('m-') on 'bord' after 'ar an'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-10",
+      "irish": "Bíonn dinnéar te againn ag a sé a chlog.",
+      "english": "We have a hot dinner at six o'clock.",
+      "acceptedEnglish": [
+        "We have a warm dinner at six o'clock.",
+        "We usually have a hot dinner at six o'clock."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bíonn",
+          "gloss": "is (habitually)",
+          "lemma": "bí",
+          "note": "Habitual present of 'bí'"
+        },
+        {
+          "ga": "dinnéar",
+          "gloss": "dinner",
+          "lemma": "dinnéar"
+        },
+        {
+          "ga": "te",
+          "gloss": "hot / warm",
+          "lemma": "te"
+        },
+        {
+          "ga": "againn",
+          "gloss": "at us (we have)",
+          "lemma": "ag",
+          "note": "Prepositional pronoun: ag + sinn/muid"
+        },
+        {
+          "ga": "ag",
+          "gloss": "at",
+          "lemma": "ag"
+        },
+        {
+          "ga": "a sé",
+          "gloss": "six",
+          "lemma": "sé"
+        },
+        {
+          "ga": "a chlog",
+          "gloss": "o'clock",
+          "lemma": "clog",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-11",
+      "irish": "Ní ithim feoil ar chor ar bith.",
+      "english": "I do not eat meat at all.",
+      "acceptedEnglish": [
+        "I don't eat meat at all."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["everyday"],
+      "tokens": [
+        {
+          "ga": "Ní",
+          "gloss": "do not",
+          "lemma": "ní"
+        },
+        {
+          "ga": "ithim",
+          "gloss": "I eat",
+          "lemma": "ith"
+        },
+        {
+          "ga": "feoil",
+          "gloss": "meat",
+          "lemma": "feoil"
+        },
+        {
+          "ga": "ar chor ar bith",
+          "gloss": "at all",
+          "lemma": "cor",
+          "note": "Emphatic negative idiom 'ar chor ar bith' = at all",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-12",
+      "irish": "Tá an bhialann bheag sin an-ghnóthach anocht.",
+      "english": "That small restaurant is very busy tonight.",
+      "acceptedEnglish": [
+        "That little restaurant is very busy tonight."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhialann",
+          "gloss": "restaurant",
+          "lemma": "bialann",
+          "note": "Séimhiú on feminine noun 'bialann' after definite article 'an'"
+        },
+        {
+          "ga": "bheag",
+          "gloss": "small",
+          "lemma": "beag",
+          "note": "Séimhiú on adjective 'beag' agreeing with feminine noun 'bialann'"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin"
+        },
+        {
+          "ga": "an-ghnóthach",
+          "gloss": "very busy",
+          "lemma": "gnóthach",
+          "note": "Intensive prefix 'an-' triggers séimhiú on 'gnóthach'"
+        },
+        {
+          "ga": "anocht",
+          "gloss": "tonight",
+          "lemma": "anocht",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-13",
+      "irish": "An bhfuil tart ar an bpáiste?",
+      "english": "Is the child thirsty?",
+      "acceptedEnglish": [],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "An",
+          "gloss": "(question)",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "tart",
+          "gloss": "thirst",
+          "lemma": "tart"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bpáiste",
+          "gloss": "child",
+          "lemma": "páiste",
+          "note": "Urú ('b-') on 'páiste' after 'ar an'",
+          "punctuation": "?"
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "a1-food-and-drink-p1",
+      "title": "Sa Bhácús i gCill Chainnigh",
+      "format": "dialogue",
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["copula", "prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Báicéir",
+          "irish": "Maidin mhaith! Cad atá uait inniu?",
+          "english": "Good morning! What would you like today?",
+          "tokens": [
+            {
+              "ga": "Maidin",
+              "gloss": "morning",
+              "lemma": "maidin"
+            },
+            {
+              "ga": "mhaith",
+              "gloss": "good",
+              "lemma": "maith",
+              "note": "Séimhiú on 'maith' modifying feminine noun 'maidin'",
+              "punctuation": "!"
+            },
+            {
+              "ga": "Cad",
+              "gloss": "what",
+              "lemma": "cad"
+            },
+            {
+              "ga": "atá",
+              "gloss": "that is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "uait",
+              "gloss": "from you (you want)",
+              "lemma": "ó",
+              "note": "Prepositional pronoun: ó + tú ('tá X uait' = you want/need X)"
+            },
+            {
+              "ga": "inniu",
+              "gloss": "today",
+              "lemma": "inniu",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Róisín",
+          "irish": "Ba mhaith liom builín aráin agus dhá scón te.",
+          "english": "I would like a loaf of bread and two warm scones.",
+          "tokens": [
+            {
+              "ga": "Ba mhaith",
+              "gloss": "would be good",
+              "lemma": "maith"
+            },
+            {
+              "ga": "liom",
+              "gloss": "with me",
+              "lemma": "le"
+            },
+            {
+              "ga": "builín",
+              "gloss": "a loaf",
+              "lemma": "builín"
+            },
+            {
+              "ga": "aráin",
+              "gloss": "of bread",
+              "lemma": "arán",
+              "note": "Genitive singular of 'arán'"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "dhá",
+              "gloss": "two",
+              "lemma": "dhá"
+            },
+            {
+              "ga": "scón",
+              "gloss": "scones",
+              "lemma": "scón",
+              "note": "Singular form used after 'dhá' ('sc-' resists lenition)"
+            },
+            {
+              "ga": "te",
+              "gloss": "warm / hot",
+              "lemma": "te",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Báicéir",
+          "irish": "Tá subh shú talún dheas againn freisin.",
+          "english": "We also have nice strawberry jam.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "subh",
+              "gloss": "jam",
+              "lemma": "subh"
+            },
+            {
+              "ga": "shú talún",
+              "gloss": "of strawberry",
+              "lemma": "sú",
+              "note": "Séimhiú on genitive modifier after feminine noun 'subh'"
+            },
+            {
+              "ga": "dheas",
+              "gloss": "nice",
+              "lemma": "deas",
+              "note": "Séimhiú on adjective 'deas' agreeing with feminine 'subh'"
+            },
+            {
+              "ga": "againn",
+              "gloss": "at us (we have)",
+              "lemma": "ag"
+            },
+            {
+              "ga": "freisin",
+              "gloss": "also / too",
+              "lemma": "freisin",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Róisín",
+          "irish": "Is breá le mo mháthair subh, mar sin glacfaidh mé próca amháin.",
+          "english": "My mother loves jam, so I will take one jar.",
+          "tokens": [
+            {
+              "ga": "Is breá",
+              "gloss": "loves",
+              "lemma": "breá"
+            },
+            {
+              "ga": "le",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "mo",
+              "gloss": "my",
+              "lemma": "mo"
+            },
+            {
+              "ga": "mháthair",
+              "gloss": "mother",
+              "lemma": "máthair"
+            },
+            {
+              "ga": "subh",
+              "gloss": "jam",
+              "lemma": "subh",
+              "punctuation": ","
+            },
+            {
+              "ga": "mar sin",
+              "gloss": "so / therefore",
+              "lemma": "sin"
+            },
+            {
+              "ga": "glacfaidh",
+              "gloss": "will take",
+              "lemma": "glac"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "próca",
+              "gloss": "a jar",
+              "lemma": "próca"
+            },
+            {
+              "ga": "amháin",
+              "gloss": "one",
+              "lemma": "amháin",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Báicéir",
+          "irish": "Sin naoi n-euro ar fad, le do thoil.",
+          "english": "That is nine euros altogether, please.",
+          "tokens": [
+            {
+              "ga": "Sin",
+              "gloss": "that is",
+              "lemma": "sin"
+            },
+            {
+              "ga": "naoi",
+              "gloss": "nine",
+              "lemma": "naoi",
+              "note": "Numbers 7–10 trigger urú ('n-' before vowels)"
+            },
+            {
+              "ga": "n-euro",
+              "gloss": "euros",
+              "lemma": "euro",
+              "note": "Urú ('n-') on vowel-initial 'euro' after 'naoi'"
+            },
+            {
+              "ga": "ar fad",
+              "gloss": "altogether / in total",
+              "lemma": "fad",
+              "punctuation": ","
+            },
+            {
+              "ga": "le do thoil",
+              "gloss": "please",
+              "lemma": "toil",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Why does Róisín decide to buy a jar of jam?",
+          "promptLanguage": "en",
+          "options": [
+            "It is half price today",
+            "Her mother loves jam",
+            "The baker ran out of butter",
+            "She is making a cake tonight"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Róisín says 'Is breá le mo mháthair subh' (My mother loves jam).",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Róisín pays for the bakery items with a bank card.",
+          "promptLanguage": "en",
+          "correctAnswer": "not-mentioned",
+          "explanation": "The baker gives the total of nine euros, without mentioning whether Róisín pays by cash or card."
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence where the baker states the total price.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s5"],
+          "explanation": "'Sin naoi n-euro ar fad' means 'That is nine euros altogether'."
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink-p2",
+      "title": "Biachlár Lóin na Scoile",
+      "format": "notice",
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Osclaíonn ceaintín na scoile i Luimneach ag a haon a chlog gach lá.",
+          "english": "The school canteen in Limerick opens at one o'clock every day.",
+          "tokens": [
+            {
+              "ga": "Osclaíonn",
+              "gloss": "opens",
+              "lemma": "oscail"
+            },
+            {
+              "ga": "ceaintín",
+              "gloss": "canteen",
+              "lemma": "ceaintín"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "scoile",
+              "gloss": "school",
+              "lemma": "scoil",
+              "note": "Genitive singular of feminine noun 'scoil'"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "Luimneach",
+              "gloss": "Limerick",
+              "lemma": "Luimneach"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "a haon",
+              "gloss": "one",
+              "lemma": "aon",
+              "note": "Particle 'a' prefixes 'h-' to vowel-initial numbers"
+            },
+            {
+              "ga": "a chlog",
+              "gloss": "o'clock",
+              "lemma": "clog"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "lá",
+              "gloss": "day",
+              "lemma": "lá",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Bíonn anraith glasraí te ar fáil Dé Luain agus Dé Máirt.",
+          "english": "Hot vegetable soup is available on Monday and Tuesday.",
+          "tokens": [
+            {
+              "ga": "Bíonn",
+              "gloss": "is (habitually)",
+              "lemma": "bí"
+            },
+            {
+              "ga": "anraith",
+              "gloss": "soup",
+              "lemma": "anraith"
+            },
+            {
+              "ga": "glasraí",
+              "gloss": "of vegetables",
+              "lemma": "glasra"
+            },
+            {
+              "ga": "te",
+              "gloss": "hot",
+              "lemma": "te"
+            },
+            {
+              "ga": "ar fáil",
+              "gloss": "available",
+              "lemma": "faigh"
+            },
+            {
+              "ga": "Dé Luain",
+              "gloss": "on Monday",
+              "lemma": "Luan"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "Dé Máirt",
+              "gloss": "on Tuesday",
+              "lemma": "Máirt",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Dé hAoine, bíonn iasc úr agus prátaí rósta ar an mbiachlár.",
+          "english": "On Friday, fresh fish and roast potatoes are on the menu.",
+          "tokens": [
+            {
+              "ga": "Dé hAoine",
+              "gloss": "on Friday",
+              "lemma": "Aoine",
+              "punctuation": ","
+            },
+            {
+              "ga": "bíonn",
+              "gloss": "are (habitually)",
+              "lemma": "bí"
+            },
+            {
+              "ga": "iasc",
+              "gloss": "fish",
+              "lemma": "iasc"
+            },
+            {
+              "ga": "úr",
+              "gloss": "fresh",
+              "lemma": "úr"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "prátaí",
+              "gloss": "potatoes",
+              "lemma": "práta"
+            },
+            {
+              "ga": "rósta",
+              "gloss": "roast / roasted",
+              "lemma": "rósta"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "mbiachlár",
+              "gloss": "menu",
+              "lemma": "biachlár",
+              "note": "Urú ('m-') on 'biachlár' after 'ar an'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Faigheann gach dalta torthaí agus uisce saor in aisce leis an lón.",
+          "english": "Every pupil gets free fruit and water with lunch.",
+          "tokens": [
+            {
+              "ga": "Faigheann",
+              "gloss": "gets",
+              "lemma": "faigh",
+              "note": "Present tense of irregular verb 'faigh'"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "dalta",
+              "gloss": "pupil / student",
+              "lemma": "dalta"
+            },
+            {
+              "ga": "torthaí",
+              "gloss": "fruit",
+              "lemma": "toradh"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "uisce",
+              "gloss": "water",
+              "lemma": "uisce"
+            },
+            {
+              "ga": "saor in aisce",
+              "gloss": "free of charge",
+              "lemma": "saor"
+            },
+            {
+              "ga": "leis",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "lón",
+              "gloss": "lunch",
+              "lemma": "lón",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Cosnaíonn cartán bainne euro amháin ag an gcuntar.",
+          "english": "A carton of milk costs one euro at the counter.",
+          "tokens": [
+            {
+              "ga": "Cosnaíonn",
+              "gloss": "costs",
+              "lemma": "cosain"
+            },
+            {
+              "ga": "cartán",
+              "gloss": "a carton",
+              "lemma": "cartán"
+            },
+            {
+              "ga": "bainne",
+              "gloss": "of milk",
+              "lemma": "bainne"
+            },
+            {
+              "ga": "euro",
+              "gloss": "euro",
+              "lemma": "euro"
+            },
+            {
+              "ga": "amháin",
+              "gloss": "one",
+              "lemma": "amháin"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "gcuntar",
+              "gloss": "counter",
+              "lemma": "cuntar",
+              "note": "Urú ('g-') on 'cuntar' after 'ag an'",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "What meal is served in the canteen on Fridays?",
+          "promptLanguage": "en",
+          "options": [
+            "Hot vegetable soup",
+            "Roast chicken and carrots",
+            "Fresh fish and roast potatoes",
+            "Cheese sandwiches"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "Sentence 3 states that 'iasc úr agus prátaí rósta' (fresh fish and roast potatoes) are on the Friday menu.",
+          "evidenceSentenceId": "s3"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Milk is included free of charge with lunch.",
+          "promptLanguage": "en",
+          "correctAnswer": "false",
+          "explanation": "Fruit and water are free, whereas sentence 5 states a carton of milk costs one euro.",
+          "evidenceSentenceId": "s5"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence that tells pupils what time the canteen opens.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s1"],
+          "explanation": "Sentence 1 states the canteen opens 'ag a haon a chlog gach lá' (at one o'clock every day)."
+        }
+      ]
+    }
+  ]
+}
