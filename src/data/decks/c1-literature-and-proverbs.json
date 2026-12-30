@@ -1,0 +1,2727 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "c1-literature-and-proverbs",
+    "title": "Literature & Proverbs",
+    "description": "Traditional seanfhocail, present subjunctive wishes (go + urú), literary narrative register, figurative idioms, and poetic critique.",
+    "difficulty": "C1",
+    "topic": "Literature & Proverbs",
+    "topicSlug": "literature-and-proverbs",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "c1-literature-and-proverbs-01",
+      "irish": "Ní neart go cur le chéile, mar a deir an seanfhocal cáiliúil.",
+      "english": "There is no strength without unity, as the famous proverb says.",
+      "acceptedEnglish": [
+        "Unity is strength, as the famous proverb goes.",
+        "There is no strength until pulling together, as the famous proverb says."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["copula", "irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ní",
+          "gloss": "is not (copula)",
+          "lemma": "is"
+        },
+        {
+          "ga": "neart",
+          "gloss": "strength",
+          "lemma": "neart"
+        },
+        {
+          "ga": "go",
+          "gloss": "until / without",
+          "lemma": "go"
+        },
+        {
+          "ga": "cur le chéile",
+          "gloss": "pulling together / unity",
+          "lemma": "cuir",
+          "note": "Proverb 'Ní neart go cur le chéile' = Unity is strength",
+          "punctuation": ","
+        },
+        {
+          "ga": "mar",
+          "gloss": "as",
+          "lemma": "mar"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "deir",
+          "gloss": "says",
+          "lemma": "abair"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "seanfhocal",
+          "gloss": "proverb",
+          "lemma": "seanfhocal"
+        },
+        {
+          "ga": "cáiliúil",
+          "gloss": "famous",
+          "lemma": "cáiliúil",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-02",
+      "irish": "Go dtuga Dia slán abhaile na hiascairí atá amuigh ar an bhfarraige mhór anocht.",
+      "english": "May God bring safely home the fishermen who are out on the open sea tonight.",
+      "acceptedEnglish": [
+        "May God bring the fishermen who are out on the high seas tonight home safely."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Go",
+          "gloss": "may (subjunctive)",
+          "lemma": "go",
+          "note": "Optative subjunctive particle triggering urú"
+        },
+        {
+          "ga": "dtuga",
+          "gloss": "bring / grant",
+          "lemma": "tabhair",
+          "note": "Present subjunctive (modh foshuiteach) of 'tabhair' with urú ('d-') after 'go'"
+        },
+        {
+          "ga": "Dia",
+          "gloss": "God",
+          "lemma": "Dia"
+        },
+        {
+          "ga": "slán",
+          "gloss": "safe",
+          "lemma": "slán"
+        },
+        {
+          "ga": "abhaile",
+          "gloss": "home",
+          "lemma": "baile"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "hiascairí",
+          "gloss": "fishermen",
+          "lemma": "iascaire",
+          "note": "Prefix 'h-' on vowel-initial plural after 'na'"
+        },
+        {
+          "ga": "atá",
+          "gloss": "who are",
+          "lemma": "bí"
+        },
+        {
+          "ga": "amuigh",
+          "gloss": "out",
+          "lemma": "amuigh"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhfarraige",
+          "gloss": "sea",
+          "lemma": "farraige",
+          "note": "Urú ('bh-') on feminine 'farraige' after 'ar an'"
+        },
+        {
+          "ga": "mhór",
+          "gloss": "great / open",
+          "lemma": "mór",
+          "note": "Séimhiú on adjective modifying feminine 'farraige'"
+        },
+        {
+          "ga": "anocht",
+          "gloss": "tonight",
+          "lemma": "anocht",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-03",
+      "irish": "Nár laga Dia do lámh, a chara dhílis, tar éis na cabhrach go léir a thug tú dúinn.",
+      "english": "May God never weaken your hand, dear friend, after all the help you gave us.",
+      "acceptedEnglish": [
+        "More power to your elbow, dear friend, after all the help that you gave us.",
+        "May God not weaken your hand, dear friend, after all the help you have given us."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Nár",
+          "gloss": "may not (negative subjunctive)",
+          "lemma": "nár",
+          "note": "Negative optative subjunctive particle"
+        },
+        {
+          "ga": "laga",
+          "gloss": "weaken",
+          "lemma": "lagaigh",
+          "note": "Present subjunctive of 'lagaigh' ('Nár laga Dia do lámh' = traditional blessing of gratitude)"
+        },
+        {
+          "ga": "Dia",
+          "gloss": "God",
+          "lemma": "Dia"
+        },
+        {
+          "ga": "do",
+          "gloss": "your",
+          "lemma": "do"
+        },
+        {
+          "ga": "lámh",
+          "gloss": "hand",
+          "lemma": "lámh",
+          "punctuation": ","
+        },
+        {
+          "ga": "a",
+          "gloss": "(vocative)",
+          "lemma": "a"
+        },
+        {
+          "ga": "chara",
+          "gloss": "friend",
+          "lemma": "cara"
+        },
+        {
+          "ga": "dhílis",
+          "gloss": "dear / faithful",
+          "lemma": "dílis",
+          "note": "Adjectives in the vocative singular take séimhiú even with masculine nouns",
+          "punctuation": ","
+        },
+        {
+          "ga": "tar éis",
+          "gloss": "after",
+          "lemma": "éis"
+        },
+        {
+          "ga": "na",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "cabhrach",
+          "gloss": "help",
+          "lemma": "cabhair",
+          "note": "5th-declension genitive singular of 'cabhair'"
+        },
+        {
+          "ga": "go léir",
+          "gloss": "all",
+          "lemma": "léir"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "thug",
+          "gloss": "gave",
+          "lemma": "tabhair"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú"
+        },
+        {
+          "ga": "dúinn",
+          "gloss": "to us",
+          "lemma": "do",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-04",
+      "irish": "An té nach bhfuil láidir, ní foláir dó a bheith glic.",
+      "english": "The person who is not strong must be clever.",
+      "acceptedEnglish": [
+        "Whoever is not strong must be cunning.",
+        "He who is not strong must be clever."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "copula", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "An té",
+          "gloss": "the person / whoever",
+          "lemma": "té"
+        },
+        {
+          "ga": "nach",
+          "gloss": "who not",
+          "lemma": "nach"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "láidir",
+          "gloss": "strong",
+          "lemma": "láidir",
+          "punctuation": ","
+        },
+        {
+          "ga": "ní foláir",
+          "gloss": "must / is necessary",
+          "lemma": "foláir"
+        },
+        {
+          "ga": "dó",
+          "gloss": "for him",
+          "lemma": "do"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "bheith",
+          "gloss": "be",
+          "lemma": "bí"
+        },
+        {
+          "ga": "glic",
+          "gloss": "clever / cunning",
+          "lemma": "glic",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-05",
+      "irish": "Is maith an scáthán súil charad nuair a bhíonn comhairle mhacánta uait.",
+      "english": "A friend's eye is a good mirror when you need honest advice.",
+      "acceptedEnglish": [
+        "The eye of a friend is a good mirror when you want honest advice."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["copula", "prepositional-pronouns", "mutations", "irregular-verbs"],
+      "tokens": [
+        {
+          "ga": "Is maith",
+          "gloss": "is good",
+          "lemma": "maith"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "scáthán",
+          "gloss": "mirror",
+          "lemma": "scáthán"
+        },
+        {
+          "ga": "súil",
+          "gloss": "eye",
+          "lemma": "súil"
+        },
+        {
+          "ga": "charad",
+          "gloss": "of a friend",
+          "lemma": "cara",
+          "note": "5th-declension genitive singular 'carad' with séimhiú after feminine 'súil'"
+        },
+        {
+          "ga": "nuair",
+          "gloss": "when",
+          "lemma": "nuair"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "bhíonn",
+          "gloss": "is (habitually)",
+          "lemma": "bí"
+        },
+        {
+          "ga": "comhairle",
+          "gloss": "advice",
+          "lemma": "comhairle"
+        },
+        {
+          "ga": "mhacánta",
+          "gloss": "honest",
+          "lemma": "macánta",
+          "note": "Séimhiú modifying feminine noun 'comhairle'"
+        },
+        {
+          "ga": "uait",
+          "gloss": "from you (needed by you)",
+          "lemma": "ó",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-06",
+      "irish": "Sna cuimhní cinn sin, tugtar léargas géar ar shaol crua mhuintir na mBlascaod.",
+      "english": "In those memoirs, a sharp insight is given into the hard life of the people of the Blaskets.",
+      "acceptedEnglish": [
+        "In those memoirs, a keen insight into the harsh life of the Blasket Islanders is given."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Sna",
+          "gloss": "in the (plural)",
+          "lemma": "i"
+        },
+        {
+          "ga": "cuimhní cinn",
+          "gloss": "memoirs",
+          "lemma": "cuimhne"
+        },
+        {
+          "ga": "sin",
+          "gloss": "those",
+          "lemma": "sin",
+          "punctuation": ","
+        },
+        {
+          "ga": "tugtar",
+          "gloss": "is given",
+          "lemma": "tabhair"
+        },
+        {
+          "ga": "léargas",
+          "gloss": "insight",
+          "lemma": "léargas"
+        },
+        {
+          "ga": "géar",
+          "gloss": "sharp / keen",
+          "lemma": "géar"
+        },
+        {
+          "ga": "ar",
+          "gloss": "into / on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "shaol",
+          "gloss": "life",
+          "lemma": "saol"
+        },
+        {
+          "ga": "crua",
+          "gloss": "hard",
+          "lemma": "crua"
+        },
+        {
+          "ga": "mhuintir",
+          "gloss": "of the people",
+          "lemma": "muintir"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "mBlascaod",
+          "gloss": "Blasket Islands",
+          "lemma": "Blascaod",
+          "note": "Urú ('m-') on genitive plural after 'na'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-07",
+      "irish": "Go gcúití Dia do chineáltas leat, a Ghráinne, ní dhéanfaimid dearmad go deo ar a ndearna tú.",
+      "english": "May God repay your kindness, Gráinne, we will never forget what you did.",
+      "acceptedEnglish": [
+        "May God reward you for your kindness, Gráinne, we will never forget all that you did."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Go",
+          "gloss": "may (subjunctive)",
+          "lemma": "go"
+        },
+        {
+          "ga": "gcúití",
+          "gloss": "repay / reward",
+          "lemma": "cúitigh",
+          "note": "2nd-conjugation present subjunctive of 'cúitigh' with urú ('g-') after 'go'"
+        },
+        {
+          "ga": "Dia",
+          "gloss": "God",
+          "lemma": "Dia"
+        },
+        {
+          "ga": "do",
+          "gloss": "your",
+          "lemma": "do"
+        },
+        {
+          "ga": "chineáltas",
+          "gloss": "kindness",
+          "lemma": "cineáltas"
+        },
+        {
+          "ga": "leat",
+          "gloss": "to you",
+          "lemma": "le",
+          "punctuation": ","
+        },
+        {
+          "ga": "a",
+          "gloss": "(vocative)",
+          "lemma": "a"
+        },
+        {
+          "ga": "Ghráinne",
+          "gloss": "Gráinne",
+          "lemma": "Gráinne",
+          "punctuation": ","
+        },
+        {
+          "ga": "ní",
+          "gloss": "not",
+          "lemma": "ní"
+        },
+        {
+          "ga": "dhéanfaimid",
+          "gloss": "we will make",
+          "lemma": "déan"
+        },
+        {
+          "ga": "dearmad",
+          "gloss": "forgetting",
+          "lemma": "dearmad"
+        },
+        {
+          "ga": "go deo",
+          "gloss": "ever / forever",
+          "lemma": "deo"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on / of",
+          "lemma": "ar"
+        },
+        {
+          "ga": "a",
+          "gloss": "what / all that",
+          "lemma": "a",
+          "note": "Headless relative pronoun 'a' ('all that / what') triggers urú"
+        },
+        {
+          "ga": "ndearna",
+          "gloss": "did",
+          "lemma": "déan",
+          "note": "Dependent past of 'déan' with urú ('n-') after 'a'"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-08",
+      "irish": "Is annamh a léitear dán ina mbaintear leas chomh híogair sin as meafair an dúlra.",
+      "english": "Rarely does one read a poem in which such delicate use is made of the metaphors of nature.",
+      "acceptedEnglish": [
+        "Seldom is a poem read where such sensitive use is made of nature metaphors."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["copula", "mutations"],
+      "tokens": [
+        {
+          "ga": "Is annamh",
+          "gloss": "rarely / seldom",
+          "lemma": "annamh"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "léitear",
+          "gloss": "is read",
+          "lemma": "léigh"
+        },
+        {
+          "ga": "dán",
+          "gloss": "a poem",
+          "lemma": "dán"
+        },
+        {
+          "ga": "ina",
+          "gloss": "in which",
+          "lemma": "i"
+        },
+        {
+          "ga": "mbaintear",
+          "gloss": "is made",
+          "lemma": "bain"
+        },
+        {
+          "ga": "leas",
+          "gloss": "use",
+          "lemma": "leas"
+        },
+        {
+          "ga": "chomh",
+          "gloss": "such / so",
+          "lemma": "chomh"
+        },
+        {
+          "ga": "híogair",
+          "gloss": "delicate / sensitive",
+          "lemma": "íogair",
+          "note": "Prefix 'h-' on vowel-initial adjective after 'chomh'"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin"
+        },
+        {
+          "ga": "as",
+          "gloss": "of",
+          "lemma": "as"
+        },
+        {
+          "ga": "meafair",
+          "gloss": "metaphors",
+          "lemma": "meafar"
+        },
+        {
+          "ga": "an",
+          "gloss": "of",
+          "lemma": "an"
+        },
+        {
+          "ga": "dúlra",
+          "gloss": "nature",
+          "lemma": "dúlra",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-09",
+      "irish": "Bíonn dhá insint ar gach scéal, agus b'fhearr éisteacht leis an dá thaobh sula dtabharfá breith.",
+      "english": "There are two sides to every story, and it would be better to listen to both sides before passing judgement.",
+      "acceptedEnglish": [
+        "Every story has two versions, and it would be best to hear both sides before you pass judgment."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "copula", "mutations"],
+      "tokens": [
+        {
+          "ga": "Bíonn",
+          "gloss": "there are (habitually)",
+          "lemma": "bí"
+        },
+        {
+          "ga": "dhá",
+          "gloss": "two",
+          "lemma": "dhá"
+        },
+        {
+          "ga": "insint",
+          "gloss": "tellings / versions",
+          "lemma": "insint"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on / to",
+          "lemma": "ar"
+        },
+        {
+          "ga": "gach",
+          "gloss": "every",
+          "lemma": "gach"
+        },
+        {
+          "ga": "scéal",
+          "gloss": "story",
+          "lemma": "scéal",
+          "punctuation": ","
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "b'fhearr",
+          "gloss": "it would be better",
+          "lemma": "maith"
+        },
+        {
+          "ga": "éisteacht",
+          "gloss": "to listen",
+          "lemma": "éist"
+        },
+        {
+          "ga": "leis",
+          "gloss": "to",
+          "lemma": "le"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "dá",
+          "gloss": "two / both",
+          "lemma": "dhá"
+        },
+        {
+          "ga": "thaobh",
+          "gloss": "sides",
+          "lemma": "taobh"
+        },
+        {
+          "ga": "sula",
+          "gloss": "before",
+          "lemma": "sula",
+          "note": "Conjunction 'sula' triggers urú before conditional verbs"
+        },
+        {
+          "ga": "dtabharfá",
+          "gloss": "you would give / pass",
+          "lemma": "tabhair",
+          "note": "2nd singular conditional of 'tabhair' with urú ('d-') after 'sula'"
+        },
+        {
+          "ga": "breith",
+          "gloss": "judgement",
+          "lemma": "breith",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-10",
+      "irish": "Chuaigh Fionn amach faoin sliabh san oíche, agus ní raibh tásc ná tuairisc air go maidin.",
+      "english": "Fionn went out onto the mountain in the night, and there was neither trace nor tidings of him until morning.",
+      "acceptedEnglish": [
+        "Fionn went out on the mountain at night, and there was no sign of him until morning."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Chuaigh",
+          "gloss": "went",
+          "lemma": "téigh"
+        },
+        {
+          "ga": "Fionn",
+          "gloss": "Fionn",
+          "lemma": "Fionn"
+        },
+        {
+          "ga": "amach",
+          "gloss": "out",
+          "lemma": "amach"
+        },
+        {
+          "ga": "faoin",
+          "gloss": "onto / into the",
+          "lemma": "faoi"
+        },
+        {
+          "ga": "sliabh",
+          "gloss": "mountain",
+          "lemma": "sliabh"
+        },
+        {
+          "ga": "san",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "oíche",
+          "gloss": "night",
+          "lemma": "oíche",
+          "punctuation": ","
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "ní",
+          "gloss": "not",
+          "lemma": "ní"
+        },
+        {
+          "ga": "raibh",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "tásc ná tuairisc",
+          "gloss": "trace nor tidings (any sign)",
+          "lemma": "tásc",
+          "note": "Alliterative idiom 'níl tásc ná tuairisc ar X' = there is no sign of X"
+        },
+        {
+          "ga": "air",
+          "gloss": "of him",
+          "lemma": "ar"
+        },
+        {
+          "ga": "go",
+          "gloss": "until",
+          "lemma": "go"
+        },
+        {
+          "ga": "maidin",
+          "gloss": "morning",
+          "lemma": "maidin",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-11",
+      "irish": "Dá fheabhas é an t-aistriúchán, cailltear cuid de cheol an bhuntéacs i gcónaí.",
+      "english": "However good the translation may be, some of the music of the original text is always lost.",
+      "acceptedEnglish": [
+        "No matter how good the translation is, part of the music of the original text is always lost."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["copula", "mutations"],
+      "tokens": [
+        {
+          "ga": "Dá",
+          "gloss": "however / no matter how",
+          "lemma": "dá",
+          "note": "Concessive 'Dá + abstract noun of degree' ('Dá fheabhas é' = however good it is)"
+        },
+        {
+          "ga": "fheabhas",
+          "gloss": "excellence / goodness",
+          "lemma": "feabhas",
+          "note": "Abstract degree noun corresponding to 'maith / fearr'"
+        },
+        {
+          "ga": "é",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "t-aistriúchán",
+          "gloss": "translation",
+          "lemma": "aistriúchán",
+          "punctuation": ","
+        },
+        {
+          "ga": "cailltear",
+          "gloss": "is lost",
+          "lemma": "caill"
+        },
+        {
+          "ga": "cuid",
+          "gloss": "some / part",
+          "lemma": "cuid"
+        },
+        {
+          "ga": "de",
+          "gloss": "of",
+          "lemma": "de"
+        },
+        {
+          "ga": "cheol",
+          "gloss": "music",
+          "lemma": "ceol"
+        },
+        {
+          "ga": "an",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "bhuntéacs",
+          "gloss": "original text",
+          "lemma": "buntéacs",
+          "note": "Masculine genitive singular lenited after 'an'"
+        },
+        {
+          "ga": "i gcónaí",
+          "gloss": "always",
+          "lemma": "cónaí",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-12",
+      "irish": "Cé as a bhfuair an file óg an misneach chun a brón príobháideach a nochtadh os comhair an tsaoil?",
+      "english": "Where did the young poet get the courage to reveal her private grief before the world?",
+      "acceptedEnglish": [
+        "From where did the young poet find the courage to lay bare her private sorrow before the world?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Cé as",
+          "gloss": "where from",
+          "lemma": "as"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "bhfuair",
+          "gloss": "got",
+          "lemma": "faigh",
+          "note": "Dependent past of 'faigh' with urú ('bh-') after indirect relative 'cé as a'"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "file",
+          "gloss": "poet",
+          "lemma": "file",
+          "note": "Grammatically masculine noun even when referring to a woman"
+        },
+        {
+          "ga": "óg",
+          "gloss": "young",
+          "lemma": "óg"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "misneach",
+          "gloss": "courage",
+          "lemma": "misneach"
+        },
+        {
+          "ga": "chun",
+          "gloss": "to",
+          "lemma": "chun"
+        },
+        {
+          "ga": "a",
+          "gloss": "her",
+          "lemma": "a",
+          "note": "Feminine possessive 'a' leaves consonant-initial 'brón' unmutated"
+        },
+        {
+          "ga": "brón",
+          "gloss": "grief / sorrow",
+          "lemma": "brón"
+        },
+        {
+          "ga": "príobháideach",
+          "gloss": "private",
+          "lemma": "príobháideach"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "nochtadh",
+          "gloss": "reveal",
+          "lemma": "nocht"
+        },
+        {
+          "ga": "os comhair",
+          "gloss": "before / in front of",
+          "lemma": "comhair"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "tsaoil",
+          "gloss": "world",
+          "lemma": "saol",
+          "note": "Masculine genitive singular of 'saol' with 't-' after 'an'",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-13",
+      "irish": "Mairfidh an focal scríofa i bhfad tar éis don údar féin imeacht as cuimhne na ndaoine.",
+      "english": "The written word will endure long after the author has faded from people's memory.",
+      "acceptedEnglish": [
+        "The written word will live on long after the author themselves has passed out of human memory."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Mairfidh",
+          "gloss": "will endure / live",
+          "lemma": "mair"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "focal",
+          "gloss": "word",
+          "lemma": "focal"
+        },
+        {
+          "ga": "scríofa",
+          "gloss": "written",
+          "lemma": "scríobh"
+        },
+        {
+          "ga": "i bhfad",
+          "gloss": "long / far",
+          "lemma": "fad"
+        },
+        {
+          "ga": "tar éis",
+          "gloss": "after",
+          "lemma": "éis"
+        },
+        {
+          "ga": "don",
+          "gloss": "for the ('tar éis do X' = after X)",
+          "lemma": "do"
+        },
+        {
+          "ga": "údar",
+          "gloss": "author",
+          "lemma": "údar"
+        },
+        {
+          "ga": "féin",
+          "gloss": "himself / herself",
+          "lemma": "féin"
+        },
+        {
+          "ga": "imeacht",
+          "gloss": "departing / fading",
+          "lemma": "imigh"
+        },
+        {
+          "ga": "as",
+          "gloss": "out of / from",
+          "lemma": "as"
+        },
+        {
+          "ga": "cuimhne",
+          "gloss": "memory",
+          "lemma": "cuimhne"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "ndaoine",
+          "gloss": "people",
+          "lemma": "duine",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "c1-literature-and-proverbs-p1",
+      "title": "An Seanchaí Cois Teallaigh i nDaingean Uí Chúis",
+      "format": "story",
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "copula", "prepositional-pronouns", "mutations"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Bhí an ghaoth aniar ag bualadh go fíochmhar in aghaidh na bhfuinneog i dteach beag cluthar ar imeall Dhaingean Uí Chúis.",
+          "english": "The west wind was beating fiercely against the windows in a cosy little house on the outskirts of Dingle.",
+          "tokens": [
+            {
+              "ga": "Bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "ghaoth",
+              "gloss": "wind",
+              "lemma": "gaoth"
+            },
+            {
+              "ga": "aniar",
+              "gloss": "from the west",
+              "lemma": "aniar",
+              "note": "'aniar' = from the west (compare 'siar' = westward)"
+            },
+            {
+              "ga": "ag bualadh",
+              "gloss": "beating",
+              "lemma": "buail"
+            },
+            {
+              "ga": "go fíochmhar",
+              "gloss": "fiercely",
+              "lemma": "fíochmhar"
+            },
+            {
+              "ga": "in aghaidh",
+              "gloss": "against",
+              "lemma": "aghaidh"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "bhfuinneog",
+              "gloss": "windows",
+              "lemma": "fuinneog",
+              "note": "Weak genitive plural of 'fuinneog' with urú ('bh-') after 'na'"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "dteach",
+              "gloss": "a house",
+              "lemma": "teach"
+            },
+            {
+              "ga": "beag",
+              "gloss": "little",
+              "lemma": "beag"
+            },
+            {
+              "ga": "cluthar",
+              "gloss": "cosy",
+              "lemma": "cluthar"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "imeall",
+              "gloss": "outskirts / edge",
+              "lemma": "imeall"
+            },
+            {
+              "ga": "Dhaingean Uí Chúis",
+              "gloss": "of Dingle",
+              "lemma": "daingean",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Shuigh Gearóid cois teallaigh lena leabhar nótaí oscailte ar a ghlúin agus a sheanaintín Sorcha ag cniotáil os a chomhair.",
+          "english": "Gearóid sat beside the hearth with his notebook open on his knee while his great-aunt Sorcha was knitting opposite him.",
+          "tokens": [
+            {
+              "ga": "Shuigh",
+              "gloss": "sat",
+              "lemma": "suigh"
+            },
+            {
+              "ga": "Gearóid",
+              "gloss": "Gearóid",
+              "lemma": "Gearóid"
+            },
+            {
+              "ga": "cois",
+              "gloss": "beside",
+              "lemma": "cois"
+            },
+            {
+              "ga": "teallaigh",
+              "gloss": "the hearth",
+              "lemma": "teallach"
+            },
+            {
+              "ga": "lena",
+              "gloss": "with his",
+              "lemma": "le"
+            },
+            {
+              "ga": "leabhar nótaí",
+              "gloss": "notebook",
+              "lemma": "leabhar"
+            },
+            {
+              "ga": "oscailte",
+              "gloss": "open",
+              "lemma": "oscailte"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "a",
+              "gloss": "his",
+              "lemma": "a"
+            },
+            {
+              "ga": "ghlúin",
+              "gloss": "knee",
+              "lemma": "glúin"
+            },
+            {
+              "ga": "agus",
+              "gloss": "while",
+              "lemma": "agus"
+            },
+            {
+              "ga": "a",
+              "gloss": "his",
+              "lemma": "a"
+            },
+            {
+              "ga": "sheanaintín",
+              "gloss": "great-aunt",
+              "lemma": "seanaintín"
+            },
+            {
+              "ga": "Sorcha",
+              "gloss": "Sorcha",
+              "lemma": "Sorcha"
+            },
+            {
+              "ga": "ag cniotáil",
+              "gloss": "knitting",
+              "lemma": "cniotáil"
+            },
+            {
+              "ga": "os",
+              "gloss": "in front",
+              "lemma": "os"
+            },
+            {
+              "ga": "a",
+              "gloss": "of his",
+              "lemma": "a"
+            },
+            {
+              "ga": "chomhair",
+              "gloss": "presence ('os a chomhair' = opposite him)",
+              "lemma": "comhair",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Tháinig sé siar ó Bhaile Átha Cliath d'aon ghnó chun scéalta ársa an cheantair a bhreacadh síos uaithi.",
+          "english": "He had come west from Dublin on purpose to write down the ancient stories of the district from her.",
+          "tokens": [
+            {
+              "ga": "Tháinig",
+              "gloss": "came",
+              "lemma": "tar"
+            },
+            {
+              "ga": "sé",
+              "gloss": "he",
+              "lemma": "sé"
+            },
+            {
+              "ga": "siar",
+              "gloss": "westward",
+              "lemma": "siar"
+            },
+            {
+              "ga": "ó",
+              "gloss": "from",
+              "lemma": "ó"
+            },
+            {
+              "ga": "Bhaile Átha Cliath",
+              "gloss": "Dublin",
+              "lemma": "baile"
+            },
+            {
+              "ga": "d'aon ghnó",
+              "gloss": "on purpose / deliberately",
+              "lemma": "gnó"
+            },
+            {
+              "ga": "chun",
+              "gloss": "to",
+              "lemma": "chun"
+            },
+            {
+              "ga": "scéalta",
+              "gloss": "stories",
+              "lemma": "scéal"
+            },
+            {
+              "ga": "ársa",
+              "gloss": "ancient",
+              "lemma": "ársa"
+            },
+            {
+              "ga": "an",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "cheantair",
+              "gloss": "district",
+              "lemma": "ceantar"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "bhreacadh síos",
+              "gloss": "jot / write down",
+              "lemma": "breac"
+            },
+            {
+              "ga": "uaithi",
+              "gloss": "from her",
+              "lemma": "ó",
+              "note": "Prepositional pronoun: ó + sí",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Ar dtús, bhí drogall beag ar Shorcha labhairt isteach sa taifeadán digiteach a bhí leagtha ar an mbord eatarthu.",
+          "english": "At first, Sorcha was slightly reluctant to speak into the digital recorder that had been placed on the table between them.",
+          "tokens": [
+            {
+              "ga": "Ar dtús",
+              "gloss": "at first",
+              "lemma": "tús",
+              "punctuation": ","
+            },
+            {
+              "ga": "bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "drogall",
+              "gloss": "reluctance",
+              "lemma": "drogall"
+            },
+            {
+              "ga": "beag",
+              "gloss": "slight / small",
+              "lemma": "beag"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "Shorcha",
+              "gloss": "Sorcha",
+              "lemma": "Sorcha"
+            },
+            {
+              "ga": "labhairt",
+              "gloss": "to speak",
+              "lemma": "labhair"
+            },
+            {
+              "ga": "isteach",
+              "gloss": "into",
+              "lemma": "isteach"
+            },
+            {
+              "ga": "sa",
+              "gloss": "the",
+              "lemma": "i"
+            },
+            {
+              "ga": "taifeadán",
+              "gloss": "recorder",
+              "lemma": "taifeadán"
+            },
+            {
+              "ga": "digiteach",
+              "gloss": "digital",
+              "lemma": "digiteach"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "leagtha",
+              "gloss": "placed / laid",
+              "lemma": "leag"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "mbord",
+              "gloss": "table",
+              "lemma": "bord"
+            },
+            {
+              "ga": "eatarthu",
+              "gloss": "between them",
+              "lemma": "idir",
+              "note": "Prepositional pronoun: idir + siad",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Chomh luath is a chrom sí ar eachtraí a hóige a insint, áfach, rinne sí dearmad glan ar an ngléas beag dubh.",
+          "english": "As soon as she began to tell the adventures of her youth, however, she completely forgot about the little black device.",
+          "tokens": [
+            {
+              "ga": "Chomh luath is",
+              "gloss": "as soon as",
+              "lemma": "luath"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "chrom",
+              "gloss": "began / bent",
+              "lemma": "crom",
+              "note": "'crom ar X' = set about / begin X"
+            },
+            {
+              "ga": "sí",
+              "gloss": "she",
+              "lemma": "sí"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "eachtraí",
+              "gloss": "adventures",
+              "lemma": "eachtra"
+            },
+            {
+              "ga": "a",
+              "gloss": "of her",
+              "lemma": "a"
+            },
+            {
+              "ga": "hóige",
+              "gloss": "youth",
+              "lemma": "óige",
+              "note": "Feminine possessive 'a' prefixes 'h-' to vowels"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "insint",
+              "gloss": "tell",
+              "lemma": "inis",
+              "punctuation": ","
+            },
+            {
+              "ga": "áfach",
+              "gloss": "however",
+              "lemma": "áfach",
+              "punctuation": ","
+            },
+            {
+              "ga": "rinne",
+              "gloss": "made",
+              "lemma": "déan"
+            },
+            {
+              "ga": "sí",
+              "gloss": "she",
+              "lemma": "sí"
+            },
+            {
+              "ga": "dearmad",
+              "gloss": "forgetting",
+              "lemma": "dearmad"
+            },
+            {
+              "ga": "glan",
+              "gloss": "complete / clean",
+              "lemma": "glan"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on / of",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "ngléas",
+              "gloss": "device",
+              "lemma": "gléas"
+            },
+            {
+              "ga": "beag",
+              "gloss": "little",
+              "lemma": "beag"
+            },
+            {
+              "ga": "dubh",
+              "gloss": "black",
+              "lemma": "dubh",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Bhí rithim cheolmhar ina cuid cainte agus seanfhocal géarchúiseach aici le cur i bhfeidhm ar gach casadh den tsaol.",
+          "english": "There was a musical rhythm in her speech and she had a shrewd proverb to apply to every twist of life.",
+          "tokens": [
+            {
+              "ga": "Bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "rithim",
+              "gloss": "a rhythm",
+              "lemma": "rithim"
+            },
+            {
+              "ga": "cheolmhar",
+              "gloss": "musical",
+              "lemma": "ceolmhar",
+              "note": "Séimhiú modifying feminine 'rithim'"
+            },
+            {
+              "ga": "ina",
+              "gloss": "in her",
+              "lemma": "i"
+            },
+            {
+              "ga": "cuid",
+              "gloss": "portion",
+              "lemma": "cuid"
+            },
+            {
+              "ga": "cainte",
+              "gloss": "of speech",
+              "lemma": "caint"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "seanfhocal",
+              "gloss": "a proverb",
+              "lemma": "seanfhocal"
+            },
+            {
+              "ga": "géarchúiseach",
+              "gloss": "shrewd / perceptive",
+              "lemma": "géarchúiseach"
+            },
+            {
+              "ga": "aici",
+              "gloss": "at her",
+              "lemma": "ag"
+            },
+            {
+              "ga": "le",
+              "gloss": "to",
+              "lemma": "le"
+            },
+            {
+              "ga": "cur i bhfeidhm",
+              "gloss": "apply",
+              "lemma": "feidhm"
+            },
+            {
+              "ga": "ar",
+              "gloss": "to / on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "casadh",
+              "gloss": "twist / turn",
+              "lemma": "casadh"
+            },
+            {
+              "ga": "den",
+              "gloss": "of",
+              "lemma": "de"
+            },
+            {
+              "ga": "tsaol",
+              "gloss": "life",
+              "lemma": "saol",
+              "note": "Prefix 't-' on masculine 's-' + vowel noun after 'den'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "irish": "Thuig Gearóid ansin nach sna leabhair acadúla amháin a chónaíonn saibhreas na teanga, ach ar bharr teanga na ndaoine.",
+          "english": "Gearóid understood then that the richness of the language lives not in academic books alone, rather on the tip of the people's tongue.",
+          "tokens": [
+            {
+              "ga": "Thuig",
+              "gloss": "understood",
+              "lemma": "tuig"
+            },
+            {
+              "ga": "Gearóid",
+              "gloss": "Gearóid",
+              "lemma": "Gearóid"
+            },
+            {
+              "ga": "ansin",
+              "gloss": "then",
+              "lemma": "ansin"
+            },
+            {
+              "ga": "nach",
+              "gloss": "that it is not (cleft copula)",
+              "lemma": "is"
+            },
+            {
+              "ga": "sna",
+              "gloss": "in the (plural)",
+              "lemma": "i"
+            },
+            {
+              "ga": "leabhair",
+              "gloss": "books",
+              "lemma": "leabhar"
+            },
+            {
+              "ga": "acadúla",
+              "gloss": "academic",
+              "lemma": "acadúil"
+            },
+            {
+              "ga": "amháin",
+              "gloss": "alone / only",
+              "lemma": "amháin"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "chónaíonn",
+              "gloss": "lives / dwells",
+              "lemma": "cónaigh"
+            },
+            {
+              "ga": "saibhreas",
+              "gloss": "richness",
+              "lemma": "saibhreas"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "teanga",
+              "gloss": "language",
+              "lemma": "teanga",
+              "punctuation": ","
+            },
+            {
+              "ga": "ach",
+              "gloss": "rather / but",
+              "lemma": "ach"
+            },
+            {
+              "ga": "ar bharr",
+              "gloss": "on the tip",
+              "lemma": "barr"
+            },
+            {
+              "ga": "teanga",
+              "gloss": "of tongue",
+              "lemma": "teanga"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "ndaoine",
+              "gloss": "people",
+              "lemma": "duine",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "irish": "Nuair a d'fhág sé slán aici ag meán oíche, ghuigh sí go n-éireodh go geal leis an leabhar a bhí idir lámha aige.",
+          "english": "When he said goodbye to her at midnight, she wished that the book he was working on would succeed brightly.",
+          "tokens": [
+            {
+              "ga": "Nuair",
+              "gloss": "when",
+              "lemma": "nuair"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "d'fhág",
+              "gloss": "left ('fág slán ag' = say goodbye to)",
+              "lemma": "fág"
+            },
+            {
+              "ga": "sé",
+              "gloss": "he",
+              "lemma": "sé"
+            },
+            {
+              "ga": "slán",
+              "gloss": "farewell",
+              "lemma": "slán"
+            },
+            {
+              "ga": "aici",
+              "gloss": "at her",
+              "lemma": "ag"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "meán oíche",
+              "gloss": "midnight",
+              "lemma": "oíche",
+              "punctuation": ","
+            },
+            {
+              "ga": "ghuigh",
+              "gloss": "wished / prayed",
+              "lemma": "guigh"
+            },
+            {
+              "ga": "sí",
+              "gloss": "she",
+              "lemma": "sí"
+            },
+            {
+              "ga": "go",
+              "gloss": "that",
+              "lemma": "go"
+            },
+            {
+              "ga": "n-éireodh",
+              "gloss": "would succeed",
+              "lemma": "éirigh"
+            },
+            {
+              "ga": "go geal",
+              "gloss": "brightly / splendidly",
+              "lemma": "geal"
+            },
+            {
+              "ga": "leis",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "leabhar",
+              "gloss": "book",
+              "lemma": "leabhar"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "idir lámha",
+              "gloss": "in hand / in progress",
+              "lemma": "lámh",
+              "note": "Idiom 'idir lámha ag X' = being worked on by X"
+            },
+            {
+              "ga": "aige",
+              "gloss": "at him",
+              "lemma": "ag",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Cén fáth ar thaistil Gearóid siar ó Bhaile Átha Cliath go Daingean Uí Chúis?",
+          "promptLanguage": "ga",
+          "options": [
+            "Chun teach saoire a cheannach cois farraige",
+            "Chun scéalta ársa an cheantair a bhreacadh síos óna sheanaintín",
+            "Chun an taifeadán digiteach a dhíol i siopa áitiúil",
+            "Chun freastal ar chomhdháil idirnáisiúnta san óstán"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Míníonn abairt 3 gur tháinig sé siar d'aon ghnó chun scéalta ársa an cheantair a bhreacadh síos uaithi.",
+          "evidenceSentenceId": "s3"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Lean Sorcha uirthi ag féachaint go neirbhíseach ar an taifeadán i rith na hoíche ar fad.",
+          "promptLanguage": "ga",
+          "correctAnswer": "false",
+          "explanation": "Deir abairt 5 go ndearna sí dearmad glan ar an ngléas beag dubh chomh luath is a chrom sí ar eachtraí a hóige a insint.",
+          "evidenceSentenceId": "s5"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a léiríonn an ceacht faoi shaibhreas na teanga a d'fhoghlaim Gearóid an oíche sin.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s7"],
+          "explanation": "In abairt 7, tuigeann Gearóid nach sna leabhair acadúla amháin a chónaíonn saibhreas na teanga, ach ar bharr teanga na ndaoine."
+        }
+      ]
+    },
+    {
+      "id": "c1-literature-and-proverbs-p2",
+      "title": "Léirmheas ar Chnuasach Filíochta Nua",
+      "format": "message",
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "copula", "prepositional-pronouns", "mutations"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Gráinne",
+          "irish": "A Fhinn, an raibh deis agat an cnuasach filíochta nua a chríochnú roimh chruinniú ár gclub leabhar i Sligeach amárach?",
+          "english": "Fionn, did you have a chance to finish the new poetry collection before our book club meeting in Sligo tomorrow?",
+          "tokens": [
+            {
+              "ga": "A",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Fhinn",
+              "gloss": "Fionn",
+              "lemma": "Fionn",
+              "note": "Vocative singular of 'Fionn' takes séimhiú and slenderisation ('io' → 'i')",
+              "punctuation": ","
+            },
+            {
+              "ga": "an",
+              "gloss": "did (question)",
+              "lemma": "an"
+            },
+            {
+              "ga": "raibh",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "deis",
+              "gloss": "a chance",
+              "lemma": "deis"
+            },
+            {
+              "ga": "agat",
+              "gloss": "at you",
+              "lemma": "ag"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "cnuasach",
+              "gloss": "collection / anthology",
+              "lemma": "cnuasach"
+            },
+            {
+              "ga": "filíochta",
+              "gloss": "of poetry",
+              "lemma": "filíocht"
+            },
+            {
+              "ga": "nua",
+              "gloss": "new",
+              "lemma": "nua"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "chríochnú",
+              "gloss": "finish",
+              "lemma": "críochnaigh"
+            },
+            {
+              "ga": "roimh",
+              "gloss": "before",
+              "lemma": "roimh"
+            },
+            {
+              "ga": "chruinniú",
+              "gloss": "meeting",
+              "lemma": "cruinniú"
+            },
+            {
+              "ga": "ár",
+              "gloss": "of our",
+              "lemma": "ár"
+            },
+            {
+              "ga": "gclub",
+              "gloss": "club",
+              "lemma": "club"
+            },
+            {
+              "ga": "leabhar",
+              "gloss": "of books",
+              "lemma": "leabhar"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "Sligeach",
+              "gloss": "Sligo",
+              "lemma": "Sligeach"
+            },
+            {
+              "ga": "amárach",
+              "gloss": "tomorrow",
+              "lemma": "amárach",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Fionn",
+          "irish": "Bhí, chríochnaigh mé aréir é agus chuaigh na dánta faoin imirce go mór i bhfeidhm orm.",
+          "english": "Yes, I finished it last night and the poems about emigration made a deep impression on me.",
+          "tokens": [
+            {
+              "ga": "Bhí",
+              "gloss": "was (yes)",
+              "lemma": "bí",
+              "punctuation": ","
+            },
+            {
+              "ga": "chríochnaigh",
+              "gloss": "finished",
+              "lemma": "críochnaigh"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "aréir",
+              "gloss": "last night",
+              "lemma": "aréir"
+            },
+            {
+              "ga": "é",
+              "gloss": "it",
+              "lemma": "sé"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "chuaigh",
+              "gloss": "went",
+              "lemma": "téigh",
+              "note": "'téigh i bhfeidhm ar X' = make an impression on X"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "dánta",
+              "gloss": "poems",
+              "lemma": "dán"
+            },
+            {
+              "ga": "faoin",
+              "gloss": "about the",
+              "lemma": "faoi"
+            },
+            {
+              "ga": "imirce",
+              "gloss": "emigration",
+              "lemma": "imirce"
+            },
+            {
+              "ga": "go mór",
+              "gloss": "greatly / deeply",
+              "lemma": "mór"
+            },
+            {
+              "ga": "i bhfeidhm",
+              "gloss": "into effect / impression",
+              "lemma": "feidhm"
+            },
+            {
+              "ga": "orm",
+              "gloss": "on me",
+              "lemma": "ar",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Gráinne",
+          "irish": "Nach iontach an chaoi a bhfíonn an file seanfhocail thraidisiúnta isteach i véarsaí saorvéarsaíochta comhaimseartha?",
+          "english": "Isn't it wonderful the way the poet weaves traditional proverbs into contemporary free-verse stanzas?",
+          "tokens": [
+            {
+              "ga": "Nach iontach",
+              "gloss": "isn't it wonderful",
+              "lemma": "iontach"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "chaoi",
+              "gloss": "way",
+              "lemma": "caoi"
+            },
+            {
+              "ga": "a",
+              "gloss": "in which",
+              "lemma": "a"
+            },
+            {
+              "ga": "bhfíonn",
+              "gloss": "weaves",
+              "lemma": "figh",
+              "note": "Present of 'figh' with urú ('bh-') after indirect relative 'an chaoi a'"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "file",
+              "gloss": "poet",
+              "lemma": "file"
+            },
+            {
+              "ga": "seanfhocail",
+              "gloss": "proverbs",
+              "lemma": "seanfhocal"
+            },
+            {
+              "ga": "thraidisiúnta",
+              "gloss": "traditional",
+              "lemma": "traidisiúnta",
+              "note": "Séimhiú after slender-ending plural 'seanfhocail'"
+            },
+            {
+              "ga": "isteach",
+              "gloss": "into",
+              "lemma": "isteach"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "véarsaí",
+              "gloss": "verses / stanzas",
+              "lemma": "véarsa"
+            },
+            {
+              "ga": "saorvéarsaíochta",
+              "gloss": "of free verse",
+              "lemma": "saorvéarsaíocht"
+            },
+            {
+              "ga": "comhaimseartha",
+              "gloss": "contemporary",
+              "lemma": "comhaimseartha",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Fionn",
+          "irish": "Sin go díreach a shíl mise, go háirithe sa dán fada ina samhlaítear an chuimhne le taoide nach dtránn go deo.",
+          "english": "That is exactly what I thought, especially in the long poem in which memory is likened to a tide that never ebbs.",
+          "tokens": [
+            {
+              "ga": "Sin",
+              "gloss": "that is",
+              "lemma": "sin"
+            },
+            {
+              "ga": "go díreach",
+              "gloss": "exactly",
+              "lemma": "díreach"
+            },
+            {
+              "ga": "a",
+              "gloss": "what",
+              "lemma": "a"
+            },
+            {
+              "ga": "shíl",
+              "gloss": "thought",
+              "lemma": "síl"
+            },
+            {
+              "ga": "mise",
+              "gloss": "I (emphatic)",
+              "lemma": "mé",
+              "punctuation": ","
+            },
+            {
+              "ga": "go háirithe",
+              "gloss": "especially",
+              "lemma": "áirithe"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "dán",
+              "gloss": "poem",
+              "lemma": "dán"
+            },
+            {
+              "ga": "fada",
+              "gloss": "long",
+              "lemma": "fada"
+            },
+            {
+              "ga": "ina",
+              "gloss": "in which",
+              "lemma": "i"
+            },
+            {
+              "ga": "samhlaítear",
+              "gloss": "is likened / compared",
+              "lemma": "samhlaigh",
+              "note": "'samhlaigh X le Y' = compare / liken X to Y"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "chuimhne",
+              "gloss": "memory",
+              "lemma": "cuimhne"
+            },
+            {
+              "ga": "le",
+              "gloss": "to",
+              "lemma": "le"
+            },
+            {
+              "ga": "taoide",
+              "gloss": "a tide",
+              "lemma": "taoide"
+            },
+            {
+              "ga": "nach",
+              "gloss": "that not",
+              "lemma": "nach"
+            },
+            {
+              "ga": "dtránn",
+              "gloss": "ebbs",
+              "lemma": "tráigh",
+              "note": "Present of 'tráigh' with urú ('d-') after 'nach'"
+            },
+            {
+              "ga": "go deo",
+              "gloss": "ever",
+              "lemma": "deo",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Gráinne",
+          "irish": "Bhí cúpla íomhá sa dara cuid beagán doiléir dar liom, cé gur mhúscail siad atmaisféar uaigneach.",
+          "english": "A couple of images in the second part were a little obscure in my opinion, although they evoked a lonely atmosphere.",
+          "tokens": [
+            {
+              "ga": "Bhí",
+              "gloss": "were",
+              "lemma": "bí"
+            },
+            {
+              "ga": "cúpla",
+              "gloss": "a couple of",
+              "lemma": "cúpla"
+            },
+            {
+              "ga": "íomhá",
+              "gloss": "images",
+              "lemma": "íomhá"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "dara",
+              "gloss": "second",
+              "lemma": "dara"
+            },
+            {
+              "ga": "cuid",
+              "gloss": "part",
+              "lemma": "cuid"
+            },
+            {
+              "ga": "beagán",
+              "gloss": "a little",
+              "lemma": "beagán"
+            },
+            {
+              "ga": "doiléir",
+              "gloss": "obscure",
+              "lemma": "doiléir"
+            },
+            {
+              "ga": "dar liom",
+              "gloss": "in my opinion",
+              "lemma": "dar",
+              "punctuation": ","
+            },
+            {
+              "ga": "cé gur",
+              "gloss": "although",
+              "lemma": "cé"
+            },
+            {
+              "ga": "mhúscail",
+              "gloss": "evoked / awakened",
+              "lemma": "múscail"
+            },
+            {
+              "ga": "siad",
+              "gloss": "they",
+              "lemma": "siad"
+            },
+            {
+              "ga": "atmaisféar",
+              "gloss": "an atmosphere",
+              "lemma": "atmaisféar"
+            },
+            {
+              "ga": "uaigneach",
+              "gloss": "lonely",
+              "lemma": "uaigneach",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "Fionn",
+          "irish": "Is fíor duit, ní hionann filíocht agus prós lom, agus is minic a fheictear an bhrí níos soiléire nuair a léitear dán den dara huair.",
+          "english": "You are right, poetry is not the same as bare prose, and the meaning is often seen more clearly when a poem is read for the second time.",
+          "tokens": [
+            {
+              "ga": "Is fíor duit",
+              "gloss": "you are right ('it is true for you')",
+              "lemma": "fíor",
+              "punctuation": ","
+            },
+            {
+              "ga": "ní hionann",
+              "gloss": "is not the same",
+              "lemma": "ionann",
+              "note": "'ní hionann X agus Y' = X is not the same as Y"
+            },
+            {
+              "ga": "filíocht",
+              "gloss": "poetry",
+              "lemma": "filíocht"
+            },
+            {
+              "ga": "agus",
+              "gloss": "as / and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "prós",
+              "gloss": "prose",
+              "lemma": "prós"
+            },
+            {
+              "ga": "lom",
+              "gloss": "bare / plain",
+              "lemma": "lom",
+              "punctuation": ","
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "is minic",
+              "gloss": "it is often",
+              "lemma": "minic"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "fheictear",
+              "gloss": "is seen",
+              "lemma": "feic"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bhrí",
+              "gloss": "meaning",
+              "lemma": "brí"
+            },
+            {
+              "ga": "níos soiléire",
+              "gloss": "more clearly",
+              "lemma": "soiléir"
+            },
+            {
+              "ga": "nuair",
+              "gloss": "when",
+              "lemma": "nuair"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "léitear",
+              "gloss": "is read",
+              "lemma": "léigh"
+            },
+            {
+              "ga": "dán",
+              "gloss": "a poem",
+              "lemma": "dán"
+            },
+            {
+              "ga": "den",
+              "gloss": "for the",
+              "lemma": "de"
+            },
+            {
+              "ga": "dara",
+              "gloss": "second",
+              "lemma": "dara"
+            },
+            {
+              "ga": "huair",
+              "gloss": "time",
+              "lemma": "uair",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "speaker": "Gráinne",
+          "irish": "Go n-éirí linn díospóireacht bhríomhar a spreagadh ina thaobh ag an gcruinniú tráthnóna amárach!",
+          "english": "May we succeed in sparking a lively discussion about it at the meeting tomorrow evening!",
+          "tokens": [
+            {
+              "ga": "Go",
+              "gloss": "may (subjunctive)",
+              "lemma": "go"
+            },
+            {
+              "ga": "n-éirí",
+              "gloss": "succeed",
+              "lemma": "éirigh",
+              "note": "Present subjunctive of 'éirigh' with 'n-' after 'go'"
+            },
+            {
+              "ga": "linn",
+              "gloss": "with us",
+              "lemma": "le"
+            },
+            {
+              "ga": "díospóireacht",
+              "gloss": "a discussion",
+              "lemma": "díospóireacht"
+            },
+            {
+              "ga": "bhríomhar",
+              "gloss": "lively",
+              "lemma": "bríomhar"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "spreagadh",
+              "gloss": "spark / inspire",
+              "lemma": "spreag"
+            },
+            {
+              "ga": "ina thaobh",
+              "gloss": "about it",
+              "lemma": "taobh"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "gcruinniú",
+              "gloss": "meeting",
+              "lemma": "cruinniú"
+            },
+            {
+              "ga": "tráthnóna",
+              "gloss": "evening",
+              "lemma": "tráthnóna"
+            },
+            {
+              "ga": "amárach",
+              "gloss": "tomorrow",
+              "lemma": "amárach",
+              "punctuation": "!"
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "speaker": "Fionn",
+          "irish": "Tabharfaidh mé cóip bhreise liom ar eagla nach mbeadh an leabhar faighte ag Ruairí fós.",
+          "english": "I will bring an extra copy with me in case Ruairí has not gotten the book yet.",
+          "tokens": [
+            {
+              "ga": "Tabharfaidh",
+              "gloss": "will bring",
+              "lemma": "tabhair"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "cóip",
+              "gloss": "a copy",
+              "lemma": "cóip"
+            },
+            {
+              "ga": "bhreise",
+              "gloss": "extra",
+              "lemma": "breis",
+              "note": "Séimhiú on attributive genitive modifying feminine 'cóip'"
+            },
+            {
+              "ga": "liom",
+              "gloss": "with me",
+              "lemma": "le"
+            },
+            {
+              "ga": "ar eagla",
+              "gloss": "in case / for fear",
+              "lemma": "eagla"
+            },
+            {
+              "ga": "nach",
+              "gloss": "that not",
+              "lemma": "nach"
+            },
+            {
+              "ga": "mbeadh",
+              "gloss": "would be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "leabhar",
+              "gloss": "book",
+              "lemma": "leabhar"
+            },
+            {
+              "ga": "faighte",
+              "gloss": "gotten / received",
+              "lemma": "faigh"
+            },
+            {
+              "ga": "ag",
+              "gloss": "by / at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "Ruairí",
+              "gloss": "Ruairí",
+              "lemma": "Ruairí"
+            },
+            {
+              "ga": "fós",
+              "gloss": "yet",
+              "lemma": "fós",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Cad leis a samhlaítear an chuimhne sa dán fada a thaitin le Fionn?",
+          "promptLanguage": "ga",
+          "options": [
+            "Le ceo geimhridh ar mhullach sléibhe",
+            "Le taoide nach dtránn go deo",
+            "Le crann darach i lár na coille",
+            "Le cloch fhuar i mballa ársa"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Deir Fionn in abairt 4 go samhlaítear an chuimhne sa dán fada sin le taoide nach dtránn go deo.",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Bhuaigh údar an chnuasaigh seo gradam liteartha náisiúnta dhá bhliain ó shin.",
+          "promptLanguage": "ga",
+          "correctAnswer": "not-mentioned",
+          "explanation": "Ní luaitear aon ghradam liteartha sna teachtaireachtaí idir Gráinne agus Fionn."
+        },
+        {
+          "id": "q3",
+          "type": "tfnm",
+          "prompt": "Mheas Gráinne go raibh roinnt íomhánna sa dara cuid den leabhar rud beag doiléir.",
+          "promptLanguage": "ga",
+          "correctAnswer": "true",
+          "explanation": "Deir Gráinne in abairt 5 go raibh cúpla íomhá sa dara cuid beagán doiléir dar léi.",
+          "evidenceSentenceId": "s5"
+        },
+        {
+          "id": "q4",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a mhíníonn cén fáth a dtabharfaidh Fionn cóip bhreise leis chuig an gcruinniú.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s8"],
+          "explanation": "In abairt 8, deir Fionn go dtabharfaidh sé cóip bhreise leis ar eagla nach mbeadh an leabhar faighte ag Ruairí fós."
+        }
+      ]
+    }
+  ]
+}

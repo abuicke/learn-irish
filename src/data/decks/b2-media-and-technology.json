@@ -1,0 +1,2326 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "b2-media-and-technology",
+    "title": "Media & Technology",
+    "description": "Journalism, smartphones, artificial intelligence, digital privacy, cybersecurity, autonomous verbs, and abstract nouns.",
+    "difficulty": "B2",
+    "topic": "Media & Technology",
+    "topicSlug": "media-and-technology",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "b2-media-and-technology-01",
+      "irish": "Bailítear an-chuid sonraí pearsanta nuair a úsáidtear na meáin shóisialta gach lá.",
+      "english": "A great deal of personal data is collected when social media is used every day.",
+      "acceptedEnglish": [
+        "A lot of personal data is collected when social media are used every day.",
+        "Lots of personal data is collected when social media is used daily."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bailítear",
+          "gloss": "is / are collected",
+          "lemma": "bailigh",
+          "note": "Autonomous (saorbhriathar) present tense of 'bailigh'"
+        },
+        {
+          "ga": "an-chuid",
+          "gloss": "a great deal / a lot",
+          "lemma": "cuid",
+          "note": "Intensive prefix 'an-' triggers séimhiú on 'cuid'"
+        },
+        {
+          "ga": "sonraí",
+          "gloss": "of data",
+          "lemma": "sonra",
+          "note": "Genitive plural of 'sonra' after quantity noun 'cuid'"
+        },
+        {
+          "ga": "pearsanta",
+          "gloss": "personal",
+          "lemma": "pearsanta"
+        },
+        {
+          "ga": "nuair",
+          "gloss": "when",
+          "lemma": "nuair"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "úsáidtear",
+          "gloss": "is / are used",
+          "lemma": "úsáid",
+          "note": "Autonomous present tense of 'úsáid'"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "meáin",
+          "gloss": "media",
+          "lemma": "meán"
+        },
+        {
+          "ga": "shóisialta",
+          "gloss": "social",
+          "lemma": "sóisialta",
+          "note": "Séimhiú on adjective after slender-consonant plural 'meáin'"
+        },
+        {
+          "ga": "gach",
+          "gloss": "every",
+          "lemma": "gach"
+        },
+        {
+          "ga": "lá",
+          "gloss": "day",
+          "lemma": "lá",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-02",
+      "irish": "D'admhaigh an t-iriseoir go raibh amhras air faoin alt a chruthaigh an intleacht shaorga.",
+      "english": "The journalist admitted that he had doubts about the article that artificial intelligence created.",
+      "acceptedEnglish": [
+        "The journalist admitted he had doubts about the article created by artificial intelligence.",
+        "The journalist admitted that he doubted the article that the artificial intelligence created."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "D'admhaigh",
+          "gloss": "admitted",
+          "lemma": "admhaigh"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "t-iriseoir",
+          "gloss": "journalist",
+          "lemma": "iriseoir",
+          "note": "Prefix 't-' on masculine vowel-initial noun after 'an'"
+        },
+        {
+          "ga": "go",
+          "gloss": "that",
+          "lemma": "go"
+        },
+        {
+          "ga": "raibh",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "amhras",
+          "gloss": "doubt",
+          "lemma": "amhras",
+          "note": "'bíonn amhras ar X faoi Y' = X has doubts about Y"
+        },
+        {
+          "ga": "air",
+          "gloss": "on him",
+          "lemma": "ar"
+        },
+        {
+          "ga": "faoin",
+          "gloss": "about the",
+          "lemma": "faoi"
+        },
+        {
+          "ga": "alt",
+          "gloss": "article",
+          "lemma": "alt"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "chruthaigh",
+          "gloss": "created",
+          "lemma": "cruthaigh"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "intleacht",
+          "gloss": "intelligence",
+          "lemma": "intleacht",
+          "note": "Feminine vowel-initial noun takes no 't-' prefix after 'an'"
+        },
+        {
+          "ga": "shaorga",
+          "gloss": "artificial",
+          "lemma": "saorga",
+          "note": "Séimhiú on adjective modifying feminine noun 'intleacht'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-03",
+      "irish": "Dá n-úsáidfeá pasfhocal níos láidre, bheadh do chuntas i bhfad níos sábháilte.",
+      "english": "If you used a stronger password, your account would be far safer.",
+      "acceptedEnglish": [
+        "If you were to use a stronger password, your account would be much more secure.",
+        "If you used a stronger password, your account would be much safer."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Dá",
+          "gloss": "if",
+          "lemma": "dá",
+          "note": "Counterfactual conditional particle; triggers urú ('n-' before vowels)"
+        },
+        {
+          "ga": "n-úsáidfeá",
+          "gloss": "you would use",
+          "lemma": "úsáid",
+          "note": "2nd singular synthetic conditional of 'úsáid' with 'n-' prefix after 'dá'"
+        },
+        {
+          "ga": "pasfhocal",
+          "gloss": "a password",
+          "lemma": "pasfhocal"
+        },
+        {
+          "ga": "níos láidre",
+          "gloss": "stronger",
+          "lemma": "láidir",
+          "note": "Comparative form of 'láidir'",
+          "punctuation": ","
+        },
+        {
+          "ga": "bheadh",
+          "gloss": "would be",
+          "lemma": "bí"
+        },
+        {
+          "ga": "do",
+          "gloss": "your",
+          "lemma": "do"
+        },
+        {
+          "ga": "chuntas",
+          "gloss": "account",
+          "lemma": "cuntas",
+          "note": "Séimhiú after possessive 'do'"
+        },
+        {
+          "ga": "i bhfad",
+          "gloss": "far / much",
+          "lemma": "fad"
+        },
+        {
+          "ga": "níos sábháilte",
+          "gloss": "safer / more secure",
+          "lemma": "sábháilte",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-04",
+      "irish": "Nach scanrúil an rud é go scaiptear bréagaisnéis ar líne chomh tapa sin?",
+      "english": "Is it not frightening that misinformation is spread online so quickly?",
+      "acceptedEnglish": [
+        "Isn't it alarming that misinformation spreads online so fast?",
+        "Isn't it frightening that disinformation is spread online so quickly?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["copula", "everyday"],
+      "tokens": [
+        {
+          "ga": "Nach",
+          "gloss": "is it not (copula)",
+          "lemma": "is",
+          "note": "Negative interrogative copula introducing an evaluative clause"
+        },
+        {
+          "ga": "scanrúil",
+          "gloss": "frightening / alarming",
+          "lemma": "scanrúil"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "rud",
+          "gloss": "thing",
+          "lemma": "rud"
+        },
+        {
+          "ga": "é",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "go",
+          "gloss": "that",
+          "lemma": "go"
+        },
+        {
+          "ga": "scaiptear",
+          "gloss": "is spread",
+          "lemma": "scaip",
+          "note": "Autonomous present of 'scaip' ('sc-' takes no urú)"
+        },
+        {
+          "ga": "bréagaisnéis",
+          "gloss": "misinformation",
+          "lemma": "bréagaisnéis"
+        },
+        {
+          "ga": "ar líne",
+          "gloss": "online",
+          "lemma": "líne"
+        },
+        {
+          "ga": "chomh",
+          "gloss": "so",
+          "lemma": "chomh"
+        },
+        {
+          "ga": "tapa",
+          "gloss": "quickly / fast",
+          "lemma": "tapa"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-05",
+      "irish": "Mhínigh Gráinne nach bhfuair sí an ríomhphost tábhachtach mar chuaigh sé isteach sa turscar.",
+      "english": "Gráinne explained that she did not receive the important email because it went into spam.",
+      "acceptedEnglish": [
+        "Gráinne explained she didn't get the important email because it went into spam.",
+        "Grainne explained that she hadn't received the important email because it went into the spam folder."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Mhínigh",
+          "gloss": "explained",
+          "lemma": "mínigh"
+        },
+        {
+          "ga": "Gráinne",
+          "gloss": "Gráinne",
+          "lemma": "Gráinne"
+        },
+        {
+          "ga": "nach",
+          "gloss": "that not",
+          "lemma": "nach",
+          "note": "Irregular past 'fuair' takes 'nach' + urú rather than 'nár'"
+        },
+        {
+          "ga": "bhfuair",
+          "gloss": "received / got",
+          "lemma": "faigh",
+          "note": "Dependent past of 'faigh' with urú ('bh-') after 'nach'"
+        },
+        {
+          "ga": "sí",
+          "gloss": "she",
+          "lemma": "sí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "ríomhphost",
+          "gloss": "email",
+          "lemma": "ríomhphost"
+        },
+        {
+          "ga": "tábhachtach",
+          "gloss": "important",
+          "lemma": "tábhachtach"
+        },
+        {
+          "ga": "mar",
+          "gloss": "because",
+          "lemma": "mar"
+        },
+        {
+          "ga": "chuaigh",
+          "gloss": "went",
+          "lemma": "téigh"
+        },
+        {
+          "ga": "sé",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "isteach",
+          "gloss": "in / into",
+          "lemma": "isteach"
+        },
+        {
+          "ga": "sa",
+          "gloss": "into the",
+          "lemma": "i"
+        },
+        {
+          "ga": "turscar",
+          "gloss": "spam / junk",
+          "lemma": "turscar",
+          "note": "'d, t, s' are not lenited after 'sa'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-06",
+      "irish": "Bíonn sé deacair ar chuid mhór daoine a ngutháin chliste a mhúchadh san oíche.",
+      "english": "Many people find it difficult to switch off their smartphones at night.",
+      "acceptedEnglish": [
+        "It is hard for a lot of people to turn off their smartphones at night.",
+        "Many people find it hard to turn their smartphones off at night."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bíonn",
+          "gloss": "is (habitually)",
+          "lemma": "bí"
+        },
+        {
+          "ga": "sé",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "deacair",
+          "gloss": "difficult",
+          "lemma": "deacair"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on / for",
+          "lemma": "ar"
+        },
+        {
+          "ga": "chuid",
+          "gloss": "a portion / many",
+          "lemma": "cuid",
+          "note": "Séimhiú after preposition 'ar'"
+        },
+        {
+          "ga": "mhór",
+          "gloss": "large",
+          "lemma": "mór",
+          "note": "Séimhiú modifying feminine noun 'cuid'"
+        },
+        {
+          "ga": "daoine",
+          "gloss": "of people",
+          "lemma": "duine"
+        },
+        {
+          "ga": "a",
+          "gloss": "their",
+          "lemma": "a",
+          "note": "3rd plural possessive triggers urú"
+        },
+        {
+          "ga": "ngutháin",
+          "gloss": "phones",
+          "lemma": "guthán",
+          "note": "Urú ('n-') after plural 'a'"
+        },
+        {
+          "ga": "chliste",
+          "gloss": "smart",
+          "lemma": "cliste",
+          "note": "Séimhiú after slender-ending plural 'gutháin'"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "mhúchadh",
+          "gloss": "switch off",
+          "lemma": "múch"
+        },
+        {
+          "ga": "san",
+          "gloss": "in the / at",
+          "lemma": "i"
+        },
+        {
+          "ga": "oíche",
+          "gloss": "night",
+          "lemma": "oíche",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-07",
+      "irish": "Craolfar an díospóireacht bheo ó stiúideo i mBaile Átha Luain ag a naoi a chlog.",
+      "english": "The live debate will be broadcast from a studio in Athlone at nine o'clock.",
+      "acceptedEnglish": [
+        "The live debate will be aired from a studio in Athlone at nine o'clock."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Craolfar",
+          "gloss": "will be broadcast",
+          "lemma": "craol",
+          "note": "Autonomous future tense of 'craol'"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "díospóireacht",
+          "gloss": "debate",
+          "lemma": "díospóireacht",
+          "note": "Feminine noun, but 'd-' does not lenite after 'an'"
+        },
+        {
+          "ga": "bheo",
+          "gloss": "live",
+          "lemma": "beo",
+          "note": "Séimhiú on adjective modifying feminine 'díospóireacht'"
+        },
+        {
+          "ga": "ó",
+          "gloss": "from",
+          "lemma": "ó"
+        },
+        {
+          "ga": "stiúideo",
+          "gloss": "a studio",
+          "lemma": "stiúideo"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "mBaile Átha Luain",
+          "gloss": "Athlone",
+          "lemma": "baile",
+          "note": "Urú ('m-') after preposition 'i'"
+        },
+        {
+          "ga": "ag",
+          "gloss": "at",
+          "lemma": "ag"
+        },
+        {
+          "ga": "a naoi",
+          "gloss": "nine",
+          "lemma": "naoi"
+        },
+        {
+          "ga": "a chlog",
+          "gloss": "o'clock",
+          "lemma": "clog",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-08",
+      "irish": "Éistim le podchraoladh seachtainiúil ina bpléitear tionchar na teicneolaíochta ar an tsochaí.",
+      "english": "I listen to a weekly podcast in which the impact of technology on society is discussed.",
+      "acceptedEnglish": [
+        "I listen to a weekly podcast where technology's impact on society is discussed.",
+        "I listen to a weekly podcast that discusses the influence of technology on society."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Éistim",
+          "gloss": "I listen",
+          "lemma": "éist",
+          "note": "'éist le' = listen to (synthetic 1st singular)"
+        },
+        {
+          "ga": "le",
+          "gloss": "to",
+          "lemma": "le"
+        },
+        {
+          "ga": "podchraoladh",
+          "gloss": "a podcast",
+          "lemma": "podchraoladh"
+        },
+        {
+          "ga": "seachtainiúil",
+          "gloss": "weekly",
+          "lemma": "seachtainiúil"
+        },
+        {
+          "ga": "ina",
+          "gloss": "in which",
+          "lemma": "i",
+          "note": "Preposition 'i' + indirect relative 'a', triggering urú"
+        },
+        {
+          "ga": "bpléitear",
+          "gloss": "is discussed",
+          "lemma": "pléigh",
+          "note": "Autonomous present of 'pléigh' with urú ('b-') after 'ina'"
+        },
+        {
+          "ga": "tionchar",
+          "gloss": "impact / influence",
+          "lemma": "tionchar"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "teicneolaíochta",
+          "gloss": "technology",
+          "lemma": "teicneolaíocht",
+          "note": "Genitive singular of feminine noun 'teicneolaíocht'"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "tsochaí",
+          "gloss": "society",
+          "lemma": "sochaí",
+          "note": "Feminine 's-' + vowel noun prefixes 't-' after 'ar an'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-09",
+      "irish": "Cén fáth nach ndearna tú cúltaca de na comhaid sular nuashonraigh tú an córas?",
+      "english": "Why did you not make a backup of the files before you updated the system?",
+      "acceptedEnglish": [
+        "Why didn't you back up the files before updating the system?",
+        "Why didn't you make a backup of the files before you updated the system?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Cén fáth",
+          "gloss": "why",
+          "lemma": "fáth"
+        },
+        {
+          "ga": "nach",
+          "gloss": "that not",
+          "lemma": "nach",
+          "note": "Negative relative particle used with dependent past 'dearna'; triggers urú"
+        },
+        {
+          "ga": "ndearna",
+          "gloss": "made",
+          "lemma": "déan",
+          "note": "Dependent past of 'déan' with urú ('n-') after 'nach'"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú"
+        },
+        {
+          "ga": "cúltaca",
+          "gloss": "a backup",
+          "lemma": "cúltaca"
+        },
+        {
+          "ga": "de",
+          "gloss": "of",
+          "lemma": "de"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "comhaid",
+          "gloss": "files",
+          "lemma": "comhad"
+        },
+        {
+          "ga": "sular",
+          "gloss": "before (past)",
+          "lemma": "sula"
+        },
+        {
+          "ga": "nuashonraigh",
+          "gloss": "updated",
+          "lemma": "nuashonraigh"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "córas",
+          "gloss": "system",
+          "lemma": "córas",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-10",
+      "irish": "Is ar éigean a bhí cadhnra fágtha ina fhón nuair a chuir Cormac teachtaireacht chuici.",
+      "english": "There was barely any battery left in his phone when Cormac sent her a message.",
+      "acceptedEnglish": [
+        "There was hardly any battery left in his phone when Cormac sent a message to her.",
+        "His phone barely had any battery left when Cormac sent her a message."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["copula", "prepositional-pronouns", "mutations", "irregular-verbs"],
+      "tokens": [
+        {
+          "ga": "Is ar éigean",
+          "gloss": "hardly / barely",
+          "lemma": "éigean",
+          "note": "Cleft adverbial 'Is ar éigean a...' = Scarcely / barely..."
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "bhí",
+          "gloss": "was",
+          "lemma": "bí"
+        },
+        {
+          "ga": "cadhnra",
+          "gloss": "battery",
+          "lemma": "cadhnra"
+        },
+        {
+          "ga": "fágtha",
+          "gloss": "left / remaining",
+          "lemma": "fág"
+        },
+        {
+          "ga": "ina",
+          "gloss": "in his",
+          "lemma": "i",
+          "note": "'i + masculine a' triggers séimhiú (compare 'ina fón' = in her phone)"
+        },
+        {
+          "ga": "fhón",
+          "gloss": "phone",
+          "lemma": "fón",
+          "note": "Séimhiú after masculine 'ina'"
+        },
+        {
+          "ga": "nuair",
+          "gloss": "when",
+          "lemma": "nuair"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "chuir",
+          "gloss": "sent / put",
+          "lemma": "cuir"
+        },
+        {
+          "ga": "Cormac",
+          "gloss": "Cormac",
+          "lemma": "Cormac"
+        },
+        {
+          "ga": "teachtaireacht",
+          "gloss": "a message",
+          "lemma": "teachtaireacht"
+        },
+        {
+          "ga": "chuici",
+          "gloss": "to her",
+          "lemma": "chuig",
+          "note": "Prepositional pronoun: chuig + sí",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-11",
+      "irish": "Mura bhfuil síntiús digiteach agat, ní féidir leat an t-alt iomlán a léamh.",
+      "english": "Unless you have a digital subscription, you cannot read the full article.",
+      "acceptedEnglish": [
+        "If you do not have a digital subscription, you cannot read the whole article.",
+        "If you don't have a digital subscription, you can't read the full article."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "copula", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Mura",
+          "gloss": "unless / if not",
+          "lemma": "mura"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "is",
+          "lemma": "bí",
+          "note": "Dependent present of 'bí' with urú ('bh-') after 'mura'"
+        },
+        {
+          "ga": "síntiús",
+          "gloss": "a subscription",
+          "lemma": "síntiús"
+        },
+        {
+          "ga": "digiteach",
+          "gloss": "digital",
+          "lemma": "digiteach"
+        },
+        {
+          "ga": "agat",
+          "gloss": "at you",
+          "lemma": "ag",
+          "punctuation": ","
+        },
+        {
+          "ga": "ní féidir",
+          "gloss": "cannot / is not possible",
+          "lemma": "féidir"
+        },
+        {
+          "ga": "leat",
+          "gloss": "with you",
+          "lemma": "le"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "t-alt",
+          "gloss": "article",
+          "lemma": "alt",
+          "note": "Prefix 't-' on masculine vowel-initial noun after 'an'"
+        },
+        {
+          "ga": "iomlán",
+          "gloss": "full / complete",
+          "lemma": "iomlán"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "léamh",
+          "gloss": "read",
+          "lemma": "léigh",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-12",
+      "irish": "Foilsíodh tuarascáil nua inné faoin am a chaitheann déagóirí os comhair scáileáin.",
+      "english": "A new report was published yesterday about the time teenagers spend in front of a screen.",
+      "acceptedEnglish": [
+        "A new report was published yesterday on the time that teenagers spend in front of screens.",
+        "Yesterday a new report was published about the time teenagers spend in front of a screen."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Foilsíodh",
+          "gloss": "was published",
+          "lemma": "foilsigh",
+          "note": "Autonomous past tense of 'foilsigh'"
+        },
+        {
+          "ga": "tuarascáil",
+          "gloss": "a report",
+          "lemma": "tuarascáil"
+        },
+        {
+          "ga": "nua",
+          "gloss": "new",
+          "lemma": "nua"
+        },
+        {
+          "ga": "inné",
+          "gloss": "yesterday",
+          "lemma": "inné"
+        },
+        {
+          "ga": "faoin",
+          "gloss": "about the",
+          "lemma": "faoi"
+        },
+        {
+          "ga": "am",
+          "gloss": "time",
+          "lemma": "am"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "chaitheann",
+          "gloss": "spend",
+          "lemma": "caith"
+        },
+        {
+          "ga": "déagóirí",
+          "gloss": "teenagers",
+          "lemma": "déagóir"
+        },
+        {
+          "ga": "os comhair",
+          "gloss": "in front of",
+          "lemma": "comhair",
+          "note": "Compound preposition governing the genitive case"
+        },
+        {
+          "ga": "scáileáin",
+          "gloss": "a screen",
+          "lemma": "scáileán",
+          "note": "Genitive singular of 'scáileán'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-13",
+      "irish": "Chuir an láithreoir ceist ar na saineolaithe an bhféadfaí brath ar na figiúirí oifigiúla.",
+      "english": "The presenter asked the experts whether the official figures could be relied upon.",
+      "acceptedEnglish": [
+        "The host asked the experts if one could rely on the official figures.",
+        "The presenter asked the experts whether people could depend on the official figures."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Chuir",
+          "gloss": "asked / put",
+          "lemma": "cuir",
+          "note": "'cuir ceist ar X' = ask X a question"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "láithreoir",
+          "gloss": "presenter / host",
+          "lemma": "láithreoir"
+        },
+        {
+          "ga": "ceist",
+          "gloss": "a question",
+          "lemma": "ceist"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on / to",
+          "lemma": "ar"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "saineolaithe",
+          "gloss": "experts",
+          "lemma": "saineolaí"
+        },
+        {
+          "ga": "an",
+          "gloss": "whether / if",
+          "lemma": "an",
+          "note": "Indirect question particle triggering urú"
+        },
+        {
+          "ga": "bhféadfaí",
+          "gloss": "one could",
+          "lemma": "féad",
+          "note": "Autonomous conditional of 'féad' with urú ('bh-') after 'an'"
+        },
+        {
+          "ga": "brath",
+          "gloss": "rely / depend",
+          "lemma": "braith",
+          "note": "'braith ar X' = rely on X"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "figiúirí",
+          "gloss": "figures",
+          "lemma": "figiúr"
+        },
+        {
+          "ga": "oifigiúla",
+          "gloss": "official",
+          "lemma": "oifigiúil",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "b2-media-and-technology-p1",
+      "title": "Nuachtán Áitiúil san Aois Dhigiteach",
+      "format": "article",
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "copula", "prepositional-pronouns", "mutations"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Le breis agus caoga bliain anuas, foilsítear páipéar seachtainiúil i dTrá Lí do phobal Chiarraí.",
+          "english": "For over fifty years, a weekly paper has been published in Tralee for the people of Kerry.",
+          "tokens": [
+            {
+              "ga": "Le",
+              "gloss": "for (duration)",
+              "lemma": "le"
+            },
+            {
+              "ga": "breis agus",
+              "gloss": "more than / over",
+              "lemma": "breis"
+            },
+            {
+              "ga": "caoga",
+              "gloss": "fifty",
+              "lemma": "caoga"
+            },
+            {
+              "ga": "bliain",
+              "gloss": "years",
+              "lemma": "bliain"
+            },
+            {
+              "ga": "anuas",
+              "gloss": "down to now",
+              "lemma": "anuas",
+              "punctuation": ","
+            },
+            {
+              "ga": "foilsítear",
+              "gloss": "is published",
+              "lemma": "foilsigh",
+              "note": "Present autonomous used with 'le ... anuas' for ongoing duration ('has been published')"
+            },
+            {
+              "ga": "páipéar",
+              "gloss": "a paper",
+              "lemma": "páipéar"
+            },
+            {
+              "ga": "seachtainiúil",
+              "gloss": "weekly",
+              "lemma": "seachtainiúil"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "dTrá Lí",
+              "gloss": "Tralee",
+              "lemma": "trá",
+              "note": "Urú ('d-') after 'i'"
+            },
+            {
+              "ga": "do",
+              "gloss": "for",
+              "lemma": "do"
+            },
+            {
+              "ga": "phobal",
+              "gloss": "community / people",
+              "lemma": "pobal"
+            },
+            {
+              "ga": "Chiarraí",
+              "gloss": "of Kerry",
+              "lemma": "Ciarraí",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Le blianta beaga anuas, áfach, thit díolachán na gcóipeanna clóbhuailte go mór de réir mar a d'iompaigh léitheoirí ar an idirlíon.",
+          "english": "In recent years, however, sales of printed copies fell sharply as readers turned to the internet.",
+          "tokens": [
+            {
+              "ga": "Le blianta beaga anuas",
+              "gloss": "in recent years",
+              "lemma": "bliain",
+              "punctuation": ","
+            },
+            {
+              "ga": "áfach",
+              "gloss": "however",
+              "lemma": "áfach",
+              "punctuation": ","
+            },
+            {
+              "ga": "thit",
+              "gloss": "fell",
+              "lemma": "tit"
+            },
+            {
+              "ga": "díolachán",
+              "gloss": "sales",
+              "lemma": "díolachán"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "gcóipeanna",
+              "gloss": "copies",
+              "lemma": "cóip",
+              "note": "Urú ('g-') on genitive plural after 'na'"
+            },
+            {
+              "ga": "clóbhuailte",
+              "gloss": "printed",
+              "lemma": "clóbhuail"
+            },
+            {
+              "ga": "go mór",
+              "gloss": "greatly / sharply",
+              "lemma": "mór"
+            },
+            {
+              "ga": "de réir mar",
+              "gloss": "as / according as",
+              "lemma": "réir"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "d'iompaigh",
+              "gloss": "turned",
+              "lemma": "iompaigh",
+              "note": "'iompaigh ar X' = turn to X"
+            },
+            {
+              "ga": "léitheoirí",
+              "gloss": "readers",
+              "lemma": "léitheoir"
+            },
+            {
+              "ga": "ar",
+              "gloss": "to / onto",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "idirlíon",
+              "gloss": "internet",
+              "lemma": "idirlíon",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "In ionad géilleadh don mheath sin, bheartaigh foireann an nuachtáin aip nua nuachta a sheoladh anuraidh.",
+          "english": "Instead of giving in to that decline, the newspaper's team decided to launch a new news app last year.",
+          "tokens": [
+            {
+              "ga": "In ionad",
+              "gloss": "instead of",
+              "lemma": "ionad"
+            },
+            {
+              "ga": "géilleadh",
+              "gloss": "yielding / giving in",
+              "lemma": "géill"
+            },
+            {
+              "ga": "don",
+              "gloss": "to the",
+              "lemma": "do"
+            },
+            {
+              "ga": "mheath",
+              "gloss": "decline",
+              "lemma": "meath",
+              "note": "Séimhiú after 'don'"
+            },
+            {
+              "ga": "sin",
+              "gloss": "that",
+              "lemma": "sin",
+              "punctuation": ","
+            },
+            {
+              "ga": "bheartaigh",
+              "gloss": "decided",
+              "lemma": "beartaigh"
+            },
+            {
+              "ga": "foireann",
+              "gloss": "team / staff",
+              "lemma": "foireann"
+            },
+            {
+              "ga": "an",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "nuachtáin",
+              "gloss": "newspaper",
+              "lemma": "nuachtán"
+            },
+            {
+              "ga": "aip",
+              "gloss": "an app",
+              "lemma": "aip"
+            },
+            {
+              "ga": "nua",
+              "gloss": "new",
+              "lemma": "nua"
+            },
+            {
+              "ga": "nuachta",
+              "gloss": "of news",
+              "lemma": "nuacht"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "sheoladh",
+              "gloss": "launch",
+              "lemma": "seol"
+            },
+            {
+              "ga": "anuraidh",
+              "gloss": "last year",
+              "lemma": "anuraidh",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Cuirtear gearrfhíseáin agus leaganacha fuaime de na príomhailt ar fáil inti gach maidin roimh a seacht a chlog.",
+          "english": "Short videos and audio versions of the main articles are made available in it every morning before seven o'clock.",
+          "tokens": [
+            {
+              "ga": "Cuirtear",
+              "gloss": "are put / made",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "gearrfhíseáin",
+              "gloss": "short videos",
+              "lemma": "gearrfhíseán"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "leaganacha",
+              "gloss": "versions",
+              "lemma": "leagan"
+            },
+            {
+              "ga": "fuaime",
+              "gloss": "audio (of sound)",
+              "lemma": "fuaim"
+            },
+            {
+              "ga": "de",
+              "gloss": "of",
+              "lemma": "de"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "príomhailt",
+              "gloss": "main articles",
+              "lemma": "príomhalt"
+            },
+            {
+              "ga": "ar fáil",
+              "gloss": "available",
+              "lemma": "faigh"
+            },
+            {
+              "ga": "inti",
+              "gloss": "in it (her)",
+              "lemma": "i",
+              "note": "Prepositional pronoun 'i + sí' referring to feminine 'aip'"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "maidin",
+              "gloss": "morning",
+              "lemma": "maidin"
+            },
+            {
+              "ga": "roimh",
+              "gloss": "before",
+              "lemma": "roimh"
+            },
+            {
+              "ga": "a seacht",
+              "gloss": "seven",
+              "lemma": "seacht"
+            },
+            {
+              "ga": "a chlog",
+              "gloss": "o'clock",
+              "lemma": "clog",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Dúirt an t-eagarthóir, Síle Ní Mhurchú, go mbíonn an-tóir ar na míreanna fuaime i measc daoine a bhíonn ag taisteal chun na hoibre.",
+          "english": "The editor, Síle Ní Mhurchú, said that the audio items are very popular among people travelling to work.",
+          "tokens": [
+            {
+              "ga": "Dúirt",
+              "gloss": "said",
+              "lemma": "abair"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "t-eagarthóir",
+              "gloss": "editor",
+              "lemma": "eagarthóir",
+              "punctuation": ","
+            },
+            {
+              "ga": "Síle Ní Mhurchú",
+              "gloss": "Síle Ní Mhurchú",
+              "lemma": "Síle",
+              "punctuation": ","
+            },
+            {
+              "ga": "go",
+              "gloss": "that",
+              "lemma": "go"
+            },
+            {
+              "ga": "mbíonn",
+              "gloss": "is (habitually)",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an-tóir",
+              "gloss": "great demand / popularity",
+              "lemma": "tóir",
+              "note": "'bíonn an-tóir ar X' = X is very popular"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on / for",
+              "lemma": "ar"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "míreanna",
+              "gloss": "items / segments",
+              "lemma": "mír"
+            },
+            {
+              "ga": "fuaime",
+              "gloss": "audio",
+              "lemma": "fuaim"
+            },
+            {
+              "ga": "i measc",
+              "gloss": "among",
+              "lemma": "measc"
+            },
+            {
+              "ga": "daoine",
+              "gloss": "people",
+              "lemma": "duine"
+            },
+            {
+              "ga": "a",
+              "gloss": "who",
+              "lemma": "a"
+            },
+            {
+              "ga": "bhíonn",
+              "gloss": "are (habitually)",
+              "lemma": "bí"
+            },
+            {
+              "ga": "ag taisteal",
+              "gloss": "travelling",
+              "lemma": "taisteal"
+            },
+            {
+              "ga": "chun",
+              "gloss": "to",
+              "lemma": "chun"
+            },
+            {
+              "ga": "na",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "hoibre",
+              "gloss": "work",
+              "lemma": "obair",
+              "note": "Feminine genitive singular of 'obair' with 'h-' after 'na'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Ina theannta sin, cheannaigh na céadta Éireannach thar lear síntiús bliantúil chun coinneáil suas leis an nuacht ón mbaile.",
+          "english": "Furthermore, hundreds of Irish people abroad bought an annual subscription to keep up with news from home.",
+          "tokens": [
+            {
+              "ga": "Ina theannta sin",
+              "gloss": "furthermore / in addition",
+              "lemma": "teannta",
+              "punctuation": ","
+            },
+            {
+              "ga": "cheannaigh",
+              "gloss": "bought",
+              "lemma": "ceannaigh"
+            },
+            {
+              "ga": "na",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "céadta",
+              "gloss": "hundreds",
+              "lemma": "céad"
+            },
+            {
+              "ga": "Éireannach",
+              "gloss": "Irish people",
+              "lemma": "Éireannach",
+              "note": "Singular form follows 'na céadta'"
+            },
+            {
+              "ga": "thar lear",
+              "gloss": "abroad",
+              "lemma": "lear"
+            },
+            {
+              "ga": "síntiús",
+              "gloss": "a subscription",
+              "lemma": "síntiús"
+            },
+            {
+              "ga": "bliantúil",
+              "gloss": "annual",
+              "lemma": "bliantúil"
+            },
+            {
+              "ga": "chun",
+              "gloss": "to",
+              "lemma": "chun"
+            },
+            {
+              "ga": "coinneáil suas",
+              "gloss": "keep up",
+              "lemma": "coinnigh"
+            },
+            {
+              "ga": "leis",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "nuacht",
+              "gloss": "news",
+              "lemma": "nuacht"
+            },
+            {
+              "ga": "ón",
+              "gloss": "from",
+              "lemma": "ó"
+            },
+            {
+              "ga": "mbaile",
+              "gloss": "home",
+              "lemma": "baile",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "irish": "Cruthaíonn an t-athrú seo gur féidir le hiriseoireacht áitiúil bláthú má bhaintear leas cruthaitheach as uirlisí nua-aimseartha.",
+          "english": "This change proves that local journalism can flourish if creative use is made of modern tools.",
+          "tokens": [
+            {
+              "ga": "Cruthaíonn",
+              "gloss": "proves",
+              "lemma": "cruthaigh"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "t-athrú",
+              "gloss": "change",
+              "lemma": "athrú"
+            },
+            {
+              "ga": "seo",
+              "gloss": "this",
+              "lemma": "seo"
+            },
+            {
+              "ga": "gur féidir",
+              "gloss": "that it is possible / can",
+              "lemma": "féidir"
+            },
+            {
+              "ga": "le",
+              "gloss": "with / for",
+              "lemma": "le"
+            },
+            {
+              "ga": "hiriseoireacht",
+              "gloss": "journalism",
+              "lemma": "iriseoireacht",
+              "note": "Prefix 'h-' on vowel after preposition 'le'"
+            },
+            {
+              "ga": "áitiúil",
+              "gloss": "local",
+              "lemma": "áitiúil"
+            },
+            {
+              "ga": "bláthú",
+              "gloss": "to flourish",
+              "lemma": "bláthaigh"
+            },
+            {
+              "ga": "má",
+              "gloss": "if",
+              "lemma": "má"
+            },
+            {
+              "ga": "bhaintear",
+              "gloss": "is extracted / made",
+              "lemma": "bain",
+              "note": "'bain leas as X' = make use of X; séimhiú on present autonomous after 'má'"
+            },
+            {
+              "ga": "leas",
+              "gloss": "use / benefit",
+              "lemma": "leas"
+            },
+            {
+              "ga": "cruthaitheach",
+              "gloss": "creative",
+              "lemma": "cruthaitheach"
+            },
+            {
+              "ga": "as",
+              "gloss": "out of / of",
+              "lemma": "as"
+            },
+            {
+              "ga": "uirlisí",
+              "gloss": "tools",
+              "lemma": "uirlis"
+            },
+            {
+              "ga": "nua-aimseartha",
+              "gloss": "modern",
+              "lemma": "nua-aimseartha",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Cé acu is mó a bhaineann tairbhe as na míreanna fuaime ar an aip, dar leis an eagarthóir?",
+          "promptLanguage": "ga",
+          "options": [
+            "Páistí bunscoile sa bhaile",
+            "Daoine a bhíonn ag taisteal chun na hoibre",
+            "Turasóirí nach labhraíonn Béarla",
+            "Foirne spóirt gairmiúla"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Deir Síle Ní Mhurchú in abairt 5 go mbíonn an-tóir ar na míreanna fuaime i measc daoine a bhíonn ag taisteal chun na hoibre.",
+          "evidenceSentenceId": "s5"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Ní cheannaíonn aon duine atá ina chónaí thar lear síntiús leis an nuachtán.",
+          "promptLanguage": "ga",
+          "correctAnswer": "false",
+          "explanation": "Deir abairt 6 gur cheannaigh na céadta Éireannach thar lear síntiús bliantúil chun coinneáil suas leis an nuacht ón mbaile.",
+          "evidenceSentenceId": "s6"
+        },
+        {
+          "id": "q3",
+          "type": "tfnm",
+          "prompt": "Fuair an nuachtán deontas speisialta ón Aontas Eorpach chun an aip a fhorbairt.",
+          "promptLanguage": "ga",
+          "correctAnswer": "not-mentioned",
+          "explanation": "Ní dhéantar tagairt ar bith do dheontas ón Aontas Eorpach san alt."
+        },
+        {
+          "id": "q4",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a mhíníonn cén cineál ábhair a chuirtear ar fáil san aip gach maidin.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s4"],
+          "explanation": "Míníonn abairt 4 go gcuirtear gearrfhíseáin agus leaganacha fuaime de na príomhailt ar fáil inti gach maidin roimh a seacht a chlog."
+        }
+      ]
+    },
+    {
+      "id": "b2-media-and-technology-p2",
+      "title": "Rabhadh faoi Ríomhphoist Fhioscaireachta",
+      "format": "dialogue",
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "copula", "prepositional-pronouns", "mutations"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Clodagh",
+          "irish": "A Ruairí, fuair mé teachtaireacht aisteach ar maidin a deir go gcuirfear mo chuntas bainc ar fionraí inniu.",
+          "english": "Ruairí, I received a strange message this morning saying that my bank account will be suspended today.",
+          "tokens": [
+            {
+              "ga": "A",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Ruairí",
+              "gloss": "Ruairí",
+              "lemma": "Ruairí",
+              "punctuation": ","
+            },
+            {
+              "ga": "fuair",
+              "gloss": "received",
+              "lemma": "faigh"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "teachtaireacht",
+              "gloss": "a message",
+              "lemma": "teachtaireacht"
+            },
+            {
+              "ga": "aisteach",
+              "gloss": "strange",
+              "lemma": "aisteach"
+            },
+            {
+              "ga": "ar maidin",
+              "gloss": "this morning",
+              "lemma": "maidin"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "deir",
+              "gloss": "says",
+              "lemma": "abair",
+              "note": "Irregular 'deir' is not lenited after relative 'a'"
+            },
+            {
+              "ga": "go",
+              "gloss": "that",
+              "lemma": "go"
+            },
+            {
+              "ga": "gcuirfear",
+              "gloss": "will be put",
+              "lemma": "cuir",
+              "note": "Autonomous future of 'cuir' with urú ('g-') after 'go'"
+            },
+            {
+              "ga": "mo",
+              "gloss": "my",
+              "lemma": "mo"
+            },
+            {
+              "ga": "chuntas",
+              "gloss": "account",
+              "lemma": "cuntas"
+            },
+            {
+              "ga": "bainc",
+              "gloss": "bank",
+              "lemma": "banc"
+            },
+            {
+              "ga": "ar fionraí",
+              "gloss": "suspended",
+              "lemma": "fionraí",
+              "note": "'cuir ar fionraí' = suspend (fixed unlenited phrase)"
+            },
+            {
+              "ga": "inniu",
+              "gloss": "today",
+              "lemma": "inniu",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Ruairí",
+          "irish": "Ná cliceáil ar an nasc inti ar ór ná ar airgead, a Chlodagh!",
+          "english": "Do not click on the link in it under any circumstances, Clodagh!",
+          "tokens": [
+            {
+              "ga": "Ná",
+              "gloss": "do not",
+              "lemma": "ná"
+            },
+            {
+              "ga": "cliceáil",
+              "gloss": "click",
+              "lemma": "cliceáil"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "nasc",
+              "gloss": "link",
+              "lemma": "nasc"
+            },
+            {
+              "ga": "inti",
+              "gloss": "in it",
+              "lemma": "i"
+            },
+            {
+              "ga": "ar ór ná ar airgead",
+              "gloss": "for gold or silver (under any circumstances)",
+              "lemma": "ór",
+              "note": "Idiom meaning 'not for anything in the world'",
+              "punctuation": ","
+            },
+            {
+              "ga": "a",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Chlodagh",
+              "gloss": "Clodagh",
+              "lemma": "Clodagh",
+              "punctuation": "!"
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Clodagh",
+          "irish": "Bhí cuma sách inchreidte ar an lógó ag barr an leathanaigh, ach thug mé faoi deara botún litrithe sa seoladh.",
+          "english": "The logo at the top of the page looked fairly believable, but I noticed a spelling mistake in the address.",
+          "tokens": [
+            {
+              "ga": "Bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "cuma",
+              "gloss": "appearance / look",
+              "lemma": "cuma"
+            },
+            {
+              "ga": "sách",
+              "gloss": "fairly / quite",
+              "lemma": "sách"
+            },
+            {
+              "ga": "inchreidte",
+              "gloss": "believable / plausible",
+              "lemma": "inchreidte"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "lógó",
+              "gloss": "logo",
+              "lemma": "lógó"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "barr",
+              "gloss": "top",
+              "lemma": "barr"
+            },
+            {
+              "ga": "an",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "leathanaigh",
+              "gloss": "page",
+              "lemma": "leathanach",
+              "punctuation": ","
+            },
+            {
+              "ga": "ach",
+              "gloss": "but",
+              "lemma": "ach"
+            },
+            {
+              "ga": "thug",
+              "gloss": "gave (noticed)",
+              "lemma": "tabhair",
+              "note": "'tabhair faoi deara' = notice"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "faoi deara",
+              "gloss": "notice",
+              "lemma": "deara"
+            },
+            {
+              "ga": "botún",
+              "gloss": "a mistake",
+              "lemma": "botún"
+            },
+            {
+              "ga": "litrithe",
+              "gloss": "of spelling",
+              "lemma": "litriú"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "seoladh",
+              "gloss": "address",
+              "lemma": "seoladh",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Ruairí",
+          "irish": "Is maith an rud é go raibh tú chomh haireach sin, mar seoladh an chamscéim chéanna chuig cúigear eile san oifig inné.",
+          "english": "It is a good thing that you were so careful, because the same scam was sent to five other people in the office yesterday.",
+          "tokens": [
+            {
+              "ga": "Is maith",
+              "gloss": "is good",
+              "lemma": "maith"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "rud",
+              "gloss": "thing",
+              "lemma": "rud"
+            },
+            {
+              "ga": "é",
+              "gloss": "it",
+              "lemma": "sé"
+            },
+            {
+              "ga": "go",
+              "gloss": "that",
+              "lemma": "go"
+            },
+            {
+              "ga": "raibh",
+              "gloss": "were",
+              "lemma": "bí"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "chomh",
+              "gloss": "so",
+              "lemma": "chomh"
+            },
+            {
+              "ga": "haireach",
+              "gloss": "careful",
+              "lemma": "aireach",
+              "note": "'chomh' prefixes 'h-' to vowel-initial adjectives"
+            },
+            {
+              "ga": "sin",
+              "gloss": "that",
+              "lemma": "sin",
+              "punctuation": ","
+            },
+            {
+              "ga": "mar",
+              "gloss": "because",
+              "lemma": "mar"
+            },
+            {
+              "ga": "seoladh",
+              "gloss": "was sent",
+              "lemma": "seol",
+              "note": "Autonomous past tense of 'seol'"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "chamscéim",
+              "gloss": "scam",
+              "lemma": "camscéim",
+              "note": "Séimhiú on feminine noun 'camscéim' after 'an'"
+            },
+            {
+              "ga": "chéanna",
+              "gloss": "same",
+              "lemma": "céanna"
+            },
+            {
+              "ga": "chuig",
+              "gloss": "to",
+              "lemma": "chuig"
+            },
+            {
+              "ga": "cúigear",
+              "gloss": "five people",
+              "lemma": "cúigear"
+            },
+            {
+              "ga": "eile",
+              "gloss": "other",
+              "lemma": "eile"
+            },
+            {
+              "ga": "san",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "oifig",
+              "gloss": "office",
+              "lemma": "oifig"
+            },
+            {
+              "ga": "inné",
+              "gloss": "yesterday",
+              "lemma": "inné",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Ruairí",
+          "irish": "Dá líonfadh duine ar bith an fhoirm bhréige sin isteach, ghoidfí a shonraí logála láithreach.",
+          "english": "If anyone filled in that fake form, their login details would be stolen immediately.",
+          "tokens": [
+            {
+              "ga": "Dá",
+              "gloss": "if",
+              "lemma": "dá"
+            },
+            {
+              "ga": "líonfadh",
+              "gloss": "would fill",
+              "lemma": "líon"
+            },
+            {
+              "ga": "duine ar bith",
+              "gloss": "anyone",
+              "lemma": "duine"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "fhoirm",
+              "gloss": "form",
+              "lemma": "foirm",
+              "note": "Séimhiú on feminine noun 'foirm' after 'an'"
+            },
+            {
+              "ga": "bhréige",
+              "gloss": "fake / false",
+              "lemma": "bréag",
+              "note": "Séimhiú on attributive genitive modifying feminine 'foirm'"
+            },
+            {
+              "ga": "sin",
+              "gloss": "that",
+              "lemma": "sin"
+            },
+            {
+              "ga": "isteach",
+              "gloss": "in",
+              "lemma": "isteach",
+              "punctuation": ","
+            },
+            {
+              "ga": "ghoidfí",
+              "gloss": "would be stolen",
+              "lemma": "goid",
+              "note": "Autonomous conditional of 'goid'"
+            },
+            {
+              "ga": "a",
+              "gloss": "his / their",
+              "lemma": "a"
+            },
+            {
+              "ga": "shonraí",
+              "gloss": "details / data",
+              "lemma": "sonra"
+            },
+            {
+              "ga": "logála",
+              "gloss": "of login",
+              "lemma": "logáil"
+            },
+            {
+              "ga": "láithreach",
+              "gloss": "immediately",
+              "lemma": "láithreach",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "Clodagh",
+          "irish": "Cuirfidh mé ar aghaidh chuig an bhfoireann slándála í anois díreach ionas go gcuirfear bac ar an seoltóir.",
+          "english": "I will forward it to the security team right now so that the sender will be blocked.",
+          "tokens": [
+            {
+              "ga": "Cuirfidh",
+              "gloss": "will send / put",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "ar aghaidh",
+              "gloss": "forward",
+              "lemma": "aghaidh",
+              "note": "'cuir ar aghaidh' = forward"
+            },
+            {
+              "ga": "chuig",
+              "gloss": "to",
+              "lemma": "chuig"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bhfoireann",
+              "gloss": "team",
+              "lemma": "foireann",
+              "note": "Urú ('bh-') after 'chuig an'"
+            },
+            {
+              "ga": "slándála",
+              "gloss": "of security",
+              "lemma": "slándáil"
+            },
+            {
+              "ga": "í",
+              "gloss": "it (her)",
+              "lemma": "sí",
+              "note": "Refers to feminine 'teachtaireacht'"
+            },
+            {
+              "ga": "anois díreach",
+              "gloss": "right now",
+              "lemma": "anois"
+            },
+            {
+              "ga": "ionas go",
+              "gloss": "so that",
+              "lemma": "ionas"
+            },
+            {
+              "ga": "gcuirfear",
+              "gloss": "will be put",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "bac",
+              "gloss": "a block",
+              "lemma": "bac",
+              "note": "'cuir bac ar X' = block X"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "seoltóir",
+              "gloss": "sender",
+              "lemma": "seoltóir",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Cad a chuir amhras ar Chlodagh faoin teachtaireacht?",
+          "promptLanguage": "ga",
+          "options": [
+            "Ní raibh lógó ar bith ag barr an leathanaigh",
+            "Thug sí faoi deara botún litrithe sa seoladh",
+            "Bhí an teachtaireacht scríofa i bhFraincis",
+            "Chuir an banc glaoch gutháin uirthi roimhe sin"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Deir Clodagh in abairt 3 gur thug sí faoi deara botún litrithe sa seoladh cé go raibh cuma sách inchreidte ar an lógó.",
+          "evidenceSentenceId": "s3"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Fuair comhghleacaithe eile san oifig an chamscéim chéanna an lá roimhe sin.",
+          "promptLanguage": "ga",
+          "correctAnswer": "true",
+          "explanation": "Deir Ruairí in abairt 4 gur seoladh an chamscéim chéanna chuig cúigear eile san oifig inné.",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a insíonn cad a dhéanfaidh Clodagh leis an teachtaireacht anois.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s6"],
+          "explanation": "In abairt 6, deir Clodagh go gcuirfidh sí ar aghaidh chuig an bhfoireann slándála í ionas go gcuirfear bac ar an seoltóir."
+        }
+      ]
+    }
+  ]
+}

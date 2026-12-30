@@ -1,0 +1,2674 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "c1-history-and-society",
+    "title": "History & Society",
+    "description": "Civic debate, historical memory, cultural heritage, nuanced copula and cleft structures, and genitive plural mastery.",
+    "difficulty": "C1",
+    "topic": "History & Society",
+    "topicSlug": "history-and-society",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "c1-history-and-society-01",
+      "irish": "Is ar íobairt na nglúnta a chuaigh romhainn a tógadh saoirse an stáit seo.",
+      "english": "It was upon the sacrifice of the generations who went before us that the freedom of this state was built.",
+      "acceptedEnglish": [
+        "The freedom of this state was built upon the sacrifice of the generations that came before us.",
+        "It is on the sacrifice of the generations before us that this state's freedom was built."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["copula", "irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Is",
+          "gloss": "it was / is (cleft copula)",
+          "lemma": "is"
+        },
+        {
+          "ga": "ar",
+          "gloss": "upon / on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "íobairt",
+          "gloss": "sacrifice",
+          "lemma": "íobairt"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "nglúnta",
+          "gloss": "generations",
+          "lemma": "glúin",
+          "note": "Strong genitive plural of 'glúin' with urú ('n-') after 'na'"
+        },
+        {
+          "ga": "a",
+          "gloss": "who",
+          "lemma": "a"
+        },
+        {
+          "ga": "chuaigh",
+          "gloss": "went",
+          "lemma": "téigh"
+        },
+        {
+          "ga": "romhainn",
+          "gloss": "before us",
+          "lemma": "roimh",
+          "note": "Prepositional pronoun: roimh + sinn/muid"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "tógadh",
+          "gloss": "was built",
+          "lemma": "tóg",
+          "note": "Autonomous past tense remains unlenited after relative 'a'"
+        },
+        {
+          "ga": "saoirse",
+          "gloss": "freedom",
+          "lemma": "saoirse"
+        },
+        {
+          "ga": "an",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "stáit",
+          "gloss": "state",
+          "lemma": "stát"
+        },
+        {
+          "ga": "seo",
+          "gloss": "this",
+          "lemma": "seo",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-02",
+      "irish": "Caomhnaíodh lámhscríbhinní luachmhara na manach in ainneoin ionsaithe na Lochlannach.",
+      "english": "The monks' valuable manuscripts were preserved despite the attacks of the Vikings.",
+      "acceptedEnglish": [
+        "The precious manuscripts of the monks were preserved in spite of the Viking raids.",
+        "The valuable manuscripts of the monks were preserved despite the Viking attacks."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Caomhnaíodh",
+          "gloss": "were preserved",
+          "lemma": "caomhnaigh",
+          "note": "Autonomous past tense of 'caomhnaigh'"
+        },
+        {
+          "ga": "lámhscríbhinní",
+          "gloss": "manuscripts",
+          "lemma": "lámhscríbhinn"
+        },
+        {
+          "ga": "luachmhara",
+          "gloss": "valuable / precious",
+          "lemma": "luachmhar"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "manach",
+          "gloss": "monks",
+          "lemma": "manach",
+          "note": "Weak genitive plural of 'manach' ('m-' cannot take urú)"
+        },
+        {
+          "ga": "in ainneoin",
+          "gloss": "despite / in spite of",
+          "lemma": "ainneoin",
+          "note": "Compound preposition governing the genitive case"
+        },
+        {
+          "ga": "ionsaithe",
+          "gloss": "attacks / raids",
+          "lemma": "ionsaí"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "Lochlannach",
+          "gloss": "Vikings",
+          "lemma": "Lochlannach",
+          "note": "Weak genitive plural of 'Lochlannach'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-03",
+      "irish": "Is í an cheist is bunúsaí sa reifreann ná cé acu a neartófar nó a lagófar cearta an tsaoránaigh.",
+      "english": "The most fundamental question in the referendum is whether the citizen's rights will be strengthened or weakened.",
+      "acceptedEnglish": [
+        "The most fundamental question in the referendum is whether citizens' rights will be strengthened or weakened."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["copula", "mutations"],
+      "tokens": [
+        {
+          "ga": "Is í",
+          "gloss": "is (feminine copula)",
+          "lemma": "is",
+          "note": "Feminine subpredicate 'í' anticipates feminine 'an cheist'"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "cheist",
+          "gloss": "question",
+          "lemma": "ceist"
+        },
+        {
+          "ga": "is bunúsaí",
+          "gloss": "most fundamental",
+          "lemma": "bunúsach",
+          "note": "Superlative form of 'bunúsach'"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "reifreann",
+          "gloss": "referendum",
+          "lemma": "reifreann"
+        },
+        {
+          "ga": "ná",
+          "gloss": "namely / is",
+          "lemma": "ná",
+          "note": "Connective 'ná' links 'Is é/í an X ...' to an explanatory clause"
+        },
+        {
+          "ga": "cé acu",
+          "gloss": "whether",
+          "lemma": "cé"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "neartófar",
+          "gloss": "will be strengthened",
+          "lemma": "neartaigh"
+        },
+        {
+          "ga": "nó",
+          "gloss": "or",
+          "lemma": "nó"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "lagófar",
+          "gloss": "will be weakened",
+          "lemma": "lagaigh"
+        },
+        {
+          "ga": "cearta",
+          "gloss": "rights",
+          "lemma": "ceart"
+        },
+        {
+          "ga": "an",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "tsaoránaigh",
+          "gloss": "citizen",
+          "lemma": "saoránach",
+          "note": "Masculine genitive singular of 's-' + vowel noun prefixes 't-' after 'an'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-04",
+      "irish": "Dá mbeadh fostaíocht shásúil ar fáil sa bhaile an uair sin, ní bheadh an oiread sin daoine imithe thar sáile.",
+      "english": "If satisfactory employment had been available at home at that time, so many people would not have gone overseas.",
+      "acceptedEnglish": [
+        "Had satisfactory employment been available at home back then, so many people wouldn't have emigrated overseas."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Dá",
+          "gloss": "if",
+          "lemma": "dá"
+        },
+        {
+          "ga": "mbeadh",
+          "gloss": "had been / were",
+          "lemma": "bí"
+        },
+        {
+          "ga": "fostaíocht",
+          "gloss": "employment",
+          "lemma": "fostaíocht"
+        },
+        {
+          "ga": "shásúil",
+          "gloss": "satisfactory",
+          "lemma": "sásúil",
+          "note": "Séimhiú modifying feminine noun 'fostaíocht'"
+        },
+        {
+          "ga": "ar fáil",
+          "gloss": "available",
+          "lemma": "faigh"
+        },
+        {
+          "ga": "sa",
+          "gloss": "at / in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "bhaile",
+          "gloss": "home",
+          "lemma": "baile"
+        },
+        {
+          "ga": "an uair sin",
+          "gloss": "at that time",
+          "lemma": "uair",
+          "punctuation": ","
+        },
+        {
+          "ga": "ní",
+          "gloss": "not",
+          "lemma": "ní"
+        },
+        {
+          "ga": "bheadh",
+          "gloss": "would have / be",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an oiread sin",
+          "gloss": "so many",
+          "lemma": "oiread"
+        },
+        {
+          "ga": "daoine",
+          "gloss": "of people",
+          "lemma": "duine"
+        },
+        {
+          "ga": "imithe",
+          "gloss": "gone",
+          "lemma": "imigh"
+        },
+        {
+          "ga": "thar sáile",
+          "gloss": "overseas",
+          "lemma": "sáile",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-05",
+      "irish": "Áitíonn staraithe nua-aimseartha nár tugadh aird cheart ar ghlórtha na mban sna luathchartlanna.",
+      "english": "Modern historians argue that proper attention was not given to women's voices in the early archives.",
+      "acceptedEnglish": [
+        "Modern historians argue that due attention was not paid to the voices of women in the early archives."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Áitíonn",
+          "gloss": "argue",
+          "lemma": "áitigh"
+        },
+        {
+          "ga": "staraithe",
+          "gloss": "historians",
+          "lemma": "staraí"
+        },
+        {
+          "ga": "nua-aimseartha",
+          "gloss": "modern",
+          "lemma": "nua-aimseartha"
+        },
+        {
+          "ga": "nár",
+          "gloss": "that not (past)",
+          "lemma": "nár"
+        },
+        {
+          "ga": "tugadh",
+          "gloss": "was given",
+          "lemma": "tabhair",
+          "note": "'tabhair' uses regular past particles ('níor/gur/nár'), and autonomous past is unlenited"
+        },
+        {
+          "ga": "aird",
+          "gloss": "attention",
+          "lemma": "aird"
+        },
+        {
+          "ga": "cheart",
+          "gloss": "proper / due",
+          "lemma": "ceart",
+          "note": "Séimhiú modifying feminine noun 'aird'"
+        },
+        {
+          "ga": "ar",
+          "gloss": "to / on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "ghlórtha",
+          "gloss": "voices",
+          "lemma": "glór"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "mban",
+          "gloss": "women",
+          "lemma": "bean",
+          "note": "Irregular genitive plural 'ban' of 'bean' with urú ('m-') after 'na'"
+        },
+        {
+          "ga": "sna",
+          "gloss": "in the (plural)",
+          "lemma": "i"
+        },
+        {
+          "ga": "luathchartlanna",
+          "gloss": "early archives",
+          "lemma": "cartlann",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-06",
+      "irish": "Léirigh torthaí an daonáirimh gur mhéadaigh líon na gcainteoirí laethúla i roinnt ceantar uirbeach.",
+      "english": "The census results showed that the number of daily speakers increased in several urban areas.",
+      "acceptedEnglish": [
+        "The results of the census showed that the number of daily speakers grew in some urban districts."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Léirigh",
+          "gloss": "showed",
+          "lemma": "léirigh"
+        },
+        {
+          "ga": "torthaí",
+          "gloss": "results",
+          "lemma": "toradh"
+        },
+        {
+          "ga": "an",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "daonáirimh",
+          "gloss": "census",
+          "lemma": "daonáireamh"
+        },
+        {
+          "ga": "gur",
+          "gloss": "that (past)",
+          "lemma": "gur"
+        },
+        {
+          "ga": "mhéadaigh",
+          "gloss": "increased",
+          "lemma": "méadaigh"
+        },
+        {
+          "ga": "líon",
+          "gloss": "number",
+          "lemma": "líon"
+        },
+        {
+          "ga": "na",
+          "gloss": "of the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "gcainteoirí",
+          "gloss": "speakers",
+          "lemma": "cainteoir",
+          "note": "Strong genitive plural with urú ('g-') after 'na'"
+        },
+        {
+          "ga": "laethúla",
+          "gloss": "daily",
+          "lemma": "laethúil",
+          "note": "Plural adjective agrees with strong genitive plural 'gcainteoirí'"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "roinnt",
+          "gloss": "several / some",
+          "lemma": "roinnt",
+          "note": "'roinnt' governs the genitive plural"
+        },
+        {
+          "ga": "ceantar",
+          "gloss": "of districts / areas",
+          "lemma": "ceantar",
+          "note": "Weak genitive plural of 1st-declension 'ceantar'"
+        },
+        {
+          "ga": "uirbeach",
+          "gloss": "urban",
+          "lemma": "uirbeach",
+          "note": "Base-form adjective modifies weak genitive plural 'ceantar'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-07",
+      "irish": "Is beag duine a thuig ag an am cé chomh fada is a mhairfeadh iarmhairtí an chonartha sin.",
+      "english": "Few people understood at the time how long the consequences of that treaty would last.",
+      "acceptedEnglish": [
+        "Very few people realized at the time how long the repercussions of that treaty would endure."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["copula", "mutations"],
+      "tokens": [
+        {
+          "ga": "Is beag",
+          "gloss": "few ('it is little')",
+          "lemma": "beag",
+          "note": "'Is beag duine a...' = Few people..."
+        },
+        {
+          "ga": "duine",
+          "gloss": "person",
+          "lemma": "duine"
+        },
+        {
+          "ga": "a",
+          "gloss": "who",
+          "lemma": "a"
+        },
+        {
+          "ga": "thuig",
+          "gloss": "understood",
+          "lemma": "tuig"
+        },
+        {
+          "ga": "ag an am",
+          "gloss": "at the time",
+          "lemma": "am"
+        },
+        {
+          "ga": "cé chomh fada",
+          "gloss": "how long",
+          "lemma": "fada"
+        },
+        {
+          "ga": "is",
+          "gloss": "that",
+          "lemma": "is"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "mhairfeadh",
+          "gloss": "would last",
+          "lemma": "mair"
+        },
+        {
+          "ga": "iarmhairtí",
+          "gloss": "consequences",
+          "lemma": "iarmhairt"
+        },
+        {
+          "ga": "an",
+          "gloss": "of the",
+          "lemma": "an"
+        },
+        {
+          "ga": "chonartha",
+          "gloss": "treaty",
+          "lemma": "conradh",
+          "note": "Genitive singular of 'conradh' with séimhiú after masculine 'an'"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-08",
+      "irish": "Thángthas ar iarsmaí meánaoiseacha faoi shráideanna Chill Chainnigh agus obair thógála ar siúl.",
+      "english": "Medieval remains were discovered beneath the streets of Kilkenny while construction work was underway.",
+      "acceptedEnglish": [
+        "Medieval ruins were found under the streets of Kilkenny while building work was going on."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Thángthas",
+          "gloss": "one came / were found",
+          "lemma": "tar",
+          "note": "Irregular autonomous past of 'tar' ('tar ar X' = come across / discover X)"
+        },
+        {
+          "ga": "ar",
+          "gloss": "upon",
+          "lemma": "ar"
+        },
+        {
+          "ga": "iarsmaí",
+          "gloss": "remains / relics",
+          "lemma": "iarsma"
+        },
+        {
+          "ga": "meánaoiseacha",
+          "gloss": "medieval",
+          "lemma": "meánaoiseach"
+        },
+        {
+          "ga": "faoi",
+          "gloss": "beneath / under",
+          "lemma": "faoi"
+        },
+        {
+          "ga": "shráideanna",
+          "gloss": "streets",
+          "lemma": "sráid"
+        },
+        {
+          "ga": "Chill Chainnigh",
+          "gloss": "of Kilkenny",
+          "lemma": "cill"
+        },
+        {
+          "ga": "agus",
+          "gloss": "while (circumstantial 'agus')",
+          "lemma": "agus"
+        },
+        {
+          "ga": "obair",
+          "gloss": "work",
+          "lemma": "obair"
+        },
+        {
+          "ga": "thógála",
+          "gloss": "construction",
+          "lemma": "tógáil",
+          "note": "Séimhiú on attributive genitive modifying feminine 'obair'"
+        },
+        {
+          "ga": "ar siúl",
+          "gloss": "underway",
+          "lemma": "siúl",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-09",
+      "irish": "Dá mhéad a infheistítear i seirbhísí tuaithe, is ea is bríomhaire a bhíonn na pobail áitiúla.",
+      "english": "The more that is invested in rural services, the more vibrant the local communities are.",
+      "acceptedEnglish": [
+        "The more is invested in rural services, the livelier the local communities become."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["copula", "irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Dá mhéad",
+          "gloss": "the more",
+          "lemma": "méad",
+          "note": "Proportional correlative 'Dá mhéad ... is ea is [comparative]...'"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "infheistítear",
+          "gloss": "is invested",
+          "lemma": "infheistigh"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "seirbhísí",
+          "gloss": "services",
+          "lemma": "seirbhís"
+        },
+        {
+          "ga": "tuaithe",
+          "gloss": "rural (of countryside)",
+          "lemma": "tuath",
+          "punctuation": ","
+        },
+        {
+          "ga": "is ea",
+          "gloss": "it is (so much)",
+          "lemma": "is"
+        },
+        {
+          "ga": "is bríomhaire",
+          "gloss": "more vibrant / livelier",
+          "lemma": "bríomhar"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "bhíonn",
+          "gloss": "are (habitually)",
+          "lemma": "bí"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "pobail",
+          "gloss": "communities",
+          "lemma": "pobal"
+        },
+        {
+          "ga": "áitiúla",
+          "gloss": "local",
+          "lemma": "áitiúil",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-10",
+      "irish": "Bailíodh na mílte scéal béaloidis ó sheandaoine sular imigh an ghlúin sin ar shlí na fírinne.",
+      "english": "Thousands of folklore stories were collected from elderly people before that generation passed away.",
+      "acceptedEnglish": [
+        "Thousands of folk tales were gathered from older people before that generation passed on."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Bailíodh",
+          "gloss": "were collected",
+          "lemma": "bailigh"
+        },
+        {
+          "ga": "na",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "mílte",
+          "gloss": "thousands",
+          "lemma": "míle"
+        },
+        {
+          "ga": "scéal",
+          "gloss": "stories",
+          "lemma": "scéal"
+        },
+        {
+          "ga": "béaloidis",
+          "gloss": "of folklore",
+          "lemma": "béaloideas"
+        },
+        {
+          "ga": "ó",
+          "gloss": "from",
+          "lemma": "ó"
+        },
+        {
+          "ga": "sheandaoine",
+          "gloss": "elderly people",
+          "lemma": "seanduine"
+        },
+        {
+          "ga": "sular",
+          "gloss": "before (past)",
+          "lemma": "sula"
+        },
+        {
+          "ga": "imigh",
+          "gloss": "departed",
+          "lemma": "imigh"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "ghlúin",
+          "gloss": "generation",
+          "lemma": "glúin",
+          "note": "Séimhiú on feminine noun 'glúin' after 'an'"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin"
+        },
+        {
+          "ga": "ar shlí na fírinne",
+          "gloss": "onto the way of truth (passed away)",
+          "lemma": "slí",
+          "note": "Euphemistic idiom 'imigh ar shlí na fírinne' = pass away",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-11",
+      "irish": "Níor mhór do na polaiteoirí míniú soiléir a thabhairt ar an moill a bhain leis an scéim thithíochta.",
+      "english": "The politicians had to give a clear explanation for the delay connected with the housing scheme.",
+      "acceptedEnglish": [
+        "The politicians needed to provide a clear explanation for the delay surrounding the housing scheme."
+      ],
+      "acceptedIrish": [
+        "Níor mhór do na polaiteoirí míniú soiléir a thabhairt ar an moill a bhain leis an scéim tithíochta."
+      ],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["copula", "irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Níor mhór",
+          "gloss": "had to / was necessary",
+          "lemma": "mór",
+          "note": "Past/conditional copula 'Níor mhór do X' = X had to / needed to"
+        },
+        {
+          "ga": "do",
+          "gloss": "for",
+          "lemma": "do"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "polaiteoirí",
+          "gloss": "politicians",
+          "lemma": "polaiteoir"
+        },
+        {
+          "ga": "míniú",
+          "gloss": "an explanation",
+          "lemma": "míniú"
+        },
+        {
+          "ga": "soiléir",
+          "gloss": "clear",
+          "lemma": "soiléir"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "thabhairt",
+          "gloss": "give",
+          "lemma": "tabhair"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on / for",
+          "lemma": "ar"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "moill",
+          "gloss": "delay",
+          "lemma": "moill",
+          "note": "'m-' does not take urú after 'ar an'"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "bhain",
+          "gloss": "related / pertained",
+          "lemma": "bain",
+          "note": "'bain le X' = relate to / concern X"
+        },
+        {
+          "ga": "leis",
+          "gloss": "with",
+          "lemma": "le"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "scéim",
+          "gloss": "scheme",
+          "lemma": "scéim"
+        },
+        {
+          "ga": "thithíochta",
+          "gloss": "housing",
+          "lemma": "tithíocht",
+          "note": "Séimhiú on attributive genitive modifying feminine 'scéim'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-12",
+      "irish": "Ní hé amháin gur athchóiríodh an caisleán ársa, ach osclaíodh ionad oidhreachta ann don phobal freisin.",
+      "english": "Not only was the ancient castle restored, but a heritage centre was also opened in it for the public.",
+      "acceptedEnglish": [
+        "Not only was the ancient castle restored, a heritage center was also opened there for the public."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["copula", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Ní hé amháin",
+          "gloss": "not only",
+          "lemma": "is",
+          "note": "Correlative copula structure 'Ní hé amháin go/gur ... ach ...'"
+        },
+        {
+          "ga": "gur",
+          "gloss": "that (past)",
+          "lemma": "gur"
+        },
+        {
+          "ga": "athchóiríodh",
+          "gloss": "was restored",
+          "lemma": "athchóirigh"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "caisleán",
+          "gloss": "castle",
+          "lemma": "caisleán"
+        },
+        {
+          "ga": "ársa",
+          "gloss": "ancient",
+          "lemma": "ársa",
+          "punctuation": ","
+        },
+        {
+          "ga": "ach",
+          "gloss": "but",
+          "lemma": "ach"
+        },
+        {
+          "ga": "osclaíodh",
+          "gloss": "was opened",
+          "lemma": "oscail"
+        },
+        {
+          "ga": "ionad",
+          "gloss": "a centre",
+          "lemma": "ionad"
+        },
+        {
+          "ga": "oidhreachta",
+          "gloss": "of heritage",
+          "lemma": "oidhreacht"
+        },
+        {
+          "ga": "ann",
+          "gloss": "in it / there",
+          "lemma": "i"
+        },
+        {
+          "ga": "don",
+          "gloss": "for the",
+          "lemma": "do"
+        },
+        {
+          "ga": "phobal",
+          "gloss": "public",
+          "lemma": "pobal"
+        },
+        {
+          "ga": "freisin",
+          "gloss": "also",
+          "lemma": "freisin",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-13",
+      "irish": "Cé go ndeachaigh cuid mhór díobh go Meiriceá, choinnigh siad greim daingean ar chultúr a sinsear.",
+      "english": "Although many of them went to America, they kept a firm hold on the culture of their ancestors.",
+      "acceptedEnglish": [
+        "Even though a large number of them went to America, they maintained a strong grip on their ancestors' culture."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Cé go",
+          "gloss": "although",
+          "lemma": "cé"
+        },
+        {
+          "ga": "ndeachaigh",
+          "gloss": "went",
+          "lemma": "téigh",
+          "note": "Dependent past of 'téigh' with urú ('n-') after 'cé go'"
+        },
+        {
+          "ga": "cuid",
+          "gloss": "a portion / many",
+          "lemma": "cuid"
+        },
+        {
+          "ga": "mhór",
+          "gloss": "large",
+          "lemma": "mór"
+        },
+        {
+          "ga": "díobh",
+          "gloss": "of them",
+          "lemma": "de",
+          "note": "Prepositional pronoun: de + siad"
+        },
+        {
+          "ga": "go",
+          "gloss": "to",
+          "lemma": "go"
+        },
+        {
+          "ga": "Meiriceá",
+          "gloss": "America",
+          "lemma": "Meiriceá",
+          "punctuation": ","
+        },
+        {
+          "ga": "choinnigh",
+          "gloss": "kept",
+          "lemma": "coinnigh"
+        },
+        {
+          "ga": "siad",
+          "gloss": "they",
+          "lemma": "siad"
+        },
+        {
+          "ga": "greim",
+          "gloss": "a grip / hold",
+          "lemma": "greim"
+        },
+        {
+          "ga": "daingean",
+          "gloss": "firm",
+          "lemma": "daingean"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "chultúr",
+          "gloss": "culture",
+          "lemma": "cultúr"
+        },
+        {
+          "ga": "a",
+          "gloss": "of their",
+          "lemma": "a"
+        },
+        {
+          "ga": "sinsear",
+          "gloss": "ancestors",
+          "lemma": "sinsear",
+          "note": "Genitive plural of 'sinsear' ('s-' takes no urú)",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "c1-history-and-society-p1",
+      "title": "Athbheochan Lár na Cathrach i bPort Láirge",
+      "format": "article",
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "copula", "prepositional-pronouns", "mutations"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Tá stair shaibhir ag Port Láirge, an chathair is sine in Éirinn, áit ar bhunaigh na Lochlannaigh calafort breis agus míle bliain ó shin.",
+          "english": "Waterford, the oldest city in Ireland, has a rich history, where the Vikings founded a port over a thousand years ago.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "stair",
+              "gloss": "history",
+              "lemma": "stair"
+            },
+            {
+              "ga": "shaibhir",
+              "gloss": "rich",
+              "lemma": "saibhir",
+              "note": "Séimhiú modifying feminine 'stair'"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "Port Láirge",
+              "gloss": "Waterford",
+              "lemma": "port",
+              "punctuation": ","
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "chathair",
+              "gloss": "city",
+              "lemma": "cathair"
+            },
+            {
+              "ga": "is sine",
+              "gloss": "oldest",
+              "lemma": "sean",
+              "note": "Superlative of 'sean'"
+            },
+            {
+              "ga": "in",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "Éirinn",
+              "gloss": "Ireland",
+              "lemma": "Éire",
+              "punctuation": ","
+            },
+            {
+              "ga": "áit",
+              "gloss": "a place / where",
+              "lemma": "áit"
+            },
+            {
+              "ga": "ar",
+              "gloss": "in which (past)",
+              "lemma": "ar"
+            },
+            {
+              "ga": "bhunaigh",
+              "gloss": "founded",
+              "lemma": "bunaigh"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "Lochlannaigh",
+              "gloss": "Vikings",
+              "lemma": "Lochlannach"
+            },
+            {
+              "ga": "calafort",
+              "gloss": "a port / harbour",
+              "lemma": "calafort"
+            },
+            {
+              "ga": "breis agus",
+              "gloss": "more than / over",
+              "lemma": "breis"
+            },
+            {
+              "ga": "míle",
+              "gloss": "a thousand",
+              "lemma": "míle"
+            },
+            {
+              "ga": "bliain",
+              "gloss": "years",
+              "lemma": "bliain"
+            },
+            {
+              "ga": "ó shin",
+              "gloss": "ago",
+              "lemma": "sin",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Le tamall de bhlianta anuas, áfach, bhí foirgnimh stairiúla i lár na cathrach ina luí go folamh de bharr athruithe ar nósanna siopadóireachta.",
+          "english": "For a number of years recently, however, historic buildings in the city centre had been lying empty due to changes in shopping habits.",
+          "tokens": [
+            {
+              "ga": "Le tamall de bhlianta anuas",
+              "gloss": "for some years past",
+              "lemma": "tamall",
+              "punctuation": ","
+            },
+            {
+              "ga": "áfach",
+              "gloss": "however",
+              "lemma": "áfach",
+              "punctuation": ","
+            },
+            {
+              "ga": "bhí",
+              "gloss": "were",
+              "lemma": "bí"
+            },
+            {
+              "ga": "foirgnimh",
+              "gloss": "buildings",
+              "lemma": "foirgneamh"
+            },
+            {
+              "ga": "stairiúla",
+              "gloss": "historic",
+              "lemma": "stairiúil"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "lár",
+              "gloss": "centre",
+              "lemma": "lár"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "cathrach",
+              "gloss": "city",
+              "lemma": "cathair"
+            },
+            {
+              "ga": "ina luí",
+              "gloss": "lying",
+              "lemma": "luigh"
+            },
+            {
+              "ga": "go folamh",
+              "gloss": "empty",
+              "lemma": "folamh"
+            },
+            {
+              "ga": "de bharr",
+              "gloss": "due to",
+              "lemma": "barr"
+            },
+            {
+              "ga": "athruithe",
+              "gloss": "of changes",
+              "lemma": "athrú"
+            },
+            {
+              "ga": "ar",
+              "gloss": "in / on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "nósanna",
+              "gloss": "habits",
+              "lemma": "nós"
+            },
+            {
+              "ga": "siopadóireachta",
+              "gloss": "of shopping",
+              "lemma": "siopadóireacht",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Chun dul i ngleic leis an meath sin, cuireadh tionscadal cuimsitheach athnuachana ar bun i gcomhar leis an bpobal áitiúil.",
+          "english": "To tackle that decline, a comprehensive renewal project was established in partnership with the local community.",
+          "tokens": [
+            {
+              "ga": "Chun",
+              "gloss": "to / in order to",
+              "lemma": "chun"
+            },
+            {
+              "ga": "dul i ngleic",
+              "gloss": "tackle / grapple",
+              "lemma": "gleic",
+              "note": "'téigh i ngleic le X' = tackle / deal with X"
+            },
+            {
+              "ga": "leis",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "meath",
+              "gloss": "decline",
+              "lemma": "meath"
+            },
+            {
+              "ga": "sin",
+              "gloss": "that",
+              "lemma": "sin",
+              "punctuation": ","
+            },
+            {
+              "ga": "cuireadh",
+              "gloss": "was put",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "tionscadal",
+              "gloss": "a project",
+              "lemma": "tionscadal"
+            },
+            {
+              "ga": "cuimsitheach",
+              "gloss": "comprehensive",
+              "lemma": "cuimsitheach"
+            },
+            {
+              "ga": "athnuachana",
+              "gloss": "of renewal",
+              "lemma": "athnuachan"
+            },
+            {
+              "ga": "ar bun",
+              "gloss": "established",
+              "lemma": "bun"
+            },
+            {
+              "ga": "i gcomhar leis",
+              "gloss": "in partnership with",
+              "lemma": "comhar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bpobal",
+              "gloss": "community",
+              "lemma": "pobal"
+            },
+            {
+              "ga": "áitiúil",
+              "gloss": "local",
+              "lemma": "áitiúil",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Deisíodh aghaidheanna na seanfhoirgneamh go cúramach agus rinneadh ceantar coisithe de roinnt sráideanna cúnga.",
+          "english": "The facades of the old buildings were carefully repaired and several narrow streets were turned into a pedestrian zone.",
+          "tokens": [
+            {
+              "ga": "Deisíodh",
+              "gloss": "were repaired",
+              "lemma": "deisigh"
+            },
+            {
+              "ga": "aghaidheanna",
+              "gloss": "facades / fronts",
+              "lemma": "aghaidh"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "seanfhoirgneamh",
+              "gloss": "old buildings",
+              "lemma": "foirgneamh",
+              "note": "Weak genitive plural of 'seanfhoirgneamh'"
+            },
+            {
+              "ga": "go cúramach",
+              "gloss": "carefully",
+              "lemma": "cúramach"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "rinneadh",
+              "gloss": "was made",
+              "lemma": "déan",
+              "note": "'déan X de Y' = turn Y into X"
+            },
+            {
+              "ga": "ceantar",
+              "gloss": "a zone / area",
+              "lemma": "ceantar"
+            },
+            {
+              "ga": "coisithe",
+              "gloss": "of pedestrians",
+              "lemma": "coisí"
+            },
+            {
+              "ga": "de",
+              "gloss": "of / out of",
+              "lemma": "de"
+            },
+            {
+              "ga": "roinnt",
+              "gloss": "several",
+              "lemma": "roinnt"
+            },
+            {
+              "ga": "sráideanna",
+              "gloss": "streets",
+              "lemma": "sráid"
+            },
+            {
+              "ga": "cúnga",
+              "gloss": "narrow",
+              "lemma": "cúng",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Ba í an ghné ba nuálaí den phlean ná na hurláir uachtaracha os cionn na siopaí a thiontú ina n-árasáin chónaithe.",
+          "english": "The most innovative aspect of the plan was converting the upper floors above the shops into residential apartments.",
+          "tokens": [
+            {
+              "ga": "Ba í",
+              "gloss": "was (feminine copula)",
+              "lemma": "is"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "ghné",
+              "gloss": "aspect / feature",
+              "lemma": "gné",
+              "note": "Séimhiú on feminine noun 'gné' after 'an'"
+            },
+            {
+              "ga": "ba nuálaí",
+              "gloss": "most innovative",
+              "lemma": "nuálach"
+            },
+            {
+              "ga": "den",
+              "gloss": "of the",
+              "lemma": "de"
+            },
+            {
+              "ga": "phlean",
+              "gloss": "plan",
+              "lemma": "plean"
+            },
+            {
+              "ga": "ná",
+              "gloss": "namely",
+              "lemma": "ná"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "hurláir",
+              "gloss": "floors",
+              "lemma": "urlár"
+            },
+            {
+              "ga": "uachtaracha",
+              "gloss": "upper",
+              "lemma": "uachtarach"
+            },
+            {
+              "ga": "os cionn",
+              "gloss": "above",
+              "lemma": "ceann"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "siopaí",
+              "gloss": "shops",
+              "lemma": "siopa"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "thiontú",
+              "gloss": "convert",
+              "lemma": "tiontaigh"
+            },
+            {
+              "ga": "ina",
+              "gloss": "into (in their)",
+              "lemma": "i"
+            },
+            {
+              "ga": "n-árasáin",
+              "gloss": "apartments",
+              "lemma": "árasán",
+              "note": "Prefix 'n-' after plural possessive in 'ina'"
+            },
+            {
+              "ga": "chónaithe",
+              "gloss": "residential",
+              "lemma": "cónaigh",
+              "note": "Séimhiú after slender-ending plural 'n-árasáin'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Mar thoradh air sin, tá teaghlaigh óga agus ceardaithe cruthaitheacha tar éis bogadh ar ais go croílár na cathrach.",
+          "english": "As a result of that, young families and creative craftspeople have moved back to the heart of the city.",
+          "tokens": [
+            {
+              "ga": "Mar thoradh air sin",
+              "gloss": "as a result of that",
+              "lemma": "toradh",
+              "punctuation": ","
+            },
+            {
+              "ga": "tá",
+              "gloss": "are",
+              "lemma": "bí"
+            },
+            {
+              "ga": "teaghlaigh",
+              "gloss": "families",
+              "lemma": "teaghlach"
+            },
+            {
+              "ga": "óga",
+              "gloss": "young",
+              "lemma": "óg"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "ceardaithe",
+              "gloss": "craftspeople",
+              "lemma": "ceardaí"
+            },
+            {
+              "ga": "cruthaitheacha",
+              "gloss": "creative",
+              "lemma": "cruthaitheach"
+            },
+            {
+              "ga": "tar éis",
+              "gloss": "after (have just)",
+              "lemma": "éis"
+            },
+            {
+              "ga": "bogadh",
+              "gloss": "moving",
+              "lemma": "bog"
+            },
+            {
+              "ga": "ar ais",
+              "gloss": "back",
+              "lemma": "ais"
+            },
+            {
+              "ga": "go",
+              "gloss": "to",
+              "lemma": "go"
+            },
+            {
+              "ga": "croílár",
+              "gloss": "heart / core",
+              "lemma": "croílár"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "cathrach",
+              "gloss": "city",
+              "lemma": "cathair",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "irish": "Áitíonn roinnt trádálaithe, mar sin féin, go bhfuil ganntanas spásanna páirceála ag cur as do chuairteoirí ón tuath.",
+          "english": "Some traders argue, nevertheless, that a shortage of parking spaces is inconveniencing visitors from the countryside.",
+          "tokens": [
+            {
+              "ga": "Áitíonn",
+              "gloss": "argue",
+              "lemma": "áitigh"
+            },
+            {
+              "ga": "roinnt",
+              "gloss": "some",
+              "lemma": "roinnt"
+            },
+            {
+              "ga": "trádálaithe",
+              "gloss": "of traders",
+              "lemma": "trádálaí",
+              "punctuation": ","
+            },
+            {
+              "ga": "mar sin féin",
+              "gloss": "nevertheless",
+              "lemma": "sin",
+              "punctuation": ","
+            },
+            {
+              "ga": "go",
+              "gloss": "that",
+              "lemma": "go"
+            },
+            {
+              "ga": "bhfuil",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "ganntanas",
+              "gloss": "a shortage",
+              "lemma": "ganntanas"
+            },
+            {
+              "ga": "spásanna",
+              "gloss": "of spaces",
+              "lemma": "spás"
+            },
+            {
+              "ga": "páirceála",
+              "gloss": "parking",
+              "lemma": "páirceáil"
+            },
+            {
+              "ga": "ag cur as do",
+              "gloss": "inconveniencing / bothering",
+              "lemma": "cuir",
+              "note": "'cuir as do X' = inconvenience / trouble X"
+            },
+            {
+              "ga": "chuairteoirí",
+              "gloss": "visitors",
+              "lemma": "cuairteoir"
+            },
+            {
+              "ga": "ón",
+              "gloss": "from the",
+              "lemma": "ó"
+            },
+            {
+              "ga": "tuath",
+              "gloss": "countryside",
+              "lemma": "tuath",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "irish": "Is léir go gcaitheann lucht pleanála cothromaíocht íogair a bhaint amach idir caomhnú na hoidhreachta agus riachtanais laethúla na tráchtála.",
+          "english": "It is clear that planners must strike a delicate balance between heritage preservation and the daily needs of commerce.",
+          "tokens": [
+            {
+              "ga": "Is léir",
+              "gloss": "it is clear",
+              "lemma": "léir"
+            },
+            {
+              "ga": "go",
+              "gloss": "that",
+              "lemma": "go"
+            },
+            {
+              "ga": "gcaitheann",
+              "gloss": "must",
+              "lemma": "caith"
+            },
+            {
+              "ga": "lucht pleanála",
+              "gloss": "planners",
+              "lemma": "lucht"
+            },
+            {
+              "ga": "cothromaíocht",
+              "gloss": "a balance",
+              "lemma": "cothromaíocht"
+            },
+            {
+              "ga": "íogair",
+              "gloss": "delicate",
+              "lemma": "íogair"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "bhaint amach",
+              "gloss": "achieve / strike",
+              "lemma": "bain"
+            },
+            {
+              "ga": "idir",
+              "gloss": "between",
+              "lemma": "idir",
+              "note": "'idir' meaning 'between' does not cause lenition"
+            },
+            {
+              "ga": "caomhnú",
+              "gloss": "preservation",
+              "lemma": "caomhnaigh"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "hoidhreachta",
+              "gloss": "heritage",
+              "lemma": "oidhreacht"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "riachtanais",
+              "gloss": "needs",
+              "lemma": "riachtanas"
+            },
+            {
+              "ga": "laethúla",
+              "gloss": "daily",
+              "lemma": "laethúil"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "tráchtála",
+              "gloss": "commerce",
+              "lemma": "tráchtáil",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Cad í an ghné ba nuálaí de phlean athnuachana na cathrach?",
+          "promptLanguage": "ga",
+          "options": [
+            "Leagadh na foirgnimh Lochlannacha go léir",
+            "Tiontaíodh na hurláir uachtaracha os cionn na siopaí ina n-árasáin chónaithe",
+            "Tógadh aerfort idirnáisiúnta i lár na cathrach",
+            "Cuireadh cosc ar theaghlaigh óga cónaí sa chathair"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Míníonn abairt 5 gurbh í an ghné ba nuálaí den phlean ná na hurláir uachtaracha os cionn na siopaí a thiontú ina n-árasáin chónaithe.",
+          "evidenceSentenceId": "s5"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Tá imní ar thrádálaithe áirithe go gcuireann easpa páirceála as do chuairteoirí a thagann ón tuath.",
+          "promptLanguage": "ga",
+          "correctAnswer": "true",
+          "explanation": "Deir abairt 7 go n-áitíonn roinnt trádálaithe go bhfuil ganntanas spásanna páirceála ag cur as do chuairteoirí ón tuath.",
+          "evidenceSentenceId": "s7"
+        },
+        {
+          "id": "q3",
+          "type": "tfnm",
+          "prompt": "Bhronn an tAontas Eorpach duais ailtireachta ar Phort Láirge mar gheall ar an tionscadal seo.",
+          "promptLanguage": "ga",
+          "correctAnswer": "not-mentioned",
+          "explanation": "Ní dhéantar tagairt ar bith do dhuais ailtireachta ón Aontas Eorpach san alt."
+        },
+        {
+          "id": "q4",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a mhíníonn cén fáth a raibh foirgnimh stairiúla fágtha folamh i lár na cathrach.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s2"],
+          "explanation": "Míníonn abairt 2 go raibh foirgnimh stairiúla ina luí go folamh de bharr athruithe ar nósanna siopadóireachta."
+        }
+      ]
+    },
+    {
+      "id": "c1-history-and-society-p2",
+      "title": "Díospóireacht faoi Chartlann Phobail an Oileáin",
+      "format": "dialogue",
+      "dialect": "standard",
+      "difficulty": "C1",
+      "tags": ["irregular-verbs", "copula", "prepositional-pronouns", "mutations"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Bríd",
+          "irish": "A Pheadair, tháinig bosca mór litreacha as Bostún ar maidin ó shliocht teaghlaigh a d'fhág Inis Mór sa naoú haois déag.",
+          "english": "Peadar, a large box of letters arrived from Boston this morning from the descendants of a family who left Inishmore in the nineteenth century.",
+          "tokens": [
+            {
+              "ga": "A",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Pheadair",
+              "gloss": "Peadar",
+              "lemma": "Peadar",
+              "note": "1st-declension masculine vocative takes séimhiú and slender final consonant",
+              "punctuation": ","
+            },
+            {
+              "ga": "tháinig",
+              "gloss": "arrived / came",
+              "lemma": "tar"
+            },
+            {
+              "ga": "bosca",
+              "gloss": "a box",
+              "lemma": "bosca"
+            },
+            {
+              "ga": "mór",
+              "gloss": "large",
+              "lemma": "mór"
+            },
+            {
+              "ga": "litreacha",
+              "gloss": "of letters",
+              "lemma": "litir"
+            },
+            {
+              "ga": "as",
+              "gloss": "from",
+              "lemma": "as"
+            },
+            {
+              "ga": "Bostún",
+              "gloss": "Boston",
+              "lemma": "Bostún"
+            },
+            {
+              "ga": "ar maidin",
+              "gloss": "this morning",
+              "lemma": "maidin"
+            },
+            {
+              "ga": "ó",
+              "gloss": "from",
+              "lemma": "ó"
+            },
+            {
+              "ga": "shliocht",
+              "gloss": "descendants",
+              "lemma": "sliocht"
+            },
+            {
+              "ga": "teaghlaigh",
+              "gloss": "of a family",
+              "lemma": "teaghlach"
+            },
+            {
+              "ga": "a",
+              "gloss": "who",
+              "lemma": "a"
+            },
+            {
+              "ga": "d'fhág",
+              "gloss": "left",
+              "lemma": "fág"
+            },
+            {
+              "ga": "Inis Mór",
+              "gloss": "Inishmore",
+              "lemma": "inis"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "naoú",
+              "gloss": "nineteenth (ninth)",
+              "lemma": "naoú"
+            },
+            {
+              "ga": "haois",
+              "gloss": "century",
+              "lemma": "aois",
+              "note": "Ordinal 'naoú' prefixes 'h-' to vowel-initial 'aois'"
+            },
+            {
+              "ga": "déag",
+              "gloss": "-teen",
+              "lemma": "déag",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Peadar",
+          "irish": "Is iontach an tseoid staire é an bailiúchán sin, a Bhríd, go háirithe más i nGaeilge a scríobhadh cuid díobh.",
+          "english": "That collection is a wonderful historical treasure, Bríd, especially if some of them were written in Irish.",
+          "tokens": [
+            {
+              "ga": "Is iontach",
+              "gloss": "is wonderful",
+              "lemma": "iontach"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "tseoid",
+              "gloss": "treasure / jewel",
+              "lemma": "seoid",
+              "note": "Prefix 't-' on feminine 's-' + vowel noun after 'an'"
+            },
+            {
+              "ga": "staire",
+              "gloss": "historical (of history)",
+              "lemma": "stair"
+            },
+            {
+              "ga": "é",
+              "gloss": "it",
+              "lemma": "sé"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bailiúchán",
+              "gloss": "collection",
+              "lemma": "bailiúchán"
+            },
+            {
+              "ga": "sin",
+              "gloss": "that",
+              "lemma": "sin",
+              "punctuation": ","
+            },
+            {
+              "ga": "a",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Bhríd",
+              "gloss": "Bríd",
+              "lemma": "Bríd",
+              "punctuation": ","
+            },
+            {
+              "ga": "go háirithe",
+              "gloss": "especially",
+              "lemma": "áirithe"
+            },
+            {
+              "ga": "más",
+              "gloss": "if it is",
+              "lemma": "má",
+              "note": "Contraction of 'má + copula is'"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "nGaeilge",
+              "gloss": "Irish",
+              "lemma": "Gaeilge"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "scríobhadh",
+              "gloss": "were written",
+              "lemma": "scríobh"
+            },
+            {
+              "ga": "cuid",
+              "gloss": "some",
+              "lemma": "cuid"
+            },
+            {
+              "ga": "díobh",
+              "gloss": "of them",
+              "lemma": "de",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Bríd",
+          "irish": "Tá an chuid is mó díobh i mBéarla, ach tá nathanna cainte Gaeltachta fite fuaite tríd an téacs ar fad.",
+          "english": "Most of them are in English, but Gaeltacht idioms are woven right through the entire text.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "are",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an chuid is mó",
+              "gloss": "most",
+              "lemma": "cuid"
+            },
+            {
+              "ga": "díobh",
+              "gloss": "of them",
+              "lemma": "de"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "mBéarla",
+              "gloss": "English",
+              "lemma": "Béarla",
+              "punctuation": ","
+            },
+            {
+              "ga": "ach",
+              "gloss": "but",
+              "lemma": "ach"
+            },
+            {
+              "ga": "tá",
+              "gloss": "are",
+              "lemma": "bí"
+            },
+            {
+              "ga": "nathanna cainte",
+              "gloss": "idioms / turns of phrase",
+              "lemma": "nath"
+            },
+            {
+              "ga": "Gaeltachta",
+              "gloss": "Gaeltacht",
+              "lemma": "Gaeltacht"
+            },
+            {
+              "ga": "fite fuaite",
+              "gloss": "interwoven",
+              "lemma": "figh",
+              "note": "Alliterative idiom meaning 'closely woven together'"
+            },
+            {
+              "ga": "tríd",
+              "gloss": "through",
+              "lemma": "trí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "téacs",
+              "gloss": "text",
+              "lemma": "téacs"
+            },
+            {
+              "ga": "ar fad",
+              "gloss": "entire / altogether",
+              "lemma": "fad",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Peadar",
+          "irish": "Ar chóir dúinn na litreacha go léir a scanadh agus a chur ar líne saor in aisce roimh dheireadh an tsamhraidh?",
+          "english": "Should we scan all the letters and put them online free of charge before the end of summer?",
+          "tokens": [
+            {
+              "ga": "Ar chóir",
+              "gloss": "should / would it be right",
+              "lemma": "cóir"
+            },
+            {
+              "ga": "dúinn",
+              "gloss": "for us",
+              "lemma": "do"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "litreacha",
+              "gloss": "letters",
+              "lemma": "litir"
+            },
+            {
+              "ga": "go léir",
+              "gloss": "all",
+              "lemma": "léir"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "scanadh",
+              "gloss": "scan",
+              "lemma": "scan"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "chur",
+              "gloss": "put",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "ar líne",
+              "gloss": "online",
+              "lemma": "líne"
+            },
+            {
+              "ga": "saor in aisce",
+              "gloss": "free of charge",
+              "lemma": "saor"
+            },
+            {
+              "ga": "roimh",
+              "gloss": "before",
+              "lemma": "roimh"
+            },
+            {
+              "ga": "dheireadh",
+              "gloss": "end",
+              "lemma": "deireadh"
+            },
+            {
+              "ga": "an",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "tsamhraidh",
+              "gloss": "summer",
+              "lemma": "samhradh",
+              "note": "Masculine genitive singular prefixes 't-' to 's-' after 'an'",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Bríd",
+          "irish": "Bheadh drogall orm gach rud a fhoilsiú láithreach gan dul i gcomhairle leis na gaolta atá fós ina gcónaí ar an oileán.",
+          "english": "I would be reluctant to publish everything immediately without consulting the relatives who are still living on the island.",
+          "tokens": [
+            {
+              "ga": "Bheadh",
+              "gloss": "would be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "drogall",
+              "gloss": "reluctance",
+              "lemma": "drogall"
+            },
+            {
+              "ga": "orm",
+              "gloss": "on me",
+              "lemma": "ar"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "rud",
+              "gloss": "thing",
+              "lemma": "rud"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "fhoilsiú",
+              "gloss": "publish",
+              "lemma": "foilsigh"
+            },
+            {
+              "ga": "láithreach",
+              "gloss": "immediately",
+              "lemma": "láithreach"
+            },
+            {
+              "ga": "gan",
+              "gloss": "without",
+              "lemma": "gan"
+            },
+            {
+              "ga": "dul i gcomhairle",
+              "gloss": "consulting",
+              "lemma": "comhairle",
+              "note": "'téigh i gcomhairle le X' = consult X"
+            },
+            {
+              "ga": "leis",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "gaolta",
+              "gloss": "relatives",
+              "lemma": "gaol"
+            },
+            {
+              "ga": "atá",
+              "gloss": "who are",
+              "lemma": "bí"
+            },
+            {
+              "ga": "fós",
+              "gloss": "still",
+              "lemma": "fós"
+            },
+            {
+              "ga": "ina gcónaí",
+              "gloss": "living",
+              "lemma": "cónaigh"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "oileán",
+              "gloss": "island",
+              "lemma": "oileán",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "Bríd",
+          "irish": "Pléitear cruatan airgeadais agus aighnis teaghlaigh sna litreacha, cúrsaí a bhí an-phríobháideach ag an am.",
+          "english": "Financial hardship and family disputes are discussed in the letters, matters that were very private at the time.",
+          "tokens": [
+            {
+              "ga": "Pléitear",
+              "gloss": "are discussed",
+              "lemma": "pléigh"
+            },
+            {
+              "ga": "cruatan",
+              "gloss": "hardship",
+              "lemma": "cruatan"
+            },
+            {
+              "ga": "airgeadais",
+              "gloss": "financial",
+              "lemma": "airgeadas"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "aighnis",
+              "gloss": "disputes",
+              "lemma": "aighneas"
+            },
+            {
+              "ga": "teaghlaigh",
+              "gloss": "family",
+              "lemma": "teaghlach",
+              "note": "Homorganic 's + t' (DeNTaLS) blocks lenition after slender plural 'aighnis'"
+            },
+            {
+              "ga": "sna",
+              "gloss": "in the (plural)",
+              "lemma": "i"
+            },
+            {
+              "ga": "litreacha",
+              "gloss": "letters",
+              "lemma": "litir",
+              "punctuation": ","
+            },
+            {
+              "ga": "cúrsaí",
+              "gloss": "matters",
+              "lemma": "cúrsa"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "bhí",
+              "gloss": "were",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an-phríobháideach",
+              "gloss": "very private",
+              "lemma": "príobháideach"
+            },
+            {
+              "ga": "ag an am",
+              "gloss": "at the time",
+              "lemma": "am",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "speaker": "Peadar",
+          "irish": "Tuigim do dhearcadh go hiomlán, mar níor cheart muinín mhuintir na háite as an gcartlann a chur i mbaol.",
+          "english": "I understand your perspective completely, because the local people's trust in the archive should not be put at risk.",
+          "tokens": [
+            {
+              "ga": "Tuigim",
+              "gloss": "I understand",
+              "lemma": "tuig"
+            },
+            {
+              "ga": "do",
+              "gloss": "your",
+              "lemma": "do"
+            },
+            {
+              "ga": "dhearcadh",
+              "gloss": "perspective / view",
+              "lemma": "dearcadh"
+            },
+            {
+              "ga": "go hiomlán",
+              "gloss": "completely",
+              "lemma": "iomlán",
+              "punctuation": ","
+            },
+            {
+              "ga": "mar",
+              "gloss": "because",
+              "lemma": "mar"
+            },
+            {
+              "ga": "níor cheart",
+              "gloss": "should not",
+              "lemma": "ceart"
+            },
+            {
+              "ga": "muinín",
+              "gloss": "trust",
+              "lemma": "muinín"
+            },
+            {
+              "ga": "mhuintir",
+              "gloss": "of the people",
+              "lemma": "muintir"
+            },
+            {
+              "ga": "na",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "háite",
+              "gloss": "place / locality",
+              "lemma": "áit"
+            },
+            {
+              "ga": "as",
+              "gloss": "in ('muinín as' = trust in)",
+              "lemma": "as"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "gcartlann",
+              "gloss": "archive",
+              "lemma": "cartlann",
+              "note": "Urú ('g-') after 'as an'"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "chur",
+              "gloss": "put",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "i mbaol",
+              "gloss": "at risk",
+              "lemma": "baol",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "speaker": "Bríd",
+          "irish": "Cuirfimid taispeántas roghnaithe ar taispeáint i halla an oileáin ar dtús agus iarrfaimid tuairimí an phobail.",
+          "english": "We will put a selected exhibition on display in the island hall first and ask for the community's views.",
+          "tokens": [
+            {
+              "ga": "Cuirfimid",
+              "gloss": "we will put",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "taispeántas",
+              "gloss": "an exhibition",
+              "lemma": "taispeántas"
+            },
+            {
+              "ga": "roghnaithe",
+              "gloss": "selected",
+              "lemma": "roghnaigh"
+            },
+            {
+              "ga": "ar taispeáint",
+              "gloss": "on display",
+              "lemma": "taispeáin"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "halla",
+              "gloss": "hall",
+              "lemma": "halla"
+            },
+            {
+              "ga": "an",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "oileáin",
+              "gloss": "island",
+              "lemma": "oileán"
+            },
+            {
+              "ga": "ar dtús",
+              "gloss": "at first",
+              "lemma": "tús"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "iarrfaimid",
+              "gloss": "we will ask for",
+              "lemma": "iarr"
+            },
+            {
+              "ga": "tuairimí",
+              "gloss": "views / opinions",
+              "lemma": "tuairim"
+            },
+            {
+              "ga": "an",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "phobail",
+              "gloss": "community",
+              "lemma": "pobal",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Cén fáth a mbeadh drogall ar Bhríd na litreacha uile a chur ar líne láithreach?",
+          "promptLanguage": "ga",
+          "options": [
+            "Tá an chartlann róbheag chun scanóir a choinneáil inti",
+            "Pléitear cruatan airgeadais agus aighnis teaghlaigh a bhí an-phríobháideach iontu",
+            "Ní féidir an scríbhneoireacht láimhe a léamh ar chor ar bith",
+            "D'iarr an teaghlach i mBostún táille mhór airgid ar an gcoiste"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Míníonn Bríd in abairt 6 go bpléitear cruatan airgeadais agus aighnis teaghlaigh sna litreacha, cúrsaí a bhí an-phríobháideach.",
+          "evidenceSentenceId": "s6"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Scríobhadh gach uile litir sa bhosca i nGaeilge amháin ó thús deiridh.",
+          "promptLanguage": "ga",
+          "correctAnswer": "false",
+          "explanation": "Deir Bríd in abairt 3 go bhfuil an chuid is mó díobh i mBéarla, cé go bhfuil nathanna cainte Gaeltachta fite fuaite tríd an téacs.",
+          "evidenceSentenceId": "s3"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a mhíníonn an chéad chéim eile a bheartaíonn Bríd chun an pobal a chur san áireamh.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s8"],
+          "explanation": "In abairt 8, molann Bríd taispeántas roghnaithe a chur ar taispeáint i halla an oileáin ar dtús agus tuairimí an phobail a iarraidh."
+        }
+      ]
+    }
+  ]
+}

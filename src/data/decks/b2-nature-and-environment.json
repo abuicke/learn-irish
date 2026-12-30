@@ -1,0 +1,2267 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "b2-nature-and-environment",
+    "title": "Nature & Environment",
+    "description": "Climate action, biodiversity, boglands and coastlines, the conditional mood (modh coinníollach), and complex subordinate clauses.",
+    "difficulty": "B2",
+    "topic": "Nature & Environment",
+    "topicSlug": "nature-and-environment",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "b2-nature-and-environment-01",
+      "irish": "Dá gcuirfí níos mó crann dúchasach, bheadh foscadh níos fearr ag éin agus ag feithidí.",
+      "english": "If more native trees were planted, birds and insects would have better shelter.",
+      "acceptedEnglish": [
+        "If more native trees were planted, there would be better shelter for birds and insects."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Dá",
+          "gloss": "if",
+          "lemma": "dá",
+          "note": "Conditional particle triggering urú"
+        },
+        {
+          "ga": "gcuirfí",
+          "gloss": "were planted",
+          "lemma": "cuir",
+          "note": "Autonomous conditional of 'cuir' with urú ('g-') after 'dá'"
+        },
+        {
+          "ga": "níos mó",
+          "gloss": "more",
+          "lemma": "mór"
+        },
+        {
+          "ga": "crann",
+          "gloss": "of trees",
+          "lemma": "crann",
+          "note": "Genitive plural of 'crann' after 'níos mó'"
+        },
+        {
+          "ga": "dúchasach",
+          "gloss": "native",
+          "lemma": "dúchasach",
+          "punctuation": ","
+        },
+        {
+          "ga": "bheadh",
+          "gloss": "would be",
+          "lemma": "bí"
+        },
+        {
+          "ga": "foscadh",
+          "gloss": "shelter",
+          "lemma": "foscadh"
+        },
+        {
+          "ga": "níos fearr",
+          "gloss": "better",
+          "lemma": "maith"
+        },
+        {
+          "ga": "ag",
+          "gloss": "at / for",
+          "lemma": "ag"
+        },
+        {
+          "ga": "éin",
+          "gloss": "birds",
+          "lemma": "éan"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "ag",
+          "gloss": "at / for",
+          "lemma": "ag"
+        },
+        {
+          "ga": "feithidí",
+          "gloss": "insects",
+          "lemma": "feithid",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-02",
+      "irish": "Mura laghdóimid ár n-astaíochtaí carbóin go luath, rachaidh an ghéarchéim aeráide in olcas.",
+      "english": "Unless we reduce our carbon emissions soon, the climate crisis will get worse.",
+      "acceptedEnglish": [
+        "If we do not reduce our carbon emissions soon, the climate crisis will worsen.",
+        "If we don't cut our carbon emissions soon, the climate crisis will get worse."
+      ],
+      "acceptedIrish": [
+        "Mura laghdóidh muid ár n-astaíochtaí carbóin go luath, rachaidh an ghéarchéim aeráide in olcas."
+      ],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Mura",
+          "gloss": "unless / if not",
+          "lemma": "mura"
+        },
+        {
+          "ga": "laghdóimid",
+          "gloss": "we will reduce",
+          "lemma": "laghdaigh",
+          "note": "1st plural synthetic future of 'laghdaigh'"
+        },
+        {
+          "ga": "ár",
+          "gloss": "our",
+          "lemma": "ár"
+        },
+        {
+          "ga": "n-astaíochtaí",
+          "gloss": "emissions",
+          "lemma": "astaíocht",
+          "note": "Prefix 'n-' on vowel-initial noun after 'ár'"
+        },
+        {
+          "ga": "carbóin",
+          "gloss": "of carbon",
+          "lemma": "carbón"
+        },
+        {
+          "ga": "go luath",
+          "gloss": "soon",
+          "lemma": "luath",
+          "punctuation": ","
+        },
+        {
+          "ga": "rachaidh",
+          "gloss": "will go",
+          "lemma": "téigh",
+          "note": "Future of 'téigh' ('téigh in olcas' = get worse)"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "ghéarchéim",
+          "gloss": "crisis",
+          "lemma": "géarchéim",
+          "note": "Séimhiú on feminine noun 'géarchéim' after 'an'"
+        },
+        {
+          "ga": "aeráide",
+          "gloss": "of climate",
+          "lemma": "aeráid"
+        },
+        {
+          "ga": "in olcas",
+          "gloss": "worse",
+          "lemma": "olcas",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-03",
+      "irish": "Súnn portaigh shlána na milliúin tonna carbóin as an atmaisféar gach bliain.",
+      "english": "Intact bogs absorb millions of tonnes of carbon from the atmosphere every year.",
+      "acceptedEnglish": [
+        "Healthy bogs absorb millions of tons of carbon from the atmosphere each year."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Súnn",
+          "gloss": "absorb",
+          "lemma": "súigh"
+        },
+        {
+          "ga": "portaigh",
+          "gloss": "bogs",
+          "lemma": "portach"
+        },
+        {
+          "ga": "shlána",
+          "gloss": "intact / healthy",
+          "lemma": "slán",
+          "note": "Séimhiú on plural adjective after slender-ending plural 'portaigh'"
+        },
+        {
+          "ga": "na",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "milliúin",
+          "gloss": "millions",
+          "lemma": "milliún"
+        },
+        {
+          "ga": "tonna",
+          "gloss": "tonnes",
+          "lemma": "tonna",
+          "note": "Singular form follows 'na milliúin'"
+        },
+        {
+          "ga": "carbóin",
+          "gloss": "of carbon",
+          "lemma": "carbón"
+        },
+        {
+          "ga": "as",
+          "gloss": "from / out of",
+          "lemma": "as"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "atmaisféar",
+          "gloss": "atmosphere",
+          "lemma": "atmaisféar"
+        },
+        {
+          "ga": "gach",
+          "gloss": "every",
+          "lemma": "gach"
+        },
+        {
+          "ga": "bliain",
+          "gloss": "year",
+          "lemma": "bliain",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-04",
+      "irish": "Dúirt an maor coille go bhfaca sé tréad fianna rua i bPáirc Náisiúnta Chill Airne ar maidin.",
+      "english": "The forest ranger said that he saw a herd of red deer in Killarney National Park this morning.",
+      "acceptedEnglish": [
+        "The forest ranger said he saw a herd of red deer in Killarney National Park this morning."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Dúirt",
+          "gloss": "said",
+          "lemma": "abair"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "maor",
+          "gloss": "ranger / warden",
+          "lemma": "maor"
+        },
+        {
+          "ga": "coille",
+          "gloss": "of forest",
+          "lemma": "coill"
+        },
+        {
+          "ga": "go",
+          "gloss": "that",
+          "lemma": "go"
+        },
+        {
+          "ga": "bhfaca",
+          "gloss": "saw",
+          "lemma": "feic",
+          "note": "Dependent past of 'feic' with urú ('bh-') after 'go'"
+        },
+        {
+          "ga": "sé",
+          "gloss": "he",
+          "lemma": "sé"
+        },
+        {
+          "ga": "tréad",
+          "gloss": "a herd",
+          "lemma": "tréad"
+        },
+        {
+          "ga": "fianna",
+          "gloss": "of deer",
+          "lemma": "fia"
+        },
+        {
+          "ga": "rua",
+          "gloss": "red",
+          "lemma": "rua"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "bPáirc",
+          "gloss": "Park",
+          "lemma": "páirc",
+          "note": "Urú ('b-') after 'i'"
+        },
+        {
+          "ga": "Náisiúnta",
+          "gloss": "National",
+          "lemma": "náisiúnta"
+        },
+        {
+          "ga": "Chill Airne",
+          "gloss": "of Killarney",
+          "lemma": "cill"
+        },
+        {
+          "ga": "ar maidin",
+          "gloss": "this morning",
+          "lemma": "maidin",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-05",
+      "irish": "An mbeifeá sásta d'fheithicil a fhágáil sa bhaile dá mbeadh seirbhís bhus níos minice ann?",
+      "english": "Would you be willing to leave your vehicle at home if there were a more frequent bus service?",
+      "acceptedEnglish": [
+        "Would you be happy to leave your vehicle at home if there was a more frequent bus service?",
+        "Would you be willing to leave your car at home if there were a more frequent bus service?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "An",
+          "gloss": "would (question)",
+          "lemma": "an"
+        },
+        {
+          "ga": "mbeifeá",
+          "gloss": "you would be",
+          "lemma": "bí",
+          "note": "2nd singular conditional of 'bí' with urú ('m-') after 'an'"
+        },
+        {
+          "ga": "sásta",
+          "gloss": "willing / happy",
+          "lemma": "sásta"
+        },
+        {
+          "ga": "d'fheithicil",
+          "gloss": "your vehicle",
+          "lemma": "feithicil",
+          "note": "'do' elides to 'd'' and lenites 'f-' before a vowel"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "fhágáil",
+          "gloss": "leave",
+          "lemma": "fág"
+        },
+        {
+          "ga": "sa",
+          "gloss": "at / in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "bhaile",
+          "gloss": "home",
+          "lemma": "baile"
+        },
+        {
+          "ga": "dá",
+          "gloss": "if",
+          "lemma": "dá"
+        },
+        {
+          "ga": "mbeadh",
+          "gloss": "there were",
+          "lemma": "bí",
+          "note": "Conditional of 'bí' with urú ('m-') after 'dá'"
+        },
+        {
+          "ga": "seirbhís",
+          "gloss": "a service",
+          "lemma": "seirbhís"
+        },
+        {
+          "ga": "bhus",
+          "gloss": "bus",
+          "lemma": "bus",
+          "note": "Séimhiú on attributive noun modifying feminine 'seirbhís'"
+        },
+        {
+          "ga": "níos minice",
+          "gloss": "more frequent",
+          "lemma": "minic",
+          "note": "Comparative of 'minic'"
+        },
+        {
+          "ga": "ann",
+          "gloss": "there",
+          "lemma": "i",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-06",
+      "irish": "Tá imní mhór ar mhuintir Dhaingean Uí Chúis faoin dochar a dhéanann stoirmeacha geimhridh don chósta.",
+      "english": "The people of Dingle are very concerned about the damage that winter storms do to the coast.",
+      "acceptedEnglish": [
+        "There is great concern among the people of Dingle about the damage winter storms cause to the coast."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "imní",
+          "gloss": "worry / concern",
+          "lemma": "imní"
+        },
+        {
+          "ga": "mhór",
+          "gloss": "great",
+          "lemma": "mór",
+          "note": "Séimhiú modifying feminine noun 'imní'"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "mhuintir",
+          "gloss": "people",
+          "lemma": "muintir"
+        },
+        {
+          "ga": "Dhaingean Uí Chúis",
+          "gloss": "of Dingle",
+          "lemma": "daingean"
+        },
+        {
+          "ga": "faoin",
+          "gloss": "about the",
+          "lemma": "faoi"
+        },
+        {
+          "ga": "dochar",
+          "gloss": "damage / harm",
+          "lemma": "dochar"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "dhéanann",
+          "gloss": "do / cause",
+          "lemma": "déan"
+        },
+        {
+          "ga": "stoirmeacha",
+          "gloss": "storms",
+          "lemma": "stoirm"
+        },
+        {
+          "ga": "geimhridh",
+          "gloss": "winter",
+          "lemma": "geimhreadh"
+        },
+        {
+          "ga": "don",
+          "gloss": "to the",
+          "lemma": "do"
+        },
+        {
+          "ga": "chósta",
+          "gloss": "coast",
+          "lemma": "cósta",
+          "note": "Séimhiú after 'don'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-07",
+      "irish": "Meastar go nginfear sciar i bhfad níos mó dár leictreachas ó fhuinneamh gaoithe amach anseo.",
+      "english": "It is estimated that a far larger share of our electricity will be generated from wind energy in the future.",
+      "acceptedEnglish": [
+        "It is thought that a much greater proportion of our electricity will be generated from wind power in future."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Meastar",
+          "gloss": "it is estimated",
+          "lemma": "meas",
+          "note": "Autonomous present of 'meas'"
+        },
+        {
+          "ga": "go",
+          "gloss": "that",
+          "lemma": "go"
+        },
+        {
+          "ga": "nginfear",
+          "gloss": "will be generated",
+          "lemma": "gin",
+          "note": "Autonomous future of 'gin' with urú ('n-') after 'go'"
+        },
+        {
+          "ga": "sciar",
+          "gloss": "a share / proportion",
+          "lemma": "sciar"
+        },
+        {
+          "ga": "i bhfad",
+          "gloss": "far / much",
+          "lemma": "fad"
+        },
+        {
+          "ga": "níos mó",
+          "gloss": "larger / greater",
+          "lemma": "mór"
+        },
+        {
+          "ga": "dár",
+          "gloss": "of our",
+          "lemma": "de",
+          "note": "Contraction of 'de + ár'"
+        },
+        {
+          "ga": "leictreachas",
+          "gloss": "electricity",
+          "lemma": "leictreachas"
+        },
+        {
+          "ga": "ó",
+          "gloss": "from",
+          "lemma": "ó"
+        },
+        {
+          "ga": "fhuinneamh",
+          "gloss": "energy",
+          "lemma": "fuinneamh",
+          "note": "Séimhiú after 'ó'"
+        },
+        {
+          "ga": "gaoithe",
+          "gloss": "of wind",
+          "lemma": "gaoth"
+        },
+        {
+          "ga": "amach anseo",
+          "gloss": "in the future",
+          "lemma": "amach",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-08",
+      "irish": "Cé gur tugadh rabhadh don mhonarcha, sceitheadh fuíolluisce truaillithe isteach san abhainn arís.",
+      "english": "Although the factory was given a warning, polluted wastewater was discharged into the river again.",
+      "acceptedEnglish": [
+        "Even though a warning was given to the factory, polluted wastewater leaked into the river again."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Cé gur",
+          "gloss": "although / even though",
+          "lemma": "cé"
+        },
+        {
+          "ga": "tugadh",
+          "gloss": "was given",
+          "lemma": "tabhair",
+          "note": "Autonomous past tense of 'tabhair' (unlenited after 'gur')"
+        },
+        {
+          "ga": "rabhadh",
+          "gloss": "a warning",
+          "lemma": "rabhadh"
+        },
+        {
+          "ga": "don",
+          "gloss": "to the",
+          "lemma": "do"
+        },
+        {
+          "ga": "mhonarcha",
+          "gloss": "factory",
+          "lemma": "monarcha",
+          "note": "Séimhiú after 'don'",
+          "punctuation": ","
+        },
+        {
+          "ga": "sceitheadh",
+          "gloss": "was discharged / leaked",
+          "lemma": "sceith",
+          "note": "Autonomous past of 'sceith'"
+        },
+        {
+          "ga": "fuíolluisce",
+          "gloss": "wastewater",
+          "lemma": "fuíolluisce"
+        },
+        {
+          "ga": "truaillithe",
+          "gloss": "polluted",
+          "lemma": "truailligh"
+        },
+        {
+          "ga": "isteach",
+          "gloss": "into",
+          "lemma": "isteach"
+        },
+        {
+          "ga": "san",
+          "gloss": "the",
+          "lemma": "i"
+        },
+        {
+          "ga": "abhainn",
+          "gloss": "river",
+          "lemma": "abhainn"
+        },
+        {
+          "ga": "arís",
+          "gloss": "again",
+          "lemma": "arís",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-09",
+      "irish": "Is ar mhaithe leis an timpeallacht mhara a cuireadh cosc ar phlaistigh aon uaire.",
+      "english": "It was for the sake of the marine environment that a ban was placed on single-use plastics.",
+      "acceptedEnglish": [
+        "Single-use plastics were banned for the sake of the marine environment."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["copula", "mutations"],
+      "tokens": [
+        {
+          "ga": "Is",
+          "gloss": "it was / is (cleft copula)",
+          "lemma": "is"
+        },
+        {
+          "ga": "ar mhaithe leis",
+          "gloss": "for the sake of",
+          "lemma": "maith"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "timpeallacht",
+          "gloss": "environment",
+          "lemma": "timpeallacht"
+        },
+        {
+          "ga": "mhara",
+          "gloss": "marine (of sea)",
+          "lemma": "muir",
+          "note": "Séimhiú on attributive genitive 'mara' modifying feminine 'timpeallacht'"
+        },
+        {
+          "ga": "a",
+          "gloss": "that",
+          "lemma": "a"
+        },
+        {
+          "ga": "cuireadh",
+          "gloss": "was put",
+          "lemma": "cuir",
+          "note": "Autonomous past tense remains unlenited after relative 'a'"
+        },
+        {
+          "ga": "cosc",
+          "gloss": "a ban",
+          "lemma": "cosc"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "phlaistigh",
+          "gloss": "plastics",
+          "lemma": "plaisteach",
+          "note": "Séimhiú after preposition 'ar'"
+        },
+        {
+          "ga": "aon uaire",
+          "gloss": "single-use",
+          "lemma": "uair",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-10",
+      "irish": "Rachainn ag siúl sna sléibhte i Sligeach in éineacht libh mura mbeadh sé ag stealladh báistí.",
+      "english": "I would go walking in the mountains in Sligo with you if it were not pouring rain.",
+      "acceptedEnglish": [
+        "I'd go hiking in the mountains in Sligo along with you if it weren't pouring with rain."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Rachainn",
+          "gloss": "I would go",
+          "lemma": "téigh",
+          "note": "1st singular synthetic conditional of 'téigh'"
+        },
+        {
+          "ga": "ag siúl",
+          "gloss": "walking / hiking",
+          "lemma": "siúil"
+        },
+        {
+          "ga": "sna",
+          "gloss": "in the (plural)",
+          "lemma": "i"
+        },
+        {
+          "ga": "sléibhte",
+          "gloss": "mountains",
+          "lemma": "sliabh"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "Sligeach",
+          "gloss": "Sligo",
+          "lemma": "Sligeach"
+        },
+        {
+          "ga": "in éineacht",
+          "gloss": "together / along",
+          "lemma": "éineacht"
+        },
+        {
+          "ga": "libh",
+          "gloss": "with you (plural)",
+          "lemma": "le"
+        },
+        {
+          "ga": "mura",
+          "gloss": "if not",
+          "lemma": "mura"
+        },
+        {
+          "ga": "mbeadh",
+          "gloss": "were",
+          "lemma": "bí"
+        },
+        {
+          "ga": "sé",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "ag stealladh",
+          "gloss": "pouring",
+          "lemma": "steall"
+        },
+        {
+          "ga": "báistí",
+          "gloss": "of rain",
+          "lemma": "báisteach",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-11",
+      "irish": "Fágadh stráice fada féir gan baint sa pháirc ionas go mbeadh neachtar ag na beacha fiáine.",
+      "english": "A long strip of grass was left unmown in the park so that the wild bees would have nectar.",
+      "acceptedEnglish": [
+        "A long strip of grass was left uncut in the park so the wild bees would have nectar."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "tokens": [
+        {
+          "ga": "Fágadh",
+          "gloss": "was left",
+          "lemma": "fág"
+        },
+        {
+          "ga": "stráice",
+          "gloss": "a strip",
+          "lemma": "stráice"
+        },
+        {
+          "ga": "fada",
+          "gloss": "long",
+          "lemma": "fada"
+        },
+        {
+          "ga": "féir",
+          "gloss": "of grass",
+          "lemma": "féar"
+        },
+        {
+          "ga": "gan",
+          "gloss": "without / un-",
+          "lemma": "gan"
+        },
+        {
+          "ga": "baint",
+          "gloss": "cutting / mowing",
+          "lemma": "bain",
+          "note": "Verbal noun after 'gan' in passive sense ('unmown') remains unlenited"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the",
+          "lemma": "i"
+        },
+        {
+          "ga": "pháirc",
+          "gloss": "park",
+          "lemma": "páirc"
+        },
+        {
+          "ga": "ionas go",
+          "gloss": "so that",
+          "lemma": "ionas"
+        },
+        {
+          "ga": "mbeadh",
+          "gloss": "there would be",
+          "lemma": "bí"
+        },
+        {
+          "ga": "neachtar",
+          "gloss": "nectar",
+          "lemma": "neachtar"
+        },
+        {
+          "ga": "ag",
+          "gloss": "at / for",
+          "lemma": "ag"
+        },
+        {
+          "ga": "na",
+          "gloss": "the (plural)",
+          "lemma": "an"
+        },
+        {
+          "ga": "beacha",
+          "gloss": "bees",
+          "lemma": "beach"
+        },
+        {
+          "ga": "fiáine",
+          "gloss": "wild",
+          "lemma": "fiáin",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-12",
+      "irish": "Ní foláir dúinn uisce glan a chaomhnú fiú i dtír ina mbíonn báisteach rialta.",
+      "english": "We must conserve clean water even in a country where there is regular rain.",
+      "acceptedEnglish": [
+        "It is essential for us to conserve clean water even in a country that has regular rain."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["copula", "prepositional-pronouns", "mutations", "irregular-verbs"],
+      "tokens": [
+        {
+          "ga": "Ní foláir",
+          "gloss": "must / is essential",
+          "lemma": "foláir",
+          "note": "'Ní foláir do X' = X must"
+        },
+        {
+          "ga": "dúinn",
+          "gloss": "for us",
+          "lemma": "do"
+        },
+        {
+          "ga": "uisce",
+          "gloss": "water",
+          "lemma": "uisce"
+        },
+        {
+          "ga": "glan",
+          "gloss": "clean",
+          "lemma": "glan"
+        },
+        {
+          "ga": "a",
+          "gloss": "to",
+          "lemma": "a"
+        },
+        {
+          "ga": "chaomhnú",
+          "gloss": "conserve",
+          "lemma": "caomhnaigh"
+        },
+        {
+          "ga": "fiú",
+          "gloss": "even",
+          "lemma": "fiú"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "dtír",
+          "gloss": "a country",
+          "lemma": "tír",
+          "note": "Urú ('d-') after 'i'"
+        },
+        {
+          "ga": "ina",
+          "gloss": "in which",
+          "lemma": "i"
+        },
+        {
+          "ga": "mbíonn",
+          "gloss": "there is (habitually)",
+          "lemma": "bí"
+        },
+        {
+          "ga": "báisteach",
+          "gloss": "rain",
+          "lemma": "báisteach"
+        },
+        {
+          "ga": "rialta",
+          "gloss": "regular",
+          "lemma": "rialta",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-13",
+      "irish": "Cé mhéad speiceas atá i mbaol in Éirinn de bharr chailliúint a ngnáthóg nádúrtha?",
+      "english": "How many species are endangered in Ireland due to the loss of their natural habitats?",
+      "acceptedEnglish": [
+        "How many species are at risk in Ireland because of the loss of their natural habitats?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Cé mhéad",
+          "gloss": "how many",
+          "lemma": "méad"
+        },
+        {
+          "ga": "speiceas",
+          "gloss": "species",
+          "lemma": "speiceas",
+          "note": "Singular noun follows 'cé mhéad'"
+        },
+        {
+          "ga": "atá",
+          "gloss": "that are",
+          "lemma": "bí"
+        },
+        {
+          "ga": "i mbaol",
+          "gloss": "endangered / in danger",
+          "lemma": "baol"
+        },
+        {
+          "ga": "in",
+          "gloss": "in",
+          "lemma": "i"
+        },
+        {
+          "ga": "Éirinn",
+          "gloss": "Ireland",
+          "lemma": "Éire"
+        },
+        {
+          "ga": "de bharr",
+          "gloss": "due to / because of",
+          "lemma": "barr",
+          "note": "Compound preposition governing the genitive"
+        },
+        {
+          "ga": "chailliúint",
+          "gloss": "loss",
+          "lemma": "cailliúint",
+          "note": "Lenited rather than inflected before definite genitive 'a ngnáthóg'"
+        },
+        {
+          "ga": "a",
+          "gloss": "of their",
+          "lemma": "a"
+        },
+        {
+          "ga": "ngnáthóg",
+          "gloss": "habitats",
+          "lemma": "gnáthóg",
+          "note": "Genitive plural of 'gnáthóg' with urú ('n-') after plural 'a'"
+        },
+        {
+          "ga": "nádúrtha",
+          "gloss": "natural",
+          "lemma": "nádúrtha",
+          "punctuation": "?"
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "b2-nature-and-environment-p1",
+      "title": "Athbheochan Phortach na Móna",
+      "format": "story",
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Shiúil Diarmaid agus a ghariníon Áine amach ar chosán adhmaid trasna an phortaigh gar do Bhaile Átha Luain.",
+          "english": "Diarmaid and his granddaughter Áine walked out on a wooden boardwalk across the bog near Athlone.",
+          "tokens": [
+            {
+              "ga": "Shiúil",
+              "gloss": "walked",
+              "lemma": "siúil"
+            },
+            {
+              "ga": "Diarmaid",
+              "gloss": "Diarmaid",
+              "lemma": "Diarmaid"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "a",
+              "gloss": "his",
+              "lemma": "a"
+            },
+            {
+              "ga": "ghariníon",
+              "gloss": "granddaughter",
+              "lemma": "gariníon",
+              "note": "Séimhiú after masculine possessive 'a'"
+            },
+            {
+              "ga": "Áine",
+              "gloss": "Áine",
+              "lemma": "Áine"
+            },
+            {
+              "ga": "amach",
+              "gloss": "out",
+              "lemma": "amach"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "chosán",
+              "gloss": "a path / boardwalk",
+              "lemma": "cosán"
+            },
+            {
+              "ga": "adhmaid",
+              "gloss": "wooden (of wood)",
+              "lemma": "adhmad"
+            },
+            {
+              "ga": "trasna",
+              "gloss": "across",
+              "lemma": "trasna",
+              "note": "Governs the genitive case"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "phortaigh",
+              "gloss": "bog",
+              "lemma": "portach",
+              "note": "Masculine genitive singular of 'portach'"
+            },
+            {
+              "ga": "gar do",
+              "gloss": "near",
+              "lemma": "gar"
+            },
+            {
+              "ga": "Bhaile Átha Luain",
+              "gloss": "Athlone",
+              "lemma": "baile",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Tríocha bliain ó shin, bhíodh meaisíní móra ag baint móna san áit chéanna ó mhaidin go hoíche.",
+          "english": "Thirty years ago, large machines used to cut turf in the very same place from morning until night.",
+          "tokens": [
+            {
+              "ga": "Tríocha",
+              "gloss": "thirty",
+              "lemma": "tríocha"
+            },
+            {
+              "ga": "bliain",
+              "gloss": "years",
+              "lemma": "bliain"
+            },
+            {
+              "ga": "ó shin",
+              "gloss": "ago",
+              "lemma": "sin",
+              "punctuation": ","
+            },
+            {
+              "ga": "bhíodh",
+              "gloss": "used to be",
+              "lemma": "bí",
+              "note": "Past habitual (aimsir ghnáthchaite) of 'bí'"
+            },
+            {
+              "ga": "meaisíní",
+              "gloss": "machines",
+              "lemma": "meaisín"
+            },
+            {
+              "ga": "móra",
+              "gloss": "large",
+              "lemma": "mór"
+            },
+            {
+              "ga": "ag baint",
+              "gloss": "cutting / harvesting",
+              "lemma": "bain"
+            },
+            {
+              "ga": "móna",
+              "gloss": "of turf / peat",
+              "lemma": "móin",
+              "note": "Genitive singular of 'móin' as object of verbal noun"
+            },
+            {
+              "ga": "san",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "áit",
+              "gloss": "place",
+              "lemma": "áit"
+            },
+            {
+              "ga": "chéanna",
+              "gloss": "same",
+              "lemma": "céanna"
+            },
+            {
+              "ga": "ó",
+              "gloss": "from",
+              "lemma": "ó"
+            },
+            {
+              "ga": "mhaidin",
+              "gloss": "morning",
+              "lemma": "maidin"
+            },
+            {
+              "ga": "go",
+              "gloss": "until",
+              "lemma": "go"
+            },
+            {
+              "ga": "hoíche",
+              "gloss": "night",
+              "lemma": "oíche",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Faoin am ar scoireadh den obair sin, bhí an talamh tirim agus bhí formhór an fhiadhúlra imithe.",
+          "english": "By the time that work ceased, the ground was dry and most of the wildlife had gone.",
+          "tokens": [
+            {
+              "ga": "Faoin am",
+              "gloss": "by the time",
+              "lemma": "am"
+            },
+            {
+              "ga": "ar",
+              "gloss": "that (past)",
+              "lemma": "ar"
+            },
+            {
+              "ga": "scoireadh",
+              "gloss": "was ceased",
+              "lemma": "scoir",
+              "note": "'scoir de X' = cease / stop X"
+            },
+            {
+              "ga": "den",
+              "gloss": "from the",
+              "lemma": "de"
+            },
+            {
+              "ga": "obair",
+              "gloss": "work",
+              "lemma": "obair"
+            },
+            {
+              "ga": "sin",
+              "gloss": "that",
+              "lemma": "sin",
+              "punctuation": ","
+            },
+            {
+              "ga": "bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "talamh",
+              "gloss": "ground",
+              "lemma": "talamh"
+            },
+            {
+              "ga": "tirim",
+              "gloss": "dry",
+              "lemma": "tirim"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "formhór",
+              "gloss": "most / majority",
+              "lemma": "formhór"
+            },
+            {
+              "ga": "an",
+              "gloss": "of the",
+              "lemma": "an"
+            },
+            {
+              "ga": "fhiadhúlra",
+              "gloss": "wildlife",
+              "lemma": "fiadhúlra"
+            },
+            {
+              "ga": "imithe",
+              "gloss": "gone",
+              "lemma": "imigh",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Cúig bliana ó shin, áfach, líonadh na díoga draenála chun an t-uisce báistí a choinneáil sa phortach arís.",
+          "english": "Five years ago, however, the drainage ditches were blocked to keep the rainwater in the bog again.",
+          "tokens": [
+            {
+              "ga": "Cúig",
+              "gloss": "five",
+              "lemma": "cúig"
+            },
+            {
+              "ga": "bliana",
+              "gloss": "years",
+              "lemma": "bliain"
+            },
+            {
+              "ga": "ó shin",
+              "gloss": "ago",
+              "lemma": "sin",
+              "punctuation": ","
+            },
+            {
+              "ga": "áfach",
+              "gloss": "however",
+              "lemma": "áfach",
+              "punctuation": ","
+            },
+            {
+              "ga": "líonadh",
+              "gloss": "were filled / blocked",
+              "lemma": "líon"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "díoga",
+              "gloss": "ditches",
+              "lemma": "díog"
+            },
+            {
+              "ga": "draenála",
+              "gloss": "of drainage",
+              "lemma": "draenáil"
+            },
+            {
+              "ga": "chun",
+              "gloss": "to",
+              "lemma": "chun"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "t-uisce",
+              "gloss": "water",
+              "lemma": "uisce"
+            },
+            {
+              "ga": "báistí",
+              "gloss": "of rain",
+              "lemma": "báisteach"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "choinneáil",
+              "gloss": "keep",
+              "lemma": "coinnigh"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "phortach",
+              "gloss": "bog",
+              "lemma": "portach"
+            },
+            {
+              "ga": "arís",
+              "gloss": "again",
+              "lemma": "arís",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "De réir a chéile, d'fhill an caonach bog agus an ceannbhán bán ar an tírdhreach.",
+          "english": "Gradually, the soft moss and white bog-cotton returned to the landscape.",
+          "tokens": [
+            {
+              "ga": "De réir a chéile",
+              "gloss": "gradually",
+              "lemma": "réir",
+              "punctuation": ","
+            },
+            {
+              "ga": "d'fhill",
+              "gloss": "returned",
+              "lemma": "fill"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "caonach",
+              "gloss": "moss",
+              "lemma": "caonach"
+            },
+            {
+              "ga": "bog",
+              "gloss": "soft",
+              "lemma": "bog"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "ceannbhán",
+              "gloss": "bog-cotton",
+              "lemma": "ceannbhán"
+            },
+            {
+              "ga": "bán",
+              "gloss": "white",
+              "lemma": "bán"
+            },
+            {
+              "ga": "ar",
+              "gloss": "to",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "tírdhreach",
+              "gloss": "landscape",
+              "lemma": "tírdhreach",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Stad Áine go tobann nuair a chuala sí glaoch éin neamhchoitianta os cionn na ngiolcach.",
+          "english": "Áine stopped suddenly when she heard the call of a rare bird above the reeds.",
+          "tokens": [
+            {
+              "ga": "Stad",
+              "gloss": "stopped",
+              "lemma": "stad"
+            },
+            {
+              "ga": "Áine",
+              "gloss": "Áine",
+              "lemma": "Áine"
+            },
+            {
+              "ga": "go tobann",
+              "gloss": "suddenly",
+              "lemma": "tobann"
+            },
+            {
+              "ga": "nuair",
+              "gloss": "when",
+              "lemma": "nuair"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "chuala",
+              "gloss": "heard",
+              "lemma": "clois"
+            },
+            {
+              "ga": "sí",
+              "gloss": "she",
+              "lemma": "sí"
+            },
+            {
+              "ga": "glaoch",
+              "gloss": "call",
+              "lemma": "glaoch"
+            },
+            {
+              "ga": "éin",
+              "gloss": "of a bird",
+              "lemma": "éan"
+            },
+            {
+              "ga": "neamhchoitianta",
+              "gloss": "rare / uncommon",
+              "lemma": "neamhchoitianta"
+            },
+            {
+              "ga": "os cionn",
+              "gloss": "above",
+              "lemma": "ceann"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "ngiolcach",
+              "gloss": "reeds",
+              "lemma": "giolcach",
+              "note": "Urú ('n-') on genitive plural after 'na'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "irish": "Mhínigh Diarmaid di nach bhfeicfí an speiceas sin ann inniu mura mbeadh an portach athchóirithe ag an bpobal áitiúil.",
+          "english": "Diarmaid explained to her that that species would not be seen there today if the local community had not restored the bog.",
+          "tokens": [
+            {
+              "ga": "Mhínigh",
+              "gloss": "explained",
+              "lemma": "mínigh"
+            },
+            {
+              "ga": "Diarmaid",
+              "gloss": "Diarmaid",
+              "lemma": "Diarmaid"
+            },
+            {
+              "ga": "di",
+              "gloss": "to her",
+              "lemma": "do"
+            },
+            {
+              "ga": "nach",
+              "gloss": "that not",
+              "lemma": "nach"
+            },
+            {
+              "ga": "bhfeicfí",
+              "gloss": "would be seen",
+              "lemma": "feic",
+              "note": "Autonomous conditional of 'feic' with urú ('bh-') after 'nach'"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "speiceas",
+              "gloss": "species",
+              "lemma": "speiceas"
+            },
+            {
+              "ga": "sin",
+              "gloss": "that",
+              "lemma": "sin"
+            },
+            {
+              "ga": "ann",
+              "gloss": "there",
+              "lemma": "i"
+            },
+            {
+              "ga": "inniu",
+              "gloss": "today",
+              "lemma": "inniu"
+            },
+            {
+              "ga": "mura",
+              "gloss": "if not",
+              "lemma": "mura"
+            },
+            {
+              "ga": "mbeadh",
+              "gloss": "had been / would be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "portach",
+              "gloss": "bog",
+              "lemma": "portach"
+            },
+            {
+              "ga": "athchóirithe",
+              "gloss": "restored",
+              "lemma": "athchóirigh"
+            },
+            {
+              "ga": "ag",
+              "gloss": "by",
+              "lemma": "ag"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "bpobal",
+              "gloss": "community",
+              "lemma": "pobal",
+              "note": "Urú ('b-') after 'ag an'"
+            },
+            {
+              "ga": "áitiúil",
+              "gloss": "local",
+              "lemma": "áitiúil",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Cén chéim phraiticiúil a glacadh cúig bliana ó shin chun an portach a athchóiriú?",
+          "promptLanguage": "ga",
+          "options": [
+            "Gearradh gach crann timpeall an bhaile",
+            "Líonadh na díoga draenála chun an t-uisce báistí a choinneáil ann",
+            "Tógadh monarcha mhór i lár an phortaigh",
+            "Dúnadh an cosán adhmaid don phobal"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Deir abairt 4 gur líonadh na díoga draenála cúig bliana ó shin chun an t-uisce báistí a choinneáil sa phortach arís.",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Níor baineadh móin ar bith sa phortach seo riamh roimhe seo.",
+          "promptLanguage": "ga",
+          "correctAnswer": "false",
+          "explanation": "Deir abairt 2 go mbíodh meaisíní móra ag baint móna san áit chéanna tríocha bliain ó shin.",
+          "evidenceSentenceId": "s2"
+        },
+        {
+          "id": "q3",
+          "type": "tfnm",
+          "prompt": "Tá Áine ag déanamh staidéir ar an mbitheolaíocht san ollscoil faoi láthair.",
+          "promptLanguage": "ga",
+          "correctAnswer": "not-mentioned",
+          "explanation": "Ní luaitear aois ná cúrsa staidéir Áine sa scéal."
+        },
+        {
+          "id": "q4",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt ina dtugann Diarmaid creidiúint don phobal áitiúil as filleadh an fhiadhúlra.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s7"],
+          "explanation": "In abairt 7, míníonn Diarmaid nach bhfeicfí an speiceas sin ann inniu mura mbeadh an portach athchóirithe ag an bpobal áitiúil."
+        }
+      ]
+    },
+    {
+      "id": "b2-nature-and-environment-p2",
+      "title": "Lá Glantacháin ar Thrá Phort Láirge",
+      "format": "notice",
+      "dialect": "standard",
+      "difficulty": "B2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Reáchtálfar lá mór glantacháin ar an trá i gContae Phort Láirge maidin Dé Sathairn seo chugainn.",
+          "english": "A major clean-up day will be held on the beach in County Waterford next Saturday morning.",
+          "tokens": [
+            {
+              "ga": "Reáchtálfar",
+              "gloss": "will be held",
+              "lemma": "reáchtáil",
+              "note": "Autonomous future of 'reáchtáil'"
+            },
+            {
+              "ga": "lá",
+              "gloss": "a day",
+              "lemma": "lá"
+            },
+            {
+              "ga": "mór",
+              "gloss": "big / major",
+              "lemma": "mór"
+            },
+            {
+              "ga": "glantacháin",
+              "gloss": "of clean-up",
+              "lemma": "glantachán"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "trá",
+              "gloss": "beach",
+              "lemma": "trá"
+            },
+            {
+              "ga": "i",
+              "gloss": "in",
+              "lemma": "i"
+            },
+            {
+              "ga": "gContae",
+              "gloss": "County",
+              "lemma": "contae"
+            },
+            {
+              "ga": "Phort Láirge",
+              "gloss": "of Waterford",
+              "lemma": "port"
+            },
+            {
+              "ga": "maidin",
+              "gloss": "morning",
+              "lemma": "maidin"
+            },
+            {
+              "ga": "Dé Sathairn",
+              "gloss": "Saturday",
+              "lemma": "Satharn"
+            },
+            {
+              "ga": "seo chugainn",
+              "gloss": "next",
+              "lemma": "chuig",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Iarrtar ar oibrithe deonacha bualadh le chéile ag an gcarrchlós cois farraige ag leathuair tar éis a naoi.",
+          "english": "Volunteers are asked to meet at the seaside car park at half past nine.",
+          "tokens": [
+            {
+              "ga": "Iarrtar",
+              "gloss": "are asked",
+              "lemma": "iarr",
+              "note": "'iarr ar X' = ask X to do something"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "oibrithe",
+              "gloss": "workers",
+              "lemma": "oibrí"
+            },
+            {
+              "ga": "deonacha",
+              "gloss": "voluntary",
+              "lemma": "deonach"
+            },
+            {
+              "ga": "bualadh le chéile",
+              "gloss": "to meet up",
+              "lemma": "buail"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "gcarrchlós",
+              "gloss": "car park",
+              "lemma": "carrchlós",
+              "note": "Urú ('g-') after 'ag an'"
+            },
+            {
+              "ga": "cois",
+              "gloss": "beside",
+              "lemma": "cois"
+            },
+            {
+              "ga": "farraige",
+              "gloss": "the sea",
+              "lemma": "farraige"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "leathuair",
+              "gloss": "half past",
+              "lemma": "leathuair"
+            },
+            {
+              "ga": "tar éis",
+              "gloss": "after",
+              "lemma": "éis"
+            },
+            {
+              "ga": "a naoi",
+              "gloss": "nine",
+              "lemma": "naoi",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Cuirfidh an coiste timpeallachta málaí láidre agus lámhainní cosanta ar fáil do gach duine.",
+          "english": "The environmental committee will provide strong bags and protective gloves for everyone.",
+          "tokens": [
+            {
+              "ga": "Cuirfidh",
+              "gloss": "will provide",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "coiste",
+              "gloss": "committee",
+              "lemma": "coiste"
+            },
+            {
+              "ga": "timpeallachta",
+              "gloss": "environmental",
+              "lemma": "timpeallacht"
+            },
+            {
+              "ga": "málaí",
+              "gloss": "bags",
+              "lemma": "mála"
+            },
+            {
+              "ga": "láidre",
+              "gloss": "strong",
+              "lemma": "láidir"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "lámhainní",
+              "gloss": "gloves",
+              "lemma": "lámhainn"
+            },
+            {
+              "ga": "cosanta",
+              "gloss": "protective",
+              "lemma": "cosaint"
+            },
+            {
+              "ga": "ar fáil",
+              "gloss": "available",
+              "lemma": "faigh"
+            },
+            {
+              "ga": "do",
+              "gloss": "for",
+              "lemma": "do"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "duine",
+              "gloss": "person",
+              "lemma": "duine",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Seachnaígí na dumhcha gainimh leochaileacha mar tá féar muirí nua curtha iontu chun creimeadh a chosc.",
+          "english": "Avoid the fragile sand dunes because new marram grass has been planted in them to prevent erosion.",
+          "tokens": [
+            {
+              "ga": "Seachnaígí",
+              "gloss": "avoid (plural)",
+              "lemma": "seachain",
+              "note": "2nd plural imperative of 'seachain'"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "dumhcha",
+              "gloss": "dunes",
+              "lemma": "dumhach"
+            },
+            {
+              "ga": "gainimh",
+              "gloss": "of sand",
+              "lemma": "gaineamh"
+            },
+            {
+              "ga": "leochaileacha",
+              "gloss": "fragile",
+              "lemma": "leochaileach"
+            },
+            {
+              "ga": "mar",
+              "gloss": "because",
+              "lemma": "mar"
+            },
+            {
+              "ga": "tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "féar",
+              "gloss": "grass",
+              "lemma": "féar"
+            },
+            {
+              "ga": "muirí",
+              "gloss": "marram / marine",
+              "lemma": "muirí"
+            },
+            {
+              "ga": "nua",
+              "gloss": "new",
+              "lemma": "nua"
+            },
+            {
+              "ga": "curtha",
+              "gloss": "planted",
+              "lemma": "cuir"
+            },
+            {
+              "ga": "iontu",
+              "gloss": "in them",
+              "lemma": "i",
+              "note": "Prepositional pronoun: i + siad"
+            },
+            {
+              "ga": "chun",
+              "gloss": "to",
+              "lemma": "chun"
+            },
+            {
+              "ga": "creimeadh",
+              "gloss": "erosion",
+              "lemma": "creim"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "chosc",
+              "gloss": "prevent",
+              "lemma": "coisc",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Dá mbeadh drochaimsir nó gaoth róthrom ann, chuirfí an t-imeacht siar go dtí an deireadh seachtaine dár gcionn.",
+          "english": "If there were bad weather or excessively high wind, the event would be postponed until the following weekend.",
+          "tokens": [
+            {
+              "ga": "Dá",
+              "gloss": "if",
+              "lemma": "dá"
+            },
+            {
+              "ga": "mbeadh",
+              "gloss": "there were",
+              "lemma": "bí"
+            },
+            {
+              "ga": "drochaimsir",
+              "gloss": "bad weather",
+              "lemma": "aimsir"
+            },
+            {
+              "ga": "nó",
+              "gloss": "or",
+              "lemma": "nó"
+            },
+            {
+              "ga": "gaoth",
+              "gloss": "wind",
+              "lemma": "gaoth"
+            },
+            {
+              "ga": "róthrom",
+              "gloss": "too heavy / strong",
+              "lemma": "trom",
+              "note": "Prefix 'ró-' attaches and triggers séimhiú"
+            },
+            {
+              "ga": "ann",
+              "gloss": "there",
+              "lemma": "i",
+              "punctuation": ","
+            },
+            {
+              "ga": "chuirfí",
+              "gloss": "would be put",
+              "lemma": "cuir",
+              "note": "'cuir siar' = postpone; autonomous conditional of 'cuir'"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "t-imeacht",
+              "gloss": "event",
+              "lemma": "imeacht"
+            },
+            {
+              "ga": "siar",
+              "gloss": "back (postponed)",
+              "lemma": "siar"
+            },
+            {
+              "ga": "go dtí",
+              "gloss": "until",
+              "lemma": "tí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "deireadh seachtaine",
+              "gloss": "weekend",
+              "lemma": "deireadh"
+            },
+            {
+              "ga": "dár gcionn",
+              "gloss": "following",
+              "lemma": "ceann",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Beidh cupán tae te ag fanacht leis na rannpháirtithe go léir sa halla pobail ag meán lae.",
+          "english": "A cup of hot tea will be waiting for all the participants in the community hall at midday.",
+          "tokens": [
+            {
+              "ga": "Beidh",
+              "gloss": "will be",
+              "lemma": "bí"
+            },
+            {
+              "ga": "cupán",
+              "gloss": "a cup",
+              "lemma": "cupán"
+            },
+            {
+              "ga": "tae",
+              "gloss": "of tea",
+              "lemma": "tae"
+            },
+            {
+              "ga": "te",
+              "gloss": "hot",
+              "lemma": "te"
+            },
+            {
+              "ga": "ag fanacht",
+              "gloss": "waiting",
+              "lemma": "fan",
+              "note": "'fan le X' = wait for X"
+            },
+            {
+              "ga": "leis",
+              "gloss": "for / with",
+              "lemma": "le"
+            },
+            {
+              "ga": "na",
+              "gloss": "the (plural)",
+              "lemma": "an"
+            },
+            {
+              "ga": "rannpháirtithe",
+              "gloss": "participants",
+              "lemma": "rannpháirtí"
+            },
+            {
+              "ga": "go léir",
+              "gloss": "all",
+              "lemma": "léir"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "halla",
+              "gloss": "hall",
+              "lemma": "halla"
+            },
+            {
+              "ga": "pobail",
+              "gloss": "community",
+              "lemma": "pobal"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "meán lae",
+              "gloss": "midday",
+              "lemma": "lá",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Cén fáth ar cheart do na hoibrithe deonacha fanacht amach ó na dumhcha gainimh?",
+          "promptLanguage": "ga",
+          "options": [
+            "Tá contúirt ann go dtitfidh carraigeacha móra anuas",
+            "Tá féar muirí nua curtha iontu chun creimeadh a chosc",
+            "Tá carrchlós nua á thógáil ar na dumhcha",
+            "Níl cead ag an bpobal dul ar an trá ar chor ar bith"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Míníonn abairt 4 go bhfuil féar muirí nua curtha sna dumhcha gainimh leochaileacha chun creimeadh a chosc.",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Caithfidh gach oibrí deonach a mhálaí agus a lámhainní féin a cheannach roimh ré.",
+          "promptLanguage": "ga",
+          "correctAnswer": "false",
+          "explanation": "Deir abairt 3 go gcuirfidh an coiste timpeallachta málaí láidre agus lámhainní cosanta ar fáil do gach duine.",
+          "evidenceSentenceId": "s3"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Cliceáil ar an abairt a mhíníonn cad a tharlódh dá mbeadh an aimsir rógharbh maidin Dé Sathairn.",
+          "promptLanguage": "ga",
+          "correctSentenceIds": ["s5"],
+          "explanation": "In abairt 5, mínítear go gcuirfí an t-imeacht siar go dtí an deireadh seachtaine dár gcionn dá mbeadh drochaimsir nó gaoth róthrom ann."
+        }
+      ]
+    }
+  ]
+}
