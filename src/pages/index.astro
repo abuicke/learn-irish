@@ -1,0 +1,11 @@
+---
+import Layout from '../layouts/Layout.astro';
+import IrishTrainerApp from '../components/IrishTrainerApp.vue';
+import { loadBuiltInDecks } from '../lib/decks';
+
+const builtInDecks = loadBuiltInDecks();
+---
+
+<Layout>
+  <IrishTrainerApp builtInDecks={builtInDecks} client:load />
+</Layout>

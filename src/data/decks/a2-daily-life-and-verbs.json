@@ -1,0 +1,1401 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "a2-daily-life-and-verbs",
+    "title": "Daily Life & Verbs",
+    "description": "Past and future actions, irregular verbs, daily routines, commuting, and weekend plans.",
+    "difficulty": "A2",
+    "topic": "Daily Life & Verbs",
+    "topicSlug": "daily-life-and-verbs",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "a2-daily-life-and-verbs-01",
+      "irish": "Chuaigh mé go dtí an siopa ar maidin.",
+      "english": "I went to the shop this morning.",
+      "acceptedEnglish": [
+        "I went to the store this morning."
+      ],
+      "acceptedIrish": [
+        "Chuas go dtí an siopa ar maidin."
+      ],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "Chuaigh",
+          "gloss": "went",
+          "lemma": "téigh",
+          "note": "Independent past tense of irregular verb 'téigh' (to go)"
+        },
+        {
+          "ga": "mé",
+          "gloss": "I",
+          "lemma": "mé"
+        },
+        {
+          "ga": "go dtí",
+          "gloss": "to",
+          "lemma": "tí",
+          "note": "Used instead of 'go' before a noun with the definite article 'an'"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "siopa",
+          "gloss": "shop",
+          "lemma": "siopa"
+        },
+        {
+          "ga": "ar maidin",
+          "gloss": "this morning / in the morning",
+          "lemma": "maidin",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-daily-life-and-verbs-02",
+      "irish": "Ní fhaca sí an scannán sin fós.",
+      "english": "She has not seen that film yet.",
+      "acceptedEnglish": [
+        "She hasn't seen that film yet.",
+        "She did not see that film yet.",
+        "She didn't see that film yet.",
+        "She has not seen that movie yet.",
+        "She hasn't seen that movie yet.",
+        "She did not see that movie yet.",
+        "She didn't see that movie yet."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations"],
+      "tokens": [
+        {
+          "ga": "Ní",
+          "gloss": "did not",
+          "lemma": "ní",
+          "note": "Irregular past 'faca' uses 'ní' (not 'níor') and takes séimhiú"
+        },
+        {
+          "ga": "fhaca",
+          "gloss": "saw / seen",
+          "lemma": "feic",
+          "note": "Dependent past form 'faca' of 'feic' with silent séimhiú ('fh-') after 'ní'"
+        },
+        {
+          "ga": "sí",
+          "gloss": "she",
+          "lemma": "sí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an",
+          "note": "Paired with 'sin' ('an ... sin') to mean 'that'"
+        },
+        {
+          "ga": "scannán",
+          "gloss": "film / movie",
+          "lemma": "scannán"
+        },
+        {
+          "ga": "sin",
+          "gloss": "that",
+          "lemma": "sin"
+        },
+        {
+          "ga": "fós",
+          "gloss": "yet / still",
+          "lemma": "fós",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-daily-life-and-verbs-03",
+      "irish": "Téann sé ag obair ar an mbus gach lá.",
+      "english": "He goes to work on the bus every day.",
+      "acceptedEnglish": [
+        "He goes to work by bus every day."
+      ],
+      "acceptedIrish": [
+        "Téann sé ag obair ar an bhus gach lá."
+      ],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Téann",
+          "gloss": "goes",
+          "lemma": "téigh",
+          "note": "Present habitual tense of irregular verb 'téigh'"
+        },
+        {
+          "ga": "sé",
+          "gloss": "he",
+          "lemma": "sé"
+        },
+        {
+          "ga": "ag",
+          "gloss": "to / at",
+          "lemma": "ag"
+        },
+        {
+          "ga": "obair",
+          "gloss": "work / working",
+          "lemma": "obair"
+        },
+        {
+          "ga": "ar",
+          "gloss": "on",
+          "lemma": "ar"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an",
+          "note": "Preposition 'ar' + singular article 'an' triggers urú in Standard Irish"
+        },
+        {
+          "ga": "mbus",
+          "gloss": "bus",
+          "lemma": "bus",
+          "note": "Urú ('m-') on 'bus' after 'ar an'"
+        },
+        {
+          "ga": "gach",
+          "gloss": "every",
+          "lemma": "gach"
+        },
+        {
+          "ga": "lá",
+          "gloss": "day",
+          "lemma": "lá",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-daily-life-and-verbs-04",
+      "irish": "Ar chuala tú an nuacht aréir?",
+      "english": "Did you hear the news last night?",
+      "acceptedEnglish": [
+        "Have you heard the news last night?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ar",
+          "gloss": "did (question)",
+          "lemma": "ar",
+          "note": "Past interrogative particle ('clois' takes regular 'Ar' in the past)"
+        },
+        {
+          "ga": "chuala",
+          "gloss": "heard",
+          "lemma": "clois",
+          "note": "Past tense of irregular verb 'clois' (to hear)"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "nuacht",
+          "gloss": "news",
+          "lemma": "nuacht"
+        },
+        {
+          "ga": "aréir",
+          "gloss": "last night",
+          "lemma": "aréir",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a2-daily-life-and-verbs-05",
+      "irish": "Thug mo mháthair leabhar suimiúil dom.",
+      "english": "My mother gave me an interesting book.",
+      "acceptedEnglish": [
+        "My mum gave me an interesting book.",
+        "My mom gave me an interesting book.",
+        "My mother gave an interesting book to me."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "prepositional-pronouns"],
+      "tokens": [
+        {
+          "ga": "Thug",
+          "gloss": "gave",
+          "lemma": "tabhair",
+          "note": "Past tense of irregular verb 'tabhair' (to give)"
+        },
+        {
+          "ga": "mo",
+          "gloss": "my",
+          "lemma": "mo",
+          "note": "Possessive 'mo' triggers séimhiú"
+        },
+        {
+          "ga": "mháthair",
+          "gloss": "mother",
+          "lemma": "máthair",
+          "note": "Séimhiú on 'máthair' after 'mo'"
+        },
+        {
+          "ga": "leabhar",
+          "gloss": "a book",
+          "lemma": "leabhar"
+        },
+        {
+          "ga": "suimiúil",
+          "gloss": "interesting",
+          "lemma": "suimiúil"
+        },
+        {
+          "ga": "dom",
+          "gloss": "to me",
+          "lemma": "do",
+          "note": "Prepositional pronoun: do + mé",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-daily-life-and-verbs-06",
+      "irish": "Chuaigh Pádraig go Corcaigh, ach ní rabhas féin ann.",
+      "english": "Pádraig went to Cork, but I was not there myself.",
+      "acceptedEnglish": [
+        "Pádraig went to Cork, but I wasn't there myself.",
+        "Padraig went to Cork, but I was not there myself.",
+        "Padraig went to Cork, but I wasn't there myself."
+      ],
+      "acceptedIrish": [
+        "Chuaigh Pádraig go Corcaigh, ach ní raibh mé féin ann."
+      ],
+      "dialect": "munster",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "Chuaigh",
+          "gloss": "went",
+          "lemma": "téigh"
+        },
+        {
+          "ga": "Pádraig",
+          "gloss": "Pádraig",
+          "lemma": "Pádraig"
+        },
+        {
+          "ga": "go",
+          "gloss": "to",
+          "lemma": "go"
+        },
+        {
+          "ga": "Corcaigh",
+          "gloss": "Cork",
+          "lemma": "Corcaigh",
+          "punctuation": ","
+        },
+        {
+          "ga": "ach",
+          "gloss": "but",
+          "lemma": "ach"
+        },
+        {
+          "ga": "ní",
+          "gloss": "not",
+          "lemma": "ní",
+          "note": "'bí' uses 'ní' (not 'níor') in the negative past"
+        },
+        {
+          "ga": "rabhas",
+          "gloss": "I was",
+          "lemma": "bí",
+          "note": "Munster 1st person singular synthetic dependent past of 'bí' (= 'raibh mé')"
+        },
+        {
+          "ga": "féin",
+          "gloss": "myself",
+          "lemma": "féin"
+        },
+        {
+          "ga": "ann",
+          "gloss": "there",
+          "lemma": "i",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-daily-life-and-verbs-07",
+      "irish": "Níor ól muid aon tae tar éis an dinnéir.",
+      "english": "We did not drink any tea after dinner.",
+      "acceptedEnglish": [
+        "We didn't drink any tea after dinner."
+      ],
+      "acceptedIrish": [
+        "Níor ólamar aon tae tar éis an dinnéir."
+      ],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["everyday"],
+      "tokens": [
+        {
+          "ga": "Níor",
+          "gloss": "did not",
+          "lemma": "níor",
+          "note": "Regular past negative particle"
+        },
+        {
+          "ga": "ól",
+          "gloss": "drank",
+          "lemma": "ól",
+          "note": "Vowel-initial verbs do not take 'd'' after negative particle 'níor'"
+        },
+        {
+          "ga": "muid",
+          "gloss": "we",
+          "lemma": "muid"
+        },
+        {
+          "ga": "aon",
+          "gloss": "any",
+          "lemma": "aon"
+        },
+        {
+          "ga": "tae",
+          "gloss": "tea",
+          "lemma": "tae"
+        },
+        {
+          "ga": "tar éis",
+          "gloss": "after",
+          "lemma": "éis",
+          "note": "Compound preposition governing the genitive case"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "dinnéir",
+          "gloss": "dinner",
+          "lemma": "dinnéar",
+          "note": "Genitive singular of 'dinnéar' after 'tar éis'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-daily-life-and-verbs-08",
+      "irish": "Tiocfaidh ár gcairde ar cuairt Dé Sathairn.",
+      "english": "Our friends will come to visit on Saturday.",
+      "acceptedEnglish": [
+        "Our friends will visit on Saturday.",
+        "Our friends will come for a visit on Saturday."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tiocfaidh",
+          "gloss": "will come",
+          "lemma": "tar",
+          "note": "Future tense of irregular verb 'tar' (to come)"
+        },
+        {
+          "ga": "ár",
+          "gloss": "our",
+          "lemma": "ár",
+          "note": "Plural possessive 'ár' triggers urú (eclipsis)"
+        },
+        {
+          "ga": "gcairde",
+          "gloss": "friends",
+          "lemma": "cara",
+          "note": "Plural 'cairde' of 'cara' with urú ('g-') after 'ár'"
+        },
+        {
+          "ga": "ar cuairt",
+          "gloss": "on a visit / visiting",
+          "lemma": "cuairt",
+          "note": "Fixed phrase 'ar cuairt' resists lenition"
+        },
+        {
+          "ga": "Dé Sathairn",
+          "gloss": "on Saturday",
+          "lemma": "Satharn",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-daily-life-and-verbs-09",
+      "irish": "B'fhearr léi fanacht sa bhaile mar bhí sé ag cur báistí.",
+      "english": "She preferred to stay at home because it was raining.",
+      "acceptedEnglish": [
+        "She would prefer to stay at home because it was raining.",
+        "She preferred to stay home because it was raining.",
+        "She'd rather stay at home because it was raining.",
+        "She'd rather stay home because it was raining."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["copula", "prepositional-pronouns", "mutations", "irregular-verbs"],
+      "tokens": [
+        {
+          "ga": "B'fhearr",
+          "gloss": "would be / was better",
+          "lemma": "fearr",
+          "note": "Past/conditional copula 'ba' becomes 'b'' before silent 'fh-' ('fearr' lenited to 'fhearr')"
+        },
+        {
+          "ga": "léi",
+          "gloss": "with her (she preferred)",
+          "lemma": "le",
+          "note": "Prepositional pronoun: le + sí"
+        },
+        {
+          "ga": "fanacht",
+          "gloss": "to stay",
+          "lemma": "fan",
+          "note": "Verbal noun of 'fan'"
+        },
+        {
+          "ga": "sa",
+          "gloss": "in the / at",
+          "lemma": "i"
+        },
+        {
+          "ga": "bhaile",
+          "gloss": "home",
+          "lemma": "baile",
+          "note": "Séimhiú on 'baile' after 'sa' ('sa bhaile' = at home)"
+        },
+        {
+          "ga": "mar",
+          "gloss": "because",
+          "lemma": "mar"
+        },
+        {
+          "ga": "bhí",
+          "gloss": "was",
+          "lemma": "bí",
+          "note": "Independent past tense of 'bí'"
+        },
+        {
+          "ga": "sé",
+          "gloss": "it",
+          "lemma": "sé"
+        },
+        {
+          "ga": "ag cur báistí",
+          "gloss": "raining",
+          "lemma": "báisteach",
+          "note": "Literally 'putting of rain' ('báistí' is genitive of 'báisteach')",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a2-daily-life-and-verbs-10",
+      "irish": "D'éirigh sé go moch agus rinne sé bricfeasta dúinn.",
+      "english": "He got up early and made breakfast for us.",
+      "acceptedEnglish": [
+        "He rose early and made breakfast for us.",
+        "He got up early and made us breakfast.",
+        "He woke up early and made breakfast for us."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "D'éirigh",
+          "gloss": "got up / rose",
+          "lemma": "éirigh",
+          "note": "Affirmative past vowel-initial verb takes prefix 'd''"
+        },
+        {
+          "ga": "sé",
+          "gloss": "he",
+          "lemma": "sé"
+        },
+        {
+          "ga": "go moch",
+          "gloss": "early",
+          "lemma": "moch"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "rinne",
+          "gloss": "made",
+          "lemma": "déan",
+          "note": "Independent past tense of irregular verb 'déan' (to make/do)"
+        },
+        {
+          "ga": "sé",
+          "gloss": "he",
+          "lemma": "sé"
+        },
+        {
+          "ga": "bricfeasta",
+          "gloss": "breakfast",
+          "lemma": "bricfeasta"
+        },
+        {
+          "ga": "dúinn",
+          "gloss": "for us",
+          "lemma": "do",
+          "note": "Prepositional pronoun: do + sinn/muid",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "a2-daily-life-and-verbs-p1",
+      "title": "Pleananna don Deireadh Seachtaine",
+      "format": "dialogue",
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "prepositional-pronouns", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Orla",
+          "irish": "Cad a dhéanfaidh tú ag an deireadh seachtaine, a Sheáin?",
+          "english": "What will you do at the weekend, Seán?",
+          "tokens": [
+            {
+              "ga": "Cad",
+              "gloss": "what",
+              "lemma": "cad"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a",
+              "note": "Direct relative particle triggering séimhiú"
+            },
+            {
+              "ga": "dhéanfaidh",
+              "gloss": "will do",
+              "lemma": "déan",
+              "note": "Future tense of 'déan' with séimhiú after relative 'a'"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "deireadh seachtaine",
+              "gloss": "weekend",
+              "lemma": "seachtain",
+              "punctuation": ","
+            },
+            {
+              "ga": "a",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Sheáin",
+              "gloss": "Seán",
+              "lemma": "Seán",
+              "note": "Vocative case of 'Seán'",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Seán",
+          "irish": "Rachaidh mé go Cathair na Mart ar an traein maidin Dé Sathairn.",
+          "english": "I will go to Westport on the train on Saturday morning.",
+          "tokens": [
+            {
+              "ga": "Rachaidh",
+              "gloss": "will go",
+              "lemma": "téigh",
+              "note": "Future tense of irregular verb 'téigh'"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "go",
+              "gloss": "to",
+              "lemma": "go"
+            },
+            {
+              "ga": "Cathair na Mart",
+              "gloss": "Westport",
+              "lemma": "cathair"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "traein",
+              "gloss": "train",
+              "lemma": "traein",
+              "note": "Nouns starting with d, t, s resist mutation after 'ar an'"
+            },
+            {
+              "ga": "maidin",
+              "gloss": "morning",
+              "lemma": "maidin"
+            },
+            {
+              "ga": "Dé Sathairn",
+              "gloss": "Saturday",
+              "lemma": "Satharn",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Seán",
+          "irish": "Tá mo dheirfiúr ina cónaí ann, agus fanfaidh mé aici.",
+          "english": "My sister lives there, and I will stay at her place.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "mo",
+              "gloss": "my",
+              "lemma": "mo"
+            },
+            {
+              "ga": "dheirfiúr",
+              "gloss": "sister",
+              "lemma": "deirfiúr",
+              "note": "Séimhiú on 'deirfiúr' after 'mo'"
+            },
+            {
+              "ga": "ina cónaí",
+              "gloss": "living (she)",
+              "lemma": "cónaí",
+              "note": "Feminine possessive 'a' in 'ina' does NOT lenite 'cónaí' (unlike masculine 'ina chónaí')"
+            },
+            {
+              "ga": "ann",
+              "gloss": "there",
+              "lemma": "i",
+              "punctuation": ","
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "fanfaidh",
+              "gloss": "will stay",
+              "lemma": "fan"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "aici",
+              "gloss": "at hers / with her",
+              "lemma": "ag",
+              "note": "Prepositional pronoun: ag + sí",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Seán",
+          "irish": "Má bhíonn an aimsir tirim Dé Domhnaigh, dreapfaidh muid Cruach Phádraig.",
+          "english": "If the weather is dry on Sunday, we will climb Croagh Patrick.",
+          "tokens": [
+            {
+              "ga": "Má",
+              "gloss": "if",
+              "lemma": "má",
+              "note": "Open conditional 'má' triggers séimhiú and takes the habitual present 'bhíonn' for future meaning"
+            },
+            {
+              "ga": "bhíonn",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "aimsir",
+              "gloss": "weather",
+              "lemma": "aimsir"
+            },
+            {
+              "ga": "tirim",
+              "gloss": "dry",
+              "lemma": "tirim"
+            },
+            {
+              "ga": "Dé Domhnaigh",
+              "gloss": "on Sunday",
+              "lemma": "Domhnach",
+              "punctuation": ","
+            },
+            {
+              "ga": "dreapfaidh",
+              "gloss": "will climb",
+              "lemma": "dreap"
+            },
+            {
+              "ga": "muid",
+              "gloss": "we",
+              "lemma": "muid"
+            },
+            {
+              "ga": "Cruach Phádraig",
+              "gloss": "Croagh Patrick",
+              "lemma": "cruach",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Orla",
+          "irish": "Ádh mór oraibh! Caithfidh mise obair a dhéanamh sa siopa Dé Sathairn.",
+          "english": "Good luck to you both! I have to work in the shop on Saturday.",
+          "tokens": [
+            {
+              "ga": "Ádh mór",
+              "gloss": "good luck",
+              "lemma": "ádh"
+            },
+            {
+              "ga": "oraibh",
+              "gloss": "on you (plural)",
+              "lemma": "ar",
+              "note": "Prepositional pronoun: ar + sibh",
+              "punctuation": "!"
+            },
+            {
+              "ga": "Caithfidh",
+              "gloss": "must / have to",
+              "lemma": "caith",
+              "note": "Future of 'caith' regularly expresses obligation ('must')"
+            },
+            {
+              "ga": "mise",
+              "gloss": "I (emphatic)",
+              "lemma": "mé",
+              "note": "Contrastive/emphatic form of 'mé'"
+            },
+            {
+              "ga": "obair",
+              "gloss": "work",
+              "lemma": "obair"
+            },
+            {
+              "ga": "a",
+              "gloss": "to",
+              "lemma": "a"
+            },
+            {
+              "ga": "dhéanamh",
+              "gloss": "do",
+              "lemma": "déan",
+              "note": "Verbal noun 'déanamh' with séimhiú after infinitive particle 'a'"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "siopa",
+              "gloss": "shop",
+              "lemma": "siopa"
+            },
+            {
+              "ga": "Dé Sathairn",
+              "gloss": "on Saturday",
+              "lemma": "Satharn",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "Orla",
+          "irish": "Ach rachaidh mé chuig ceolchoirm le mo chairde san oíche.",
+          "english": "But I will go to a concert with my friends at night.",
+          "tokens": [
+            {
+              "ga": "Ach",
+              "gloss": "but",
+              "lemma": "ach"
+            },
+            {
+              "ga": "rachaidh",
+              "gloss": "will go",
+              "lemma": "téigh"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "chuig",
+              "gloss": "to / towards",
+              "lemma": "chuig"
+            },
+            {
+              "ga": "ceolchoirm",
+              "gloss": "a concert",
+              "lemma": "ceolchoirm"
+            },
+            {
+              "ga": "le",
+              "gloss": "with",
+              "lemma": "le"
+            },
+            {
+              "ga": "mo",
+              "gloss": "my",
+              "lemma": "mo"
+            },
+            {
+              "ga": "chairde",
+              "gloss": "friends",
+              "lemma": "cara",
+              "note": "Séimhiú on plural 'cairde' after 'mo'"
+            },
+            {
+              "ga": "san",
+              "gloss": "in the / at",
+              "lemma": "i",
+              "note": "'sa' becomes 'san' before a vowel"
+            },
+            {
+              "ga": "oíche",
+              "gloss": "night",
+              "lemma": "oíche",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "How is Seán travelling to Westport on Saturday morning?",
+          "promptLanguage": "en",
+          "options": [
+            "By car with his sister",
+            "By bus from Dublin",
+            "By train",
+            "By bicycle"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "Seán says 'Rachaidh mé go Cathair na Mart ar an traein' (I will go to Westport on the train).",
+          "evidenceSentenceId": "s2"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Orla has the entire day off on Saturday.",
+          "promptLanguage": "en",
+          "correctAnswer": "false",
+          "explanation": "Orla says she has to work in the shop on Saturday ('Caithfidh mise obair a dhéanamh sa siopa Dé Sathairn').",
+          "evidenceSentenceId": "s5"
+        },
+        {
+          "id": "q3",
+          "type": "tfnm",
+          "prompt": "Seán has climbed Croagh Patrick several times before.",
+          "promptLanguage": "en",
+          "correctAnswer": "not-mentioned",
+          "explanation": "Seán mentions hoping to climb Croagh Patrick on Sunday, without saying whether he has climbed it before."
+        },
+        {
+          "id": "q4",
+          "type": "evidence",
+          "prompt": "Click the sentence that describes Seán's Sunday plan if the weather stays dry.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s4"],
+          "explanation": "In sentence 4, Seán says 'Má bhíonn an aimsir tirim Dé Domhnaigh, dreapfaidh muid Cruach Phádraig'."
+        }
+      ]
+    },
+    {
+      "id": "a2-daily-life-and-verbs-p2",
+      "title": "Turas Báistí ar Maidin",
+      "format": "story",
+      "dialect": "standard",
+      "difficulty": "A2",
+      "tags": ["irregular-verbs", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Bhí báisteach throm ann maidin Dé Luain nuair a d'fhág Colm an teach.",
+          "english": "There was heavy rain on Monday morning when Colm left the house.",
+          "tokens": [
+            {
+              "ga": "Bhí",
+              "gloss": "was",
+              "lemma": "bí"
+            },
+            {
+              "ga": "báisteach",
+              "gloss": "rain",
+              "lemma": "báisteach"
+            },
+            {
+              "ga": "throm",
+              "gloss": "heavy",
+              "lemma": "trom",
+              "note": "Séimhiú on adjective 'trom' after feminine noun 'báisteach'"
+            },
+            {
+              "ga": "ann",
+              "gloss": "in it / there",
+              "lemma": "i"
+            },
+            {
+              "ga": "maidin",
+              "gloss": "morning",
+              "lemma": "maidin"
+            },
+            {
+              "ga": "Dé Luain",
+              "gloss": "on Monday",
+              "lemma": "Luan"
+            },
+            {
+              "ga": "nuair",
+              "gloss": "when",
+              "lemma": "nuair"
+            },
+            {
+              "ga": "a",
+              "gloss": "that",
+              "lemma": "a"
+            },
+            {
+              "ga": "d'fhág",
+              "gloss": "left",
+              "lemma": "fág",
+              "note": "Past tense of 'fág': lenited 'fhág' has silent initial consonant, so it takes prefix 'd''"
+            },
+            {
+              "ga": "Colm",
+              "gloss": "Colm",
+              "lemma": "Colm"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "teach",
+              "gloss": "house",
+              "lemma": "teach",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Rith sé go dtí an stad, ach chaill sé an chéad bhus.",
+          "english": "He ran to the stop, but he missed the first bus.",
+          "tokens": [
+            {
+              "ga": "Rith",
+              "gloss": "ran",
+              "lemma": "rith"
+            },
+            {
+              "ga": "sé",
+              "gloss": "he",
+              "lemma": "sé"
+            },
+            {
+              "ga": "go dtí",
+              "gloss": "to",
+              "lemma": "tí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "stad",
+              "gloss": "bus stop",
+              "lemma": "stad",
+              "punctuation": ","
+            },
+            {
+              "ga": "ach",
+              "gloss": "but",
+              "lemma": "ach"
+            },
+            {
+              "ga": "chaill",
+              "gloss": "missed / lost",
+              "lemma": "caill",
+              "note": "Past tense of 'caill' with séimhiú"
+            },
+            {
+              "ga": "sé",
+              "gloss": "he",
+              "lemma": "sé"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "chéad",
+              "gloss": "first",
+              "lemma": "céad",
+              "note": "'céad' (first) lenites after 'an' and lenites the following noun"
+            },
+            {
+              "ga": "bhus",
+              "gloss": "bus",
+              "lemma": "bus",
+              "note": "Séimhiú on 'bus' after 'an chéad'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Ar an drochuair, bhris an ghaoth a scáth báistí ar an tsráid.",
+          "english": "Unfortunately, the wind broke his umbrella on the street.",
+          "tokens": [
+            {
+              "ga": "Ar an drochuair",
+              "gloss": "unfortunately",
+              "lemma": "drochuair",
+              "punctuation": ","
+            },
+            {
+              "ga": "bhris",
+              "gloss": "broke",
+              "lemma": "bris"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "ghaoth",
+              "gloss": "wind",
+              "lemma": "gaoth",
+              "note": "Séimhiú on feminine noun 'gaoth' after 'an'"
+            },
+            {
+              "ga": "a",
+              "gloss": "his",
+              "lemma": "a",
+              "note": "Masculine possessive 'a' (lenites, though 'sc-' resists lenition)"
+            },
+            {
+              "ga": "scáth báistí",
+              "gloss": "umbrella",
+              "lemma": "scáth",
+              "note": "Literally 'rain shade'"
+            },
+            {
+              "ga": "ar",
+              "gloss": "on",
+              "lemma": "ar"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "tsráid",
+              "gloss": "street",
+              "lemma": "sráid",
+              "note": "Feminine noun starting with 'sr-' takes prefix 't-' after 'an'",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Shiúil sé go tapa go dtí an stáisiún traenach ina ionad sin.",
+          "english": "He walked quickly to the train station instead.",
+          "tokens": [
+            {
+              "ga": "Shiúil",
+              "gloss": "walked",
+              "lemma": "siúil"
+            },
+            {
+              "ga": "sé",
+              "gloss": "he",
+              "lemma": "sé"
+            },
+            {
+              "ga": "go tapa",
+              "gloss": "quickly",
+              "lemma": "tapa"
+            },
+            {
+              "ga": "go dtí",
+              "gloss": "to",
+              "lemma": "tí"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "stáisiún",
+              "gloss": "station",
+              "lemma": "stáisiún"
+            },
+            {
+              "ga": "traenach",
+              "gloss": "of a train",
+              "lemma": "traein",
+              "note": "Genitive singular of 'traein'"
+            },
+            {
+              "ga": "ina ionad sin",
+              "gloss": "instead of that",
+              "lemma": "ionad",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Cheannaigh sé cupán tae te sa stáisiún sular tháinig an traein.",
+          "english": "He bought a cup of hot tea in the station before the train arrived.",
+          "tokens": [
+            {
+              "ga": "Cheannaigh",
+              "gloss": "bought",
+              "lemma": "ceannaigh"
+            },
+            {
+              "ga": "sé",
+              "gloss": "he",
+              "lemma": "sé"
+            },
+            {
+              "ga": "cupán",
+              "gloss": "a cup",
+              "lemma": "cupán"
+            },
+            {
+              "ga": "tae",
+              "gloss": "of tea",
+              "lemma": "tae"
+            },
+            {
+              "ga": "te",
+              "gloss": "hot",
+              "lemma": "te"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i"
+            },
+            {
+              "ga": "stáisiún",
+              "gloss": "station",
+              "lemma": "stáisiún"
+            },
+            {
+              "ga": "sular",
+              "gloss": "before (past)",
+              "lemma": "sular",
+              "note": "Past conjunction 'sula + -r' used before past verbs"
+            },
+            {
+              "ga": "tháinig",
+              "gloss": "came / arrived",
+              "lemma": "tar",
+              "note": "Past tense of irregular verb 'tar'"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "traein",
+              "gloss": "train",
+              "lemma": "traein",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "irish": "Shroich sé an oifig cúig nóiméad roimh a naoi mar sin féin.",
+          "english": "He reached the office five minutes before nine even so.",
+          "tokens": [
+            {
+              "ga": "Shroich",
+              "gloss": "reached / arrived at",
+              "lemma": "sroich"
+            },
+            {
+              "ga": "sé",
+              "gloss": "he",
+              "lemma": "sé"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "oifig",
+              "gloss": "office",
+              "lemma": "oifig"
+            },
+            {
+              "ga": "cúig",
+              "gloss": "five",
+              "lemma": "cúig"
+            },
+            {
+              "ga": "nóiméad",
+              "gloss": "minutes",
+              "lemma": "nóiméad",
+              "note": "Singular noun form used after numbers 3–10 in Irish"
+            },
+            {
+              "ga": "roimh",
+              "gloss": "before",
+              "lemma": "roimh"
+            },
+            {
+              "ga": "a naoi",
+              "gloss": "nine (o'clock)",
+              "lemma": "naoi"
+            },
+            {
+              "ga": "mar sin féin",
+              "gloss": "nevertheless / even so",
+              "lemma": "sin",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "What happened to Colm's umbrella?",
+          "promptLanguage": "en",
+          "options": [
+            "He forgot it at home",
+            "He left it on the first bus",
+            "The wind broke it on the street",
+            "He lent it to a colleague"
+          ],
+          "correctOptionIndex": 2,
+          "explanation": "Sentence 3 explains that 'bhris an ghaoth a scáth báistí ar an tsráid' (the wind broke his umbrella on the street).",
+          "evidenceSentenceId": "s3"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Colm arrived at the office before nine o'clock.",
+          "promptLanguage": "en",
+          "correctAnswer": "true",
+          "explanation": "Sentence 6 says he reached the office 'cúig nóiméad roimh a naoi' (five minutes before nine).",
+          "evidenceSentenceId": "s6"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence where Colm buys a warm drink while waiting for the train.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s5"],
+          "explanation": "In sentence 5, Colm bought 'cupán tae te sa stáisiún sular tháinig an traein'."
+        }
+      ]
+    }
+  ]
+}

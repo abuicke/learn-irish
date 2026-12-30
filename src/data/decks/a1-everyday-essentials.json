@@ -1,0 +1,1198 @@
+{
+  "version": 1,
+  "metadata": {
+    "id": "a1-everyday-essentials",
+    "title": "Everyday Essentials",
+    "description": "Core greetings, introductions, café requests, the copula Is vs. Tá, and everyday prepositional pronouns.",
+    "difficulty": "A1",
+    "topic": "Everyday Essentials",
+    "topicSlug": "everyday-essentials",
+    "dialect": "standard"
+  },
+  "sentences": [
+    {
+      "id": "a1-everyday-essentials-01",
+      "irish": "Tá áthas orm bualadh leat.",
+      "english": "I am glad to meet you.",
+      "acceptedEnglish": [
+        "I'm glad to meet you.",
+        "I am happy to meet you.",
+        "I'm happy to meet you.",
+        "Pleased to meet you.",
+        "Nice to meet you."
+      ],
+      "acceptedIrish": [
+        "Tá áthas orm casadh leat."
+      ],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí",
+          "note": "Present tense of irregular verb 'bí' (to be)"
+        },
+        {
+          "ga": "áthas",
+          "gloss": "joy / gladness",
+          "lemma": "áthas"
+        },
+        {
+          "ga": "orm",
+          "gloss": "on me",
+          "lemma": "ar",
+          "note": "Prepositional pronoun: ar + mé (emotions are 'on' a person in Irish)"
+        },
+        {
+          "ga": "bualadh",
+          "gloss": "meeting / to meet",
+          "lemma": "buail",
+          "note": "Verbal noun of 'buail'; used with 'le' to mean 'meet'"
+        },
+        {
+          "ga": "leat",
+          "gloss": "with you",
+          "lemma": "le",
+          "note": "Prepositional pronoun: le + tú",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-everyday-essentials-02",
+      "irish": "Is múinteoir í Siobhán.",
+      "english": "Siobhán is a teacher.",
+      "acceptedEnglish": [
+        "Siobhan is a teacher."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["copula", "everyday"],
+      "tokens": [
+        {
+          "ga": "Is",
+          "gloss": "is (copula)",
+          "lemma": "is",
+          "note": "Present copula used to classify or identify nouns"
+        },
+        {
+          "ga": "múinteoir",
+          "gloss": "a teacher",
+          "lemma": "múinteoir"
+        },
+        {
+          "ga": "í",
+          "gloss": "she / her",
+          "lemma": "sí",
+          "note": "Subpredicate pronoun required before a definite/proper noun in copula sentences"
+        },
+        {
+          "ga": "Siobhán",
+          "gloss": "Siobhán",
+          "lemma": "Siobhán",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-everyday-essentials-03",
+      "irish": "Níl aon airgead agam inniu.",
+      "english": "I do not have any money today.",
+      "acceptedEnglish": [
+        "I don't have any money today.",
+        "I have no money today.",
+        "I've no money today."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["prepositional-pronouns", "irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "Níl",
+          "gloss": "is not",
+          "lemma": "bí",
+          "note": "Negative present tense of 'bí' (contraction of 'ní fhuil')"
+        },
+        {
+          "ga": "aon",
+          "gloss": "any",
+          "lemma": "aon"
+        },
+        {
+          "ga": "airgead",
+          "gloss": "money",
+          "lemma": "airgead"
+        },
+        {
+          "ga": "agam",
+          "gloss": "at me (I have)",
+          "lemma": "ag",
+          "note": "Prepositional pronoun: ag + mé ('bí + X + ag' expresses possession)"
+        },
+        {
+          "ga": "inniu",
+          "gloss": "today",
+          "lemma": "inniu",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-everyday-essentials-04",
+      "irish": "Cén chaoi a bhfuil tú inniu?",
+      "english": "How are you today?",
+      "acceptedEnglish": [
+        "How are you doing today?"
+      ],
+      "acceptedIrish": [
+        "Conas atá tú inniu?",
+        "Cad é mar atá tú inniu?"
+      ],
+      "dialect": "connacht",
+      "difficulty": "A1",
+      "tags": ["mutations", "irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cén",
+          "gloss": "what the",
+          "lemma": "cé",
+          "note": "Contraction of 'cé + an' (which/what the)"
+        },
+        {
+          "ga": "chaoi",
+          "gloss": "way",
+          "lemma": "caoi",
+          "note": "Séimhiú (lenition) on feminine noun 'caoi' after singular article 'an'"
+        },
+        {
+          "ga": "a",
+          "gloss": "that / in which",
+          "lemma": "a",
+          "note": "Indirect relative particle triggering urú (eclipsis)"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "are",
+          "lemma": "bí",
+          "note": "Dependent present form 'fuil' with urú ('bh-') after indirect relative 'a'"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú"
+        },
+        {
+          "ga": "inniu",
+          "gloss": "today",
+          "lemma": "inniu",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-everyday-essentials-05",
+      "irish": "Cad é mar atá tú, a chara?",
+      "english": "How are you, my friend?",
+      "acceptedEnglish": [
+        "How are you, friend?",
+        "How are things, my friend?"
+      ],
+      "acceptedIrish": [
+        "Conas atá tú, a chara?",
+        "Cén chaoi a bhfuil tú, a chara?"
+      ],
+      "dialect": "ulster",
+      "difficulty": "A1",
+      "tags": ["mutations", "irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "Cad é mar",
+          "gloss": "how (what is it like)",
+          "lemma": "cad",
+          "note": "Characteristic Ulster greeting phrase meaning 'how'"
+        },
+        {
+          "ga": "atá",
+          "gloss": "that are",
+          "lemma": "bí",
+          "note": "Direct relative present form of 'bí'"
+        },
+        {
+          "ga": "tú",
+          "gloss": "you",
+          "lemma": "tú",
+          "punctuation": ","
+        },
+        {
+          "ga": "a",
+          "gloss": "(vocative)",
+          "lemma": "a",
+          "note": "Vocative particle used when addressing someone directly; triggers séimhiú"
+        },
+        {
+          "ga": "chara",
+          "gloss": "friend",
+          "lemma": "cara",
+          "note": "Séimhiú on 'cara' after vocative particle 'a'",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-everyday-essentials-06",
+      "irish": "Ba mhaith liom cupán caife, le do thoil.",
+      "english": "I would like a cup of coffee, please.",
+      "acceptedEnglish": [
+        "I'd like a cup of coffee, please.",
+        "I would like a cup of coffee please.",
+        "I'd like a cup of coffee please."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["copula", "prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Ba",
+          "gloss": "would be",
+          "lemma": "is",
+          "note": "Conditional form of the copula 'is'; triggers séimhiú"
+        },
+        {
+          "ga": "mhaith",
+          "gloss": "good",
+          "lemma": "maith",
+          "note": "Séimhiú on 'maith' after conditional copula 'ba'"
+        },
+        {
+          "ga": "liom",
+          "gloss": "with me",
+          "lemma": "le",
+          "note": "Prepositional pronoun: le + mé ('ba mhaith liom' = I would like)"
+        },
+        {
+          "ga": "cupán",
+          "gloss": "a cup",
+          "lemma": "cupán"
+        },
+        {
+          "ga": "caife",
+          "gloss": "of coffee",
+          "lemma": "caife",
+          "punctuation": ","
+        },
+        {
+          "ga": "le",
+          "gloss": "with",
+          "lemma": "le"
+        },
+        {
+          "ga": "do",
+          "gloss": "your",
+          "lemma": "do",
+          "note": "Singular possessive 'do' (your) triggers séimhiú"
+        },
+        {
+          "ga": "thoil",
+          "gloss": "will (please)",
+          "lemma": "toil",
+          "note": "Séimhiú on 'toil' after 'do' ('le do thoil' = please)",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-everyday-essentials-07",
+      "irish": "Tá brón orm, ní thuigim.",
+      "english": "I am sorry, I do not understand.",
+      "acceptedEnglish": [
+        "I'm sorry, I don't understand.",
+        "I am sorry, I don't understand.",
+        "I'm sorry, I do not understand.",
+        "Sorry, I don't understand.",
+        "Sorry, I do not understand."
+      ],
+      "acceptedIrish": [
+        "Tá brón orm, ní thuigim mé."
+      ],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["prepositional-pronouns", "mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "brón",
+          "gloss": "sorrow / regret",
+          "lemma": "brón"
+        },
+        {
+          "ga": "orm",
+          "gloss": "on me",
+          "lemma": "ar",
+          "note": "Prepositional pronoun: ar + mé ('Tá brón orm' = I am sorry)",
+          "punctuation": ","
+        },
+        {
+          "ga": "ní",
+          "gloss": "not",
+          "lemma": "ní",
+          "note": "Present/future negative particle; triggers séimhiú on the verb"
+        },
+        {
+          "ga": "thuigim",
+          "gloss": "I understand",
+          "lemma": "tuig",
+          "note": "1st person singular present of 'tuig' with séimhiú after 'ní'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-everyday-essentials-08",
+      "irish": "An bhfuil Gaeilge agat?",
+      "english": "Do you speak Irish?",
+      "acceptedEnglish": [
+        "Do you have Irish?",
+        "Do you know Irish?",
+        "Can you speak Irish?"
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "prepositional-pronouns", "irregular-verbs", "everyday"],
+      "tokens": [
+        {
+          "ga": "An",
+          "gloss": "(question)",
+          "lemma": "an",
+          "note": "Present/future interrogative particle; triggers urú (eclipsis)"
+        },
+        {
+          "ga": "bhfuil",
+          "gloss": "is",
+          "lemma": "bí",
+          "note": "Dependent form 'fuil' of 'bí' with urú ('bh-') after question particle 'An'"
+        },
+        {
+          "ga": "Gaeilge",
+          "gloss": "Irish (language)",
+          "lemma": "Gaeilge"
+        },
+        {
+          "ga": "agat",
+          "gloss": "at you",
+          "lemma": "ag",
+          "note": "Prepositional pronoun: ag + tú (knowing a language is expressed with 'ag')",
+          "punctuation": "?"
+        }
+      ]
+    },
+    {
+      "id": "a1-everyday-essentials-09",
+      "irish": "Tá an t-uisce an-fhuar.",
+      "english": "The water is very cold.",
+      "acceptedEnglish": [
+        "The water's very cold."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an"
+        },
+        {
+          "ga": "t-uisce",
+          "gloss": "water",
+          "lemma": "uisce",
+          "note": "Masculine vowel-initial noun takes prefix 't-' after singular definite article 'an'"
+        },
+        {
+          "ga": "an-fhuar",
+          "gloss": "very cold",
+          "lemma": "fuar",
+          "note": "Intensive prefix 'an-' triggers séimhiú (except before d, t, s)",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-everyday-essentials-10",
+      "irish": "Is breá leis ceol traidisiúnta.",
+      "english": "He loves traditional music.",
+      "acceptedEnglish": [
+        "He really likes traditional music."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["copula", "prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Is",
+          "gloss": "is (copula)",
+          "lemma": "is"
+        },
+        {
+          "ga": "breá",
+          "gloss": "fine / lovely",
+          "lemma": "breá",
+          "note": "'Is breá le X' literally 'X deems fine' = X loves"
+        },
+        {
+          "ga": "leis",
+          "gloss": "with him",
+          "lemma": "le",
+          "note": "Prepositional pronoun: le + sé"
+        },
+        {
+          "ga": "ceol",
+          "gloss": "music",
+          "lemma": "ceol"
+        },
+        {
+          "ga": "traidisiúnta",
+          "gloss": "traditional",
+          "lemma": "traidisiúnta",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-everyday-essentials-11",
+      "irish": "Tá mo dheartháir ina chónaí i nGaillimh.",
+      "english": "My brother lives in Galway.",
+      "acceptedEnglish": [
+        "My brother is living in Galway."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["mutations", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "mo",
+          "gloss": "my",
+          "lemma": "mo",
+          "note": "Possessive 'mo' triggers séimhiú"
+        },
+        {
+          "ga": "dheartháir",
+          "gloss": "brother",
+          "lemma": "deartháir",
+          "note": "Séimhiú on 'deartháir' after 'mo'"
+        },
+        {
+          "ga": "ina",
+          "gloss": "in his",
+          "lemma": "i",
+          "note": "Preposition 'i' + possessive 'a' (his), triggering séimhiú"
+        },
+        {
+          "ga": "chónaí",
+          "gloss": "dwelling / living",
+          "lemma": "cónaí",
+          "note": "'ina chónaí' = living / residing (masculine singular)"
+        },
+        {
+          "ga": "i",
+          "gloss": "in",
+          "lemma": "i",
+          "note": "Preposition 'i' triggers urú (eclipsis)"
+        },
+        {
+          "ga": "nGaillimh",
+          "gloss": "Galway",
+          "lemma": "Gaillimh",
+          "note": "Urú ('n-') on 'Gaillimh' after preposition 'i'",
+          "punctuation": "."
+        }
+      ]
+    },
+    {
+      "id": "a1-everyday-essentials-12",
+      "irish": "Tá ocras agus tart orainn anois.",
+      "english": "We are hungry and thirsty now.",
+      "acceptedEnglish": [
+        "We're hungry and thirsty now."
+      ],
+      "acceptedIrish": [],
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["prepositional-pronouns", "everyday"],
+      "tokens": [
+        {
+          "ga": "Tá",
+          "gloss": "is",
+          "lemma": "bí"
+        },
+        {
+          "ga": "ocras",
+          "gloss": "hunger",
+          "lemma": "ocras"
+        },
+        {
+          "ga": "agus",
+          "gloss": "and",
+          "lemma": "agus"
+        },
+        {
+          "ga": "tart",
+          "gloss": "thirst",
+          "lemma": "tart"
+        },
+        {
+          "ga": "orainn",
+          "gloss": "on us",
+          "lemma": "ar",
+          "note": "Prepositional pronoun: ar + sinn/muid (physical states like hunger/thirst use 'ar')"
+        },
+        {
+          "ga": "anois",
+          "gloss": "now",
+          "lemma": "anois",
+          "punctuation": "."
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "a1-everyday-essentials-p1",
+      "title": "Teachtaireachtaí faoi Chaife",
+      "format": "message",
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "Aoife",
+          "irish": "Dia duit, a Chiaráin! An bhfuil tú saor tráthnóna?",
+          "english": "Hello, Ciarán! Are you free this afternoon?",
+          "tokens": [
+            {
+              "ga": "Dia duit",
+              "gloss": "Hello",
+              "lemma": "Dia",
+              "punctuation": ","
+            },
+            {
+              "ga": "a",
+              "gloss": "(vocative)",
+              "lemma": "a"
+            },
+            {
+              "ga": "Chiaráin",
+              "gloss": "Ciarán",
+              "lemma": "Ciarán",
+              "note": "Vocative case of masculine name: séimhiú + slenderized final consonant",
+              "punctuation": "!"
+            },
+            {
+              "ga": "An",
+              "gloss": "(question)",
+              "lemma": "an"
+            },
+            {
+              "ga": "bhfuil",
+              "gloss": "are",
+              "lemma": "bí",
+              "note": "Urú on dependent form 'fuil' after 'An'"
+            },
+            {
+              "ga": "tú",
+              "gloss": "you",
+              "lemma": "tú"
+            },
+            {
+              "ga": "saor",
+              "gloss": "free",
+              "lemma": "saor"
+            },
+            {
+              "ga": "tráthnóna",
+              "gloss": "this afternoon",
+              "lemma": "tráthnóna",
+              "punctuation": "?"
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "Ciarán",
+          "irish": "Dia is Muire duit! Tá mé saor ag a dó a chlog.",
+          "english": "Hello to you too! I am free at two o'clock.",
+          "tokens": [
+            {
+              "ga": "Dia is Muire duit",
+              "gloss": "Hello (reply)",
+              "lemma": "Dia",
+              "note": "Traditional reply to 'Dia duit' (literally 'God and Mary to you')",
+              "punctuation": "!"
+            },
+            {
+              "ga": "Tá",
+              "gloss": "am",
+              "lemma": "bí"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "saor",
+              "gloss": "free",
+              "lemma": "saor"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "a dó",
+              "gloss": "two",
+              "lemma": "dó",
+              "note": "Counting particle 'a' used before clock numbers"
+            },
+            {
+              "ga": "a chlog",
+              "gloss": "o'clock",
+              "lemma": "clog",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "speaker": "Aoife",
+          "irish": "Iontach! Tá caifé deas nua in aice leis an stáisiún.",
+          "english": "Wonderful! There is a nice new café beside the station.",
+          "tokens": [
+            {
+              "ga": "Iontach",
+              "gloss": "wonderful / great",
+              "lemma": "iontach",
+              "punctuation": "!"
+            },
+            {
+              "ga": "Tá",
+              "gloss": "there is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "caifé",
+              "gloss": "a café",
+              "lemma": "caifé"
+            },
+            {
+              "ga": "deas",
+              "gloss": "nice",
+              "lemma": "deas"
+            },
+            {
+              "ga": "nua",
+              "gloss": "new",
+              "lemma": "nua"
+            },
+            {
+              "ga": "in aice leis",
+              "gloss": "beside / next to",
+              "lemma": "aice",
+              "note": "Compound preposition 'in aice le' becomes 'in aice leis' before 'an'"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "stáisiún",
+              "gloss": "station",
+              "lemma": "stáisiún",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "speaker": "Ciarán",
+          "irish": "Tá ocras orm, mar sin ba mhaith liom anraith agus arán donn.",
+          "english": "I am hungry, so I would like soup and brown bread.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "ocras",
+              "gloss": "hunger",
+              "lemma": "ocras"
+            },
+            {
+              "ga": "orm",
+              "gloss": "on me",
+              "lemma": "ar",
+              "punctuation": ","
+            },
+            {
+              "ga": "mar sin",
+              "gloss": "so / therefore",
+              "lemma": "sin"
+            },
+            {
+              "ga": "ba mhaith",
+              "gloss": "would be good",
+              "lemma": "maith"
+            },
+            {
+              "ga": "liom",
+              "gloss": "with me",
+              "lemma": "le"
+            },
+            {
+              "ga": "anraith",
+              "gloss": "soup",
+              "lemma": "anraith"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "arán",
+              "gloss": "bread",
+              "lemma": "arán"
+            },
+            {
+              "ga": "donn",
+              "gloss": "brown",
+              "lemma": "donn",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "Aoife",
+          "irish": "Go breá, feicfidh mé ann thú ag a dó!",
+          "english": "Great, I will see you there at two!",
+          "tokens": [
+            {
+              "ga": "Go breá",
+              "gloss": "great / fine",
+              "lemma": "breá",
+              "punctuation": ","
+            },
+            {
+              "ga": "feicfidh",
+              "gloss": "will see",
+              "lemma": "feic",
+              "note": "Future tense of irregular verb 'feic' (to see)"
+            },
+            {
+              "ga": "mé",
+              "gloss": "I",
+              "lemma": "mé"
+            },
+            {
+              "ga": "ann",
+              "gloss": "there",
+              "lemma": "i"
+            },
+            {
+              "ga": "thú",
+              "gloss": "you",
+              "lemma": "tú",
+              "note": "Direct object form of 'tú'"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "a dó",
+              "gloss": "two",
+              "lemma": "dó",
+              "punctuation": "!"
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "What time are Aoife and Ciarán meeting?",
+          "promptLanguage": "en",
+          "options": [
+            "At twelve o'clock",
+            "At two o'clock",
+            "At four o'clock",
+            "Tomorrow morning"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Ciarán says he is free 'ag a dó a chlog' (at two o'clock), and Aoife confirms meeting at two.",
+          "evidenceSentenceId": "s2"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Ciarán wants something to eat at the café.",
+          "promptLanguage": "en",
+          "correctAnswer": "true",
+          "explanation": "Ciarán says 'Tá ocras orm' (I am hungry) and wants 'anraith agus arán donn' (soup and brown bread).",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q3",
+          "type": "tfnm",
+          "prompt": "The new café closes at five o'clock.",
+          "promptLanguage": "en",
+          "correctAnswer": "not-mentioned",
+          "explanation": "Neither Aoife nor Ciarán mentions the café's closing hours."
+        },
+        {
+          "id": "q4",
+          "type": "evidence",
+          "prompt": "Click the sentence where Aoife describes where the new café is located.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s3"],
+          "explanation": "In sentence 3, Aoife explains that the nice new café is 'in aice leis an stáisiún' (beside the station)."
+        }
+      ]
+    },
+    {
+      "id": "a1-everyday-essentials-p2",
+      "title": "Ciorcal Comhrá sa Leabharlann",
+      "format": "notice",
+      "dialect": "standard",
+      "difficulty": "A1",
+      "tags": ["copula", "prepositional-pronouns", "mutations", "everyday"],
+      "sentences": [
+        {
+          "id": "s1",
+          "irish": "Bíonn ciorcal comhrá Gaeilge sa leabharlann gach Céadaoin.",
+          "english": "There is an Irish conversation circle in the library every Wednesday.",
+          "tokens": [
+            {
+              "ga": "Bíonn",
+              "gloss": "is (habitually)",
+              "lemma": "bí",
+              "note": "Habitual present tense of 'bí', used for recurring events"
+            },
+            {
+              "ga": "ciorcal",
+              "gloss": "a circle",
+              "lemma": "ciorcal"
+            },
+            {
+              "ga": "comhrá",
+              "gloss": "of conversation",
+              "lemma": "comhrá"
+            },
+            {
+              "ga": "Gaeilge",
+              "gloss": "Irish",
+              "lemma": "Gaeilge"
+            },
+            {
+              "ga": "sa",
+              "gloss": "in the",
+              "lemma": "i",
+              "note": "Contraction of 'i + an' (triggers séimhiú, though 'l' does not lenite)"
+            },
+            {
+              "ga": "leabharlann",
+              "gloss": "library",
+              "lemma": "leabharlann"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "Céadaoin",
+              "gloss": "Wednesday",
+              "lemma": "Céadaoin",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "irish": "Is as Conamara í Máire, agus is múinteoir cairdiúil í.",
+          "english": "Máire is from Connemara, and she is a friendly teacher.",
+          "tokens": [
+            {
+              "ga": "Is",
+              "gloss": "is (copula)",
+              "lemma": "is"
+            },
+            {
+              "ga": "as",
+              "gloss": "from",
+              "lemma": "as"
+            },
+            {
+              "ga": "Conamara",
+              "gloss": "Connemara",
+              "lemma": "Conamara"
+            },
+            {
+              "ga": "í",
+              "gloss": "she",
+              "lemma": "sí"
+            },
+            {
+              "ga": "Máire",
+              "gloss": "Máire",
+              "lemma": "Máire",
+              "punctuation": ","
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "is",
+              "gloss": "is (copula)",
+              "lemma": "is"
+            },
+            {
+              "ga": "múinteoir",
+              "gloss": "a teacher",
+              "lemma": "múinteoir"
+            },
+            {
+              "ga": "cairdiúil",
+              "gloss": "friendly",
+              "lemma": "cairdiúil"
+            },
+            {
+              "ga": "í",
+              "gloss": "she",
+              "lemma": "sí",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "irish": "Tosaíonn an grúpa ag a deich a chlog ar maidin.",
+          "english": "The group starts at ten o'clock in the morning.",
+          "tokens": [
+            {
+              "ga": "Tosaíonn",
+              "gloss": "starts",
+              "lemma": "tosaigh"
+            },
+            {
+              "ga": "an",
+              "gloss": "the",
+              "lemma": "an"
+            },
+            {
+              "ga": "grúpa",
+              "gloss": "group",
+              "lemma": "grúpa"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at",
+              "lemma": "ag"
+            },
+            {
+              "ga": "a deich",
+              "gloss": "ten",
+              "lemma": "deich"
+            },
+            {
+              "ga": "a chlog",
+              "gloss": "o'clock",
+              "lemma": "clog"
+            },
+            {
+              "ga": "ar maidin",
+              "gloss": "in the morning",
+              "lemma": "maidin",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "irish": "Tá fáilte mhór roimh thosaitheoirí agus roimh chainteoirí líofa.",
+          "english": "There is a big welcome for beginners and for fluent speakers.",
+          "tokens": [
+            {
+              "ga": "Tá",
+              "gloss": "there is",
+              "lemma": "bí"
+            },
+            {
+              "ga": "fáilte",
+              "gloss": "a welcome",
+              "lemma": "fáilte"
+            },
+            {
+              "ga": "mhór",
+              "gloss": "big / warm",
+              "lemma": "mór",
+              "note": "Séimhiú on adjective 'mór' modifying feminine noun 'fáilte'"
+            },
+            {
+              "ga": "roimh",
+              "gloss": "before / for",
+              "lemma": "roimh",
+              "note": "Preposition 'roimh' triggers séimhiú"
+            },
+            {
+              "ga": "thosaitheoirí",
+              "gloss": "beginners",
+              "lemma": "tosaitheoir",
+              "note": "Séimhiú on 'tosaitheoirí' after 'roimh'"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "roimh",
+              "gloss": "for",
+              "lemma": "roimh"
+            },
+            {
+              "ga": "chainteoirí",
+              "gloss": "speakers",
+              "lemma": "cainteoir",
+              "note": "Séimhiú on 'cainteoirí' after 'roimh'"
+            },
+            {
+              "ga": "líofa",
+              "gloss": "fluent",
+              "lemma": "líofa",
+              "punctuation": "."
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "irish": "Bíonn tae te agus brioscaí saor in aisce ag gach duine.",
+          "english": "Everyone gets free hot tea and biscuits.",
+          "tokens": [
+            {
+              "ga": "Bíonn",
+              "gloss": "is (habitually)",
+              "lemma": "bí"
+            },
+            {
+              "ga": "tae",
+              "gloss": "tea",
+              "lemma": "tae"
+            },
+            {
+              "ga": "te",
+              "gloss": "hot",
+              "lemma": "te"
+            },
+            {
+              "ga": "agus",
+              "gloss": "and",
+              "lemma": "agus"
+            },
+            {
+              "ga": "brioscaí",
+              "gloss": "biscuits",
+              "lemma": "briosca"
+            },
+            {
+              "ga": "saor in aisce",
+              "gloss": "free of charge",
+              "lemma": "saor"
+            },
+            {
+              "ga": "ag",
+              "gloss": "at / for",
+              "lemma": "ag"
+            },
+            {
+              "ga": "gach",
+              "gloss": "every",
+              "lemma": "gach"
+            },
+            {
+              "ga": "duine",
+              "gloss": "person",
+              "lemma": "duine",
+              "punctuation": "."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "prompt": "Where is Máire from?",
+          "promptLanguage": "en",
+          "options": [
+            "Cork",
+            "Connemara",
+            "Donegal",
+            "Dublin"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "Sentence 2 states 'Is as Conamara í Máire' (Máire is from Connemara).",
+          "evidenceSentenceId": "s2"
+        },
+        {
+          "id": "q2",
+          "type": "tfnm",
+          "prompt": "Only fluent Irish speakers are allowed to join the group.",
+          "promptLanguage": "en",
+          "correctAnswer": "false",
+          "explanation": "Sentence 4 explicitly welcomes both beginners ('thosaitheoirí') and fluent speakers ('chainteoirí líofa').",
+          "evidenceSentenceId": "s4"
+        },
+        {
+          "id": "q3",
+          "type": "evidence",
+          "prompt": "Click the sentence that states what refreshments are available for free.",
+          "promptLanguage": "en",
+          "correctSentenceIds": ["s5"],
+          "explanation": "Sentence 5 says hot tea and biscuits are 'saor in aisce' (free of charge) for everyone."
+        }
+      ]
+    }
+  ]
+}
