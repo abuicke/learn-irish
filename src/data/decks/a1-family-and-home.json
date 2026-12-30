@@ -16,9 +16,16 @@
       "english": "Our house is beside the river.",
       "acceptedEnglish": [
         "Our house is next to the river.",
-        "Our home is beside the river."
+        "Our home is beside the river.",
+        "Our home is next to the river.",
+        "Our house is by the river.",
+        "Our home is by the river.",
+        "Our house is near the river."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Tá ár dteach le hais na habhann.",
+        "Tá ár dteach cois na habhann."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -54,7 +61,7 @@
           "ga": "abhainn",
           "gloss": "river",
           "lemma": "abhainn",
-          "note": "Feminine vowel-initial noun does not take 't-' after 'an'",
+          "note": "Feminine vowel-initial noun (and after 'leis an', vowel-initial nouns never take 't-')",
           "punctuation": "."
         }
       ]
@@ -63,8 +70,12 @@
       "id": "a1-family-and-home-02",
       "irish": "Is innealtóir é m'uncail i Sligeach.",
       "english": "My uncle is an engineer in Sligo.",
-      "acceptedEnglish": [],
-      "acceptedIrish": [],
+      "acceptedEnglish": [
+        "My uncle's an engineer in Sligo."
+      ],
+      "acceptedIrish": [
+        "Is innealtóir i Sligeach é m'uncail."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["copula", "mutations", "everyday"],
@@ -110,9 +121,14 @@
       "english": "They have two cats and a big dog.",
       "acceptedEnglish": [
         "They've two cats and a big dog.",
-        "They have got two cats and a big dog."
+        "They have got two cats and a big dog.",
+        "They've got two cats and a big dog.",
+        "They have two cats and a large dog."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Tá dhá chat agus gadhar mór acu.",
+        "Tá dhá chat agus madadh mór acu."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["prepositional-pronouns", "mutations", "everyday"],
@@ -165,7 +181,10 @@
       "acceptedEnglish": [
         "Where's your blue coat?"
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Cá bhfuil bhur gcóta gorm?",
+        "Cén áit a bhfuil do chóta gorm?"
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "mutations", "everyday"],
@@ -205,9 +224,15 @@
       "irish": "Tá a hathair ag obair sa ghairdín.",
       "english": "Her father is working in the garden.",
       "acceptedEnglish": [
-        "Her dad is working in the garden."
+        "Her dad is working in the garden.",
+        "Her father's working in the garden.",
+        "Her dad's working in the garden.",
+        "Her father is working in the yard.",
+        "Her dad is working in the yard."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Tá a hathair ag obair sa gharraí."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -255,9 +280,17 @@
       "acceptedEnglish": [
         "There isn't any television in the bedroom.",
         "There is no TV in the bedroom.",
-        "There isn't a TV in the bedroom."
+        "There isn't a TV in the bedroom.",
+        "There isn't any TV in the bedroom.",
+        "There isn't a television in the bedroom."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Níl teilifís sa seomra leapa.",
+        "Níl teilifís ar bith sa seomra leapa.",
+        "Níl aon teilifís sa seomra codlata.",
+        "Níl teilifís sa seomra codlata.",
+        "Níl teilifís ar bith sa seomra codlata."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "everyday"],
@@ -304,9 +337,15 @@
       "english": "Do you have sisters or brothers?",
       "acceptedEnglish": [
         "Have you any sisters or brothers?",
-        "Do you have any sisters or brothers?"
+        "Do you have any sisters or brothers?",
+        "Have you sisters or brothers?",
+        "Have you got sisters or brothers?",
+        "Have you got any sisters or brothers?"
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "An bhfuil deirfiúracha nó deartháireacha agaibh?",
+        "An bhfuil aon deirfiúracha nó deartháireacha agat?"
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "prepositional-pronouns", "everyday"],
@@ -350,9 +389,17 @@
       "english": "The baby sleeps quietly in his cot.",
       "acceptedEnglish": [
         "The baby sleeps quietly in his crib.",
-        "The child sleeps quietly in his cradle."
+        "The baby sleeps quietly in his cradle.",
+        "The child sleeps quietly in his cot.",
+        "The child sleeps quietly in his crib.",
+        "The child sleeps quietly in his cradle.",
+        "The baby sleeps quietly in its cot.",
+        "The baby sleeps quietly in its crib.",
+        "The baby sleeps quietly in its cradle."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Codlaíonn an babaí go ciúin ina chliabhán."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -398,10 +445,18 @@
       "english": "She has a bright apartment in the town centre.",
       "acceptedEnglish": [
         "She has a bright flat in the town centre.",
+        "She has a bright apartment in the town center.",
+        "She has a bright flat in the town center.",
+        "She has a bright apartment in the centre of town.",
+        "She has a bright flat in the centre of town.",
         "She has a bright apartment in the center of town.",
-        "She has a bright flat in the center of town."
+        "She has a bright flat in the center of town.",
+        "She has got a bright apartment in the town centre.",
+        "She has got a bright flat in the town centre."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Tá árasán geal i lár an bhaile aici."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["prepositional-pronouns", "mutations", "everyday"],
@@ -452,7 +507,12 @@
       "english": "Oisín cleans the kitchen every evening.",
       "acceptedEnglish": [
         "Oisin cleans the kitchen every evening.",
-        "Oisín cleans the kitchen every afternoon."
+        "Oisín cleans the kitchen every afternoon.",
+        "Oisin cleans the kitchen every afternoon.",
+        "Every evening Oisín cleans the kitchen.",
+        "Every evening Oisin cleans the kitchen.",
+        "Every afternoon Oisín cleans the kitchen.",
+        "Every afternoon Oisin cleans the kitchen."
       ],
       "acceptedIrish": [],
       "dialect": "standard",
@@ -498,9 +558,17 @@
       "irish": "Is í Bríd mo sheanmháthair.",
       "english": "Bríd is my grandmother.",
       "acceptedEnglish": [
-        "Brid is my grandmother."
+        "Brid is my grandmother.",
+        "Bríd is my grandma.",
+        "Brid is my grandma.",
+        "Bríd is my granny.",
+        "Brid is my granny.",
+        "Bríd is my nan.",
+        "Brid is my nan."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Is í Bríd mo mhamó."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["copula", "mutations", "everyday"],
@@ -541,9 +609,16 @@
       "english": "Close the big window, there is a cold wind.",
       "acceptedEnglish": [
         "Shut the big window, there is a cold wind.",
-        "Close the big window, there's a cold wind."
+        "Close the big window, there's a cold wind.",
+        "Close the large window, there is a cold wind.",
+        "Shut the large window, there is a cold wind.",
+        "Close the big window, there is cold wind.",
+        "Shut the big window, there is cold wind."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Dúnaigí an fhuinneog mhór, tá gaoth fhuar ann.",
+        "Druid an fhuinneog mhór, tá gaoth fhuar ann."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -600,9 +675,14 @@
       "irish": "Suíonn na páistí ar an urlár os comhair na tine.",
       "english": "The children sit on the floor in front of the fire.",
       "acceptedEnglish": [
-        "The kids sit on the floor in front of the fire."
+        "The kids sit on the floor in front of the fire.",
+        "The children sit on the floor before the fire.",
+        "The kids sit on the floor before the fire."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Suíonn na leanaí ar an urlár os comhair na tine.",
+        "Suíonn na gasúir ar an urlár os comhair na tine."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -718,6 +798,7 @@
               "ga": "hInis",
               "gloss": "Ennis",
               "lemma": "Inis",
+              "note": "Prefix 'h-' on vowel-initial 'Inis' after 'le'",
               "punctuation": "."
             }
           ]
@@ -868,9 +949,9 @@
             },
             {
               "ga": "caorach",
-              "gloss": "of a sheep (sheepdog)",
+              "gloss": "of sheep (sheepdog)",
               "lemma": "caora",
-              "note": "Genitive singular of 'caora'"
+              "note": "Genitive plural of 'caora' ('madra caorach' = sheepdog)"
             },
             {
               "ga": "cairdiúil",
@@ -1106,7 +1187,8 @@
             {
               "ga": "m'eochair",
               "gloss": "my key",
-              "lemma": "eochair"
+              "lemma": "eochair",
+              "note": "'mo' elides to 'm'' before a vowel"
             },
             {
               "ga": "agam",

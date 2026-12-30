@@ -17,7 +17,9 @@
       "acceptedEnglish": [
         "I enjoy red apples and cheese."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Taitníonn úlla dearga agus cáis liom."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["copula", "prepositional-pronouns", "everyday"],
@@ -68,9 +70,14 @@
       "irish": "Ní maith léi bainne ina cuid tae.",
       "english": "She does not like milk in her tea.",
       "acceptedEnglish": [
-        "She doesn't like milk in her tea."
+        "She doesn't like milk in her tea.",
+        "She dislikes milk in her tea.",
+        "She does not enjoy milk in her tea."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Ní maith léi bainne ina tae.",
+        "Ní thaitníonn bainne ina cuid tae léi."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["copula", "prepositional-pronouns", "everyday"],
@@ -121,8 +128,13 @@
       "id": "a1-food-and-drink-03",
       "irish": "An maith leat iasc úr?",
       "english": "Do you like fresh fish?",
-      "acceptedEnglish": [],
-      "acceptedIrish": [],
+      "acceptedEnglish": [
+        "Do you enjoy fresh fish?"
+      ],
+      "acceptedIrish": [
+        "An maith libh iasc úr?",
+        "An dtaitníonn iasc úr leat?"
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["copula", "prepositional-pronouns", "everyday"],
@@ -162,9 +174,13 @@
       "irish": "Ithim ubh bhruite agus tósta gach maidin.",
       "english": "I eat a boiled egg and toast every morning.",
       "acceptedEnglish": [
-        "Every morning I eat a boiled egg and toast."
+        "Every morning I eat a boiled egg and toast.",
+        "Each morning I eat a boiled egg and toast.",
+        "I eat a boiled egg and toast each morning."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Ithim ubh bhruite agus arán rósta gach maidin."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -214,9 +230,13 @@
       "irish": "Ólann Eoin sú oráiste ag an mbricfeasta.",
       "english": "Eoin drinks orange juice at breakfast.",
       "acceptedEnglish": [
-        "Eoin drinks orange juice for breakfast."
+        "Eoin drinks orange juice for breakfast.",
+        "At breakfast Eoin drinks orange juice."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Ólann Eoin sú oráiste don bhricfeasta.",
+        "Ólann Eoin sú oráiste ag am bricfeasta."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -268,7 +288,10 @@
         "There isn't any sugar in this coffee.",
         "There is not any sugar in this coffee."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Níl siúcra sa chaife seo.",
+        "Níl siúcra ar bith sa chaife seo."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "mutations", "everyday"],
@@ -317,7 +340,12 @@
         "Please give me a glass of water.",
         "Give me a glass of water please."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Tabhair gloine uisce dom, le do thoil.",
+        "Tabhair dom gloine uisce, más é do thoil é.",
+        "Tabhair gloine uisce dom, más é do thoil é.",
+        "Tugaigí gloine uisce dom, le do thoil."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "prepositional-pronouns", "mutations", "everyday"],
@@ -370,9 +398,13 @@
       "english": "Where are the butter and the bread?",
       "acceptedEnglish": [
         "Where is the butter and the bread?",
-        "Where's the butter and the bread?"
+        "Where's the butter and the bread?",
+        "Where are the butter and bread?",
+        "Where is the butter and bread?"
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Cén áit a bhfuil an t-im agus an t-arán?"
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "mutations", "everyday"],
@@ -487,9 +519,17 @@
       "english": "We have a hot dinner at six o'clock.",
       "acceptedEnglish": [
         "We have a warm dinner at six o'clock.",
-        "We usually have a hot dinner at six o'clock."
+        "We usually have a hot dinner at six o'clock.",
+        "We usually have a warm dinner at six o'clock.",
+        "We have hot dinner at six o'clock.",
+        "We have warm dinner at six o'clock.",
+        "We have a hot dinner at 6 o'clock.",
+        "We have a warm dinner at 6 o'clock."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Tá dinnéar te againn ag a sé a chlog.",
+        "Ithimid dinnéar te ag a sé a chlog."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "prepositional-pronouns", "everyday"],
@@ -539,9 +579,13 @@
       "irish": "Ní ithim feoil ar chor ar bith.",
       "english": "I do not eat meat at all.",
       "acceptedEnglish": [
-        "I don't eat meat at all."
+        "I don't eat meat at all.",
+        "I do not eat any meat at all."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Ní ithim aon fheoil ar chor ar bith.",
+        "Ní ithim feoil ar bith."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["everyday"],
@@ -549,7 +593,8 @@
         {
           "ga": "Ní",
           "gloss": "do not",
-          "lemma": "ní"
+          "lemma": "ní",
+          "note": "Verbal negative particle 'ní' does not prefix 'h-' to vowel-initial verbs"
         },
         {
           "ga": "ithim",
@@ -575,7 +620,10 @@
       "irish": "Tá an bhialann bheag sin an-ghnóthach anocht.",
       "english": "That small restaurant is very busy tonight.",
       "acceptedEnglish": [
-        "That little restaurant is very busy tonight."
+        "That little restaurant is very busy tonight.",
+        "That small restaurant's very busy tonight.",
+        "That little restaurant's very busy tonight.",
+        "That small restaurant is really busy tonight."
       ],
       "acceptedIrish": [],
       "dialect": "standard",
@@ -627,8 +675,12 @@
       "id": "a1-food-and-drink-13",
       "irish": "An bhfuil tart ar an bpáiste?",
       "english": "Is the child thirsty?",
-      "acceptedEnglish": [],
-      "acceptedIrish": [],
+      "acceptedEnglish": [
+        "Is the kid thirsty?"
+      ],
+      "acceptedIrish": [
+        "An bhfuil tart ar an leanbh?"
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "mutations", "everyday"],
@@ -722,7 +774,7 @@
         {
           "id": "s2",
           "speaker": "Róisín",
-          "irish": "Ba mhaith liom builín aráin agus dhá scón te.",
+          "irish": "Ba mhaith liom builín aráin agus dhá scón theo.",
           "english": "I would like a loaf of bread and two warm scones.",
           "tokens": [
             {
@@ -763,9 +815,10 @@
               "note": "Singular form used after 'dhá' ('sc-' resists lenition)"
             },
             {
-              "ga": "te",
+              "ga": "theo",
               "gloss": "warm / hot",
               "lemma": "te",
+              "note": "Plural 'teo' of 'te' with séimhiú (adjectives after 'dhá + noun' take the lenited plural form)",
               "punctuation": "."
             }
           ]
@@ -773,7 +826,7 @@
         {
           "id": "s3",
           "speaker": "Báicéir",
-          "irish": "Tá subh shú talún dheas againn freisin.",
+          "irish": "Tá subh sútha talún dheas againn freisin.",
           "english": "We also have nice strawberry jam.",
           "tokens": [
             {
@@ -787,10 +840,10 @@
               "lemma": "subh"
             },
             {
-              "ga": "shú talún",
-              "gloss": "of strawberry",
+              "ga": "sútha talún",
+              "gloss": "of strawberries (strawberry)",
               "lemma": "sú",
-              "note": "Séimhiú on genitive modifier after feminine noun 'subh'"
+              "note": "Genitive plural of 'sú talún'; unlenited after feminine 'subh' because it is plural and governs the genitive 'talún'"
             },
             {
               "ga": "dheas",

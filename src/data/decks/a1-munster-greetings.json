@@ -15,11 +15,15 @@
       "irish": "Conas atáir inniu, a Dhiarmaid?",
       "english": "How are you today, Diarmaid?",
       "acceptedEnglish": [
-        "How are you doing today, Diarmaid?"
+        "How are you doing today, Diarmaid?",
+        "How are things today, Diarmaid?",
+        "How are you keeping today, Diarmaid?"
       ],
       "acceptedIrish": [
         "Conas taoi inniu, a Dhiarmaid?",
-        "Conas atá tú inniu, a Dhiarmaid?"
+        "Conas táir inniu, a Dhiarmaid?",
+        "Conas atá tú inniu, a Dhiarmaid?",
+        "Cén chaoi a bhfuil tú inniu, a Dhiarmaid?"
       ],
       "dialect": "munster",
       "difficulty": "A1",
@@ -64,10 +68,21 @@
       "acceptedEnglish": [
         "I'm fine, many thanks.",
         "I am great, thanks very much.",
-        "I'm doing great, thank you very much."
+        "I'm doing great, thank you very much.",
+        "I am fine, thank you very much.",
+        "I am fine, thanks very much.",
+        "I am fine, thanks a million.",
+        "I am fine, a thousand thanks.",
+        "I am great, many thanks.",
+        "I am great, thanks a million.",
+        "I am well, many thanks."
       ],
       "acceptedIrish": [
-        "Tá mé go breá, míle buíochas."
+        "Tá mé go breá, míle buíochas.",
+        "Táim go maith, míle buíochas.",
+        "Tá mé go maith, míle buíochas.",
+        "Táim go breá, go raibh míle maith agat.",
+        "Tá mé go breá, go raibh míle maith agat."
       ],
       "dialect": "munster",
       "difficulty": "A1",
@@ -103,10 +118,16 @@
       "irish": "Cá bhfuilir ag dul chomh luath seo?",
       "english": "Where are you going this early?",
       "acceptedEnglish": [
-        "Where are you going so early?"
+        "Where are you going so early?",
+        "Where are you going as early as this?",
+        "Where are you heading this early?",
+        "Where are you heading so early?"
       ],
       "acceptedIrish": [
-        "Cá bhfuil tú ag dul chomh luath seo?"
+        "Cá bhfuil tú ag dul chomh luath seo?",
+        "Cá bhfuil tú ag dul chomh luath sin?",
+        "Cá bhfuilir ag dul chomh luath san?",
+        "Cá bhfuil sibh ag dul chomh luath seo?"
       ],
       "dialect": "munster",
       "difficulty": "A1",
@@ -150,9 +171,13 @@
       "id": "a1-munster-greetings-04",
       "irish": "Bhíos i gCill Airne le mo chairde inné.",
       "english": "I was in Killarney with my friends yesterday.",
-      "acceptedEnglish": [],
+      "acceptedEnglish": [
+        "Yesterday I was in Killarney with my friends."
+      ],
       "acceptedIrish": [
-        "Bhí mé i gCill Airne le mo chairde inné."
+        "Bhí mé i gCill Airne le mo chairde inné.",
+        "Bhíos i gCill Airne inné le mo chairde.",
+        "Bhí mé i gCill Airne inné le mo chairde."
       ],
       "dialect": "munster",
       "difficulty": "A1",
@@ -205,7 +230,10 @@
       "acceptedEnglish": [
         "Sile is from Dingle."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Is as an Daingean í Síle.",
+        "Is as an nDaingean í Síle."
+      ],
       "dialect": "munster",
       "difficulty": "A1",
       "tags": ["copula", "everyday"],
@@ -244,9 +272,15 @@
       "english": "The day is nice in Tralee today.",
       "acceptedEnglish": [
         "It is a nice day in Tralee today.",
-        "It's a nice day in Tralee today."
+        "It's a nice day in Tralee today.",
+        "The day's nice in Tralee today.",
+        "It is a lovely day in Tralee today.",
+        "The day is lovely in Tralee today."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Tá an lá deas i dTrá Lí inniu.",
+        "Is lá deas é i dTrá Lí inniu."
+      ],
       "dialect": "munster",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -295,9 +329,15 @@
       "id": "a1-munster-greetings-07",
       "irish": "Labhraímid Gaelainn sa bhaile gach lá.",
       "english": "We speak Irish at home every day.",
-      "acceptedEnglish": [],
+      "acceptedEnglish": [
+        "Every day we speak Irish at home.",
+        "We speak Irish at home each day."
+      ],
       "acceptedIrish": [
-        "Labhraímid Gaeilge sa bhaile gach lá."
+        "Labhraímid Gaeilge sa bhaile gach lá.",
+        "Labhraíonn muid Gaeilge sa bhaile gach lá.",
+        "Labhraíonn muid Gaelainn sa bhaile gach lá.",
+        "Labhraímíd Gaelainn sa bhaile gach lá."
       ],
       "dialect": "munster",
       "difficulty": "A1",
@@ -344,9 +384,20 @@
       "english": "I do not have any new news for you.",
       "acceptedEnglish": [
         "I don't have any new news for you.",
-        "I have no new news for you."
+        "I have no new news for you.",
+        "I've no new news for you.",
+        "I do not have any news for you.",
+        "I have no news for you.",
+        "I've no news for you.",
+        "I do not have any fresh news for you.",
+        "I do not have any new story for you."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Níl aon scéal nua agam duit.",
+        "Níl scéal nua ar bith agam duit.",
+        "Níl aon scéal nua agamsa dhuit.",
+        "Níl aon scéal nua agam dhuit."
+      ],
       "dialect": "munster",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "prepositional-pronouns", "everyday"],
@@ -391,9 +442,16 @@
       "english": "I understand well what you want.",
       "acceptedEnglish": [
         "I understand very well what you need.",
-        "I understand well what you need."
+        "I understand well what you need.",
+        "I understand very well what you want.",
+        "I understand what you want well.",
+        "I understand what you need well."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Tuigim go maith céard atá uait.",
+        "Tuigim go maith cad tá uait.",
+        "Tuigim go maith cad atá uaibh."
+      ],
       "dialect": "munster",
       "difficulty": "A1",
       "tags": ["prepositional-pronouns", "everyday"],
@@ -432,10 +490,13 @@
       "english": "You will get a hot cup of tea in the kitchen.",
       "acceptedEnglish": [
         "You'll get a cup of hot tea in the kitchen.",
-        "You will get a cup of hot tea in the kitchen."
+        "You will get a cup of hot tea in the kitchen.",
+        "You will get a warm cup of tea in the kitchen.",
+        "You will get a cup of warm tea in the kitchen."
       ],
       "acceptedIrish": [
-        "Gheobhaidh tú cupán tae te sa chistin."
+        "Gheobhaidh tú cupán tae te sa chistin.",
+        "Gheobhaidh sibh cupán tae te sa chistin."
       ],
       "dialect": "munster",
       "difficulty": "A1",
@@ -481,9 +542,13 @@
       "irish": "Is maith linn amhráin na Mumhan.",
       "english": "We like the songs of Munster.",
       "acceptedEnglish": [
-        "We like Munster songs."
+        "We like Munster songs.",
+        "We enjoy the songs of Munster.",
+        "We enjoy Munster songs."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Taitníonn amhráin na Mumhan linn."
+      ],
       "dialect": "munster",
       "difficulty": "A1",
       "tags": ["copula", "prepositional-pronouns", "everyday"],
@@ -528,9 +593,13 @@
       "irish": "An bhfuil fonn ceoil oraibh anocht?",
       "english": "Are you in the mood for music tonight?",
       "acceptedEnglish": [
-        "Do you feel like music tonight?"
+        "Do you feel like music tonight?",
+        "Are you all in the mood for music tonight?",
+        "Do you all feel like music tonight?"
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "An bhfuil fonn ceoil ort anocht?"
+      ],
       "dialect": "munster",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "prepositional-pronouns", "everyday"],
@@ -577,9 +646,16 @@
       "english": "Goodbye and may the road rise with you.",
       "acceptedEnglish": [
         "Goodbye and safe travels.",
-        "Farewell and may the road succeed for you."
+        "Farewell and may the road succeed for you.",
+        "Farewell and may the road rise with you.",
+        "Goodbye and may the road rise to meet you.",
+        "Farewell and may the road rise to meet you.",
+        "Bye and may the road rise with you."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Slán agus go n-éirí an bóthar leat.",
+        "Slán agat agus go n-éirí an bóthar leat."
+      ],
       "dialect": "munster",
       "difficulty": "A1",
       "tags": ["prepositional-pronouns", "mutations", "everyday"],

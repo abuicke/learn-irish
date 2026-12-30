@@ -16,9 +16,13 @@
       "english": "What time is it now?",
       "acceptedEnglish": [
         "What's the time now?",
-        "What is the time now?"
+        "What is the time now?",
+        "What time is it right now?",
+        "What is the time right now?"
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Cén t-am atá sé anois?"
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -55,9 +59,14 @@
       "acceptedEnglish": [
         "It's half past seven.",
         "It is seven thirty.",
-        "It's seven thirty."
+        "It's seven thirty.",
+        "It is 7:30.",
+        "It is half seven.",
+        "It is half-past seven."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Tá sé leathuair i ndiaidh a seacht."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["everyday"],
@@ -94,8 +103,13 @@
       "id": "a1-time-and-weather-03",
       "irish": "Tá an ghrian ag taitneamh i bPort Láirge inniu.",
       "english": "The sun is shining in Waterford today.",
-      "acceptedEnglish": [],
-      "acceptedIrish": [],
+      "acceptedEnglish": [
+        "The sun's shining in Waterford today.",
+        "Today the sun is shining in Waterford."
+      ],
+      "acceptedIrish": [
+        "Tá an ghrian ag taitneamh inniu i bPort Láirge."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -145,9 +159,15 @@
       "irish": "Bíonn na laethanta fada agus geal sa samhradh.",
       "english": "The days are long and bright in the summer.",
       "acceptedEnglish": [
-        "The days are long and bright in summer."
+        "The days are long and bright in summer.",
+        "Days are long and bright in the summer.",
+        "Days are long and bright in summer.",
+        "In the summer, the days are long and bright.",
+        "In summer, the days are long and bright."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Bíonn na laethanta fada is geal sa samhradh."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "everyday"],
@@ -204,9 +224,15 @@
       "acceptedEnglish": [
         "It's a quarter to nine.",
         "It is quarter to nine.",
-        "It's quarter to nine."
+        "It's quarter to nine.",
+        "It is 8:45.",
+        "It is eight forty-five.",
+        "It is a quarter till nine.",
+        "It is quarter till nine."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Tá sé ceathrú go dtí a naoi."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["everyday"],
@@ -243,8 +269,14 @@
       "id": "a1-time-and-weather-06",
       "irish": "An bhfuil sé scamallach amuigh?",
       "english": "Is it cloudy outside?",
-      "acceptedEnglish": [],
-      "acceptedIrish": [],
+      "acceptedEnglish": [
+        "Is it cloudy out?",
+        "Is it overcast outside?"
+      ],
+      "acceptedIrish": [
+        "An bhfuil sé néallach amuigh?",
+        "An bhfuil sé scamallach lasmuigh?"
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "mutations", "everyday"],
@@ -283,9 +315,16 @@
       "english": "The leaves fall from the trees in the autumn.",
       "acceptedEnglish": [
         "The leaves fall from the trees in autumn.",
-        "The leaves fall from the trees in the fall."
+        "The leaves fall from the trees in the fall.",
+        "The leaves fall from the trees in fall.",
+        "The leaves fall off the trees in the autumn.",
+        "The leaves fall off the trees in autumn.",
+        "The leaves fall off the trees in the fall.",
+        "The leaves fall off the trees in fall."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Titeann na duilleoga de na crainn san fhómhar."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -341,8 +380,13 @@
       "english": "We do not often have snow in the winter.",
       "acceptedEnglish": [
         "We don't often have snow in the winter.",
+        "We do not often have snow in winter.",
         "We don't have snow often in winter.",
-        "We do not have snow often in the winter."
+        "We do not have snow often in the winter.",
+        "We do not often get snow in the winter.",
+        "We do not often get snow in winter.",
+        "We do not get snow often in the winter.",
+        "We do not get snow often in winter."
       ],
       "acceptedIrish": [],
       "dialect": "standard",
@@ -391,13 +435,17 @@
     },
     {
       "id": "a1-time-and-weather-09",
-      "irish": "Is é Dé Domhnaigh an lá is fearr liom.",
+      "irish": "Is é an Domhnach an lá is fearr liom.",
       "english": "Sunday is my favourite day.",
       "acceptedEnglish": [
         "Sunday is my favorite day.",
-        "Sunday is the day I like best."
+        "Sunday is the day I like best.",
+        "Sunday's my favourite day.",
+        "Sunday's my favorite day."
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Is é Dé Domhnaigh an lá is fearr liom."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["copula", "prepositional-pronouns", "everyday"],
@@ -413,7 +461,13 @@
           "lemma": "sé"
         },
         {
-          "ga": "Dé Domhnaigh",
+          "ga": "an",
+          "gloss": "the",
+          "lemma": "an",
+          "note": "Days of the week used as nouns take 'an' (compare adverbial 'Dé Domhnaigh' = on Sunday)"
+        },
+        {
+          "ga": "Domhnach",
           "gloss": "Sunday",
           "lemma": "Domhnach"
         },
@@ -446,7 +500,9 @@
       "irish": "Fásann bláthanna nua san earrach.",
       "english": "New flowers grow in the spring.",
       "acceptedEnglish": [
-        "New flowers grow in spring."
+        "New flowers grow in spring.",
+        "In the spring, new flowers grow.",
+        "In spring, new flowers grow."
       ],
       "acceptedIrish": [],
       "dialect": "standard",
@@ -487,7 +543,11 @@
       "irish": "Tá ceo tiubh ar an mbóthar ar maidin.",
       "english": "There is thick fog on the road this morning.",
       "acceptedEnglish": [
-        "There's thick fog on the road this morning."
+        "There's thick fog on the road this morning.",
+        "There is heavy fog on the road this morning.",
+        "There is a thick fog on the road this morning.",
+        "There is thick fog on the road in the morning.",
+        "This morning there is thick fog on the road."
       ],
       "acceptedIrish": [],
       "dialect": "standard",
@@ -539,10 +599,19 @@
       "english": "When does the television programme start?",
       "acceptedEnglish": [
         "When does the television program start?",
+        "When does the TV programme start?",
+        "When does the TV program start?",
         "When does the TV show start?",
-        "When does the TV programme start?"
+        "When does the television show start?",
+        "When does the television programme begin?",
+        "When does the television program begin?",
+        "When does the TV programme begin?",
+        "When does the TV program begin?",
+        "When does the TV show begin?"
       ],
-      "acceptedIrish": [],
+      "acceptedIrish": [
+        "Cén uair a thosaíonn an clár teilifíse?"
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["mutations", "everyday"],
@@ -587,8 +656,13 @@
       "id": "a1-time-and-weather-13",
       "irish": "Bhí sé an-ghaofar i nDoire aréir.",
       "english": "It was very windy in Derry last night.",
-      "acceptedEnglish": [],
-      "acceptedIrish": [],
+      "acceptedEnglish": [
+        "Last night it was very windy in Derry.",
+        "It was really windy in Derry last night."
+      ],
+      "acceptedIrish": [
+        "Bhí sé an-ghaothmhar i nDoire aréir."
+      ],
       "dialect": "standard",
       "difficulty": "A1",
       "tags": ["irregular-verbs", "mutations", "everyday"],
@@ -908,7 +982,7 @@
             {
               "ga": "meán oíche",
               "gloss": "midnight",
-              "lemma": "oíche",
+              "lemma": "meán",
               "punctuation": "."
             }
           ]
@@ -1057,7 +1131,7 @@
               "ga": "ar mhaith",
               "gloss": "would be good",
               "lemma": "maith",
-              "note": "'Ar mhaith leat...?' = Would you like...?"
+              "note": "Conditional interrogative copula 'ar' triggers séimhiú ('Ar mhaith leat...?' = Would you like...?)"
             },
             {
               "ga": "leat",
